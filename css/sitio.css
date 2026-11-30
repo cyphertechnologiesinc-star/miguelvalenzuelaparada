@@ -165,3 +165,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justif
 footer .links{display:flex;gap:20px}
 footer .links a{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
 footer .links a:hover{color:var(--ink)}
+
+/* blog: misma identidad, columna de lectura */
+.art{max-width:760px;padding-top:clamp(40px,7vw,96px);padding-bottom:clamp(56px,8vw,112px)}
+.art .kicker{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.art h1{font-size:clamp(34px,5.2vw,64px);line-height:1.02;letter-spacing:-.03em;font-weight:700;margin:0 0 20px}
+.art h1 em{font-style:normal;color:var(--ink-3)}
+.art .lead{font-size:clamp(18px,1.6vw,22px);line-height:1.45;color:var(--ink-2);margin:0 0 36px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.art h2{font-size:clamp(22px,2.4vw,30px);line-height:1.15;letter-spacing:-.02em;margin:40px 0 12px;font-weight:700;display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:baseline}
+.art h2 .idx{font-size:12px}
+.art p{font-size:17px;line-height:1.6;color:var(--ink-2);margin:0 0 16px}
+.art p strong{color:var(--ink);font-weight:600}
+.art em{color:var(--ink);font-style:italic}
+.art .cierre{margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
+.art .cierre h3{font-size:clamp(22px,2.6vw,32px);letter-spacing:-.02em;margin:10px 0 8px;font-weight:700}
+.art .cierre p{margin-bottom:20px}
+.volver{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-left:auto}
+.volver::before{content:"← ";color:var(--signal)}
+.posts.l li a{grid-template-columns:200px minmax(0,1fr) 40px}
