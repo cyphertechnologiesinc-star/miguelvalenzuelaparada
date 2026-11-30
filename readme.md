@@ -1,25 +1,9 @@
-## Usage
+# miguelvalenzuelaparada
 
-* This template uses tailwind css every tailwind class are prefixed with `tw-`, to help differentiate
-  between tailwind classes and other classes  
+Sitio personal de Miguel Valenzuela Parada (servicios de tecnología, marcas Autopiloto y Sincroniza).
 
-During development add the following to head tag
-
-```html
-<link rel="stylesheet" href="tailwind-runtime.css"><!--replace with path to your tailwind runtime-->
-```
-During production use
-
-```html
-<link rel="stylesheet" href="tailwind-build.css"><!--replace with path to your tailwind build-->
-```
-
-To start Tailwind during development use
-```html
-npm run start:tailwind
-```
-
-To create a build file use
-```html
-npm run build:tailwind
-```
+- Estático: `index.html`, `blog/*.html`, `css/sitio.css`, `assets/`. Sin build: Vercel sirve los archivos tal cual.
+- Identidad (2026-11-30): Graphite / Paper / Signal Red / Mono; índices numerados; líneas en lugar de tarjetas; sin
+  gradientes ni efectos. Fuentes Archivo y JetBrains Mono desde Google Fonts.
+- `autopiloto.cl` y `sincroniza.cl` abren en su sección (script al pie de `index.html`).
+- Al cambiar `css/sitio.css`, subir el `?v=N` en los `<link>` para romper la caché del CDN.
