@@ -1,871 +1,356 @@
 <!doctype html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Miguel Valenzuela — Servicios de Tecnología | Automatización, Odoo y Datos</title>
-        <meta name="description" content="Servicios de tecnología para empresas en Chile: automatización de procesos, implementación y desarrollo Odoo ERP, integraciones de sistemas, business intelligence y reportería automática." />
-        <link rel="canonical" href="https://miguelvalenzuelaparada.vercel.app/" />
-        <link
-            rel="shortcut icon"
-            href="./assets/logo.png"
-            type="image/x-icon"
-        />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miguel Valenzuela — Servicios de Tecnología | Automatización, Odoo y Datos</title>
+<meta name="description" content="Servicios de tecnología para empresas en Chile: automatización de procesos (Autopiloto), conexión de sistemas con Odoo ERP, correo y Telegram (Sincroniza), integraciones y reportería automática.">
+<link rel="canonical" href="https://miguelvalenzuelaparada.vercel.app/">
+<link rel="shortcut icon" href="./assets/logo.png" type="image/png">
+<meta property="og:title" content="Miguel Valenzuela — Servicios de Tecnología">
+<meta property="og:description" content="Automatización de procesos, Odoo ERP, integraciones de sistemas y reportería automática para empresas en Chile.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://miguelvalenzuelaparada.vercel.app/">
+<meta property="og:image" content="https://miguelvalenzuelaparada.vercel.app/assets/logo.png">
+<meta property="og:locale" content="es_CL">
+<meta name="theme-color" content="#0b0b0d">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Miguel Ignacio Valenzuela Parada","jobTitle":"Ingeniero de Software","url":"https://miguelvalenzuelaparada.vercel.app/","email":"mailto:miguel.valenzuela531@gmail.com","sameAs":["https://linkedin.com/in/miguelvalenzuelaparada","https://github.com/cyphertechnologiesinc-star"],"knowsAbout":["Odoo ERP","Automatización de procesos","Integraciones de sistemas","Business Intelligence","Python","PostgreSQL"],"address":{"@type":"PostalAddress","addressCountry":"CL"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="./css/sitio.css?v=2">
+</head>
+<body>
 
-        <!-- Open Graph -->
-        <meta property="og:title" content="Miguel Valenzuela — Servicios de Tecnología" />
-        <meta property="og:description" content="Automatización de procesos, Odoo ERP, integraciones de sistemas y business intelligence para empresas en Chile." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://miguelvalenzuelaparada.vercel.app/" />
-        <meta property="og:image" content="https://miguelvalenzuelaparada.vercel.app/assets/logo.png" />
-        <meta property="og:locale" content="es_CL" />
+<header>
+  <div class="wrap">
+    <a class="marca" href="#"><span class="m">M</span><span>Miguel Valenzuela Parada · <b>Servicios de tecnología</b></span></a>
+    <input type="checkbox" id="menu" aria-label="Abrir menú">
+    <label class="hamb" for="menu">Menú</label>
+    <nav aria-label="Secciones">
+      <a href="#autopiloto"><span class="idx">01</span>Autopiloto</a>
+      <a href="#sincroniza"><span class="idx">02</span>Sincroniza</a>
+      <a href="#servicios"><span class="idx">03</span>Servicios</a>
+      <a href="#proceso"><span class="idx">04</span>Proceso</a>
+      <a href="#sobre-mi"><span class="idx">05</span>Sobre mí</a>
+      <a href="./blog/"><span class="idx">06</span>Blog</a>
+      <a class="cta" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20sobre%20un%20proceso" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+    </nav>
+  </div>
+</header>
 
-        <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "name": "Miguel Ignacio Valenzuela Parada",
-            "jobTitle": "Ingeniero de Software",
-            "url": "https://miguelvalenzuelaparada.vercel.app/",
-            "email": "mailto:miguel.valenzuela531@gmail.com",
-            "sameAs": [
-                "https://linkedin.com/in/miguelvalenzuelaparada",
-                "https://github.com/cyphertechnologiesinc-star"
-            ],
-            "knowsAbout": ["Odoo ERP", "Automatización de procesos", "Integraciones de sistemas", "Business Intelligence", "Python", "PostgreSQL"],
-            "address": { "@type": "PostalAddress", "addressCountry": "CL" }
-        }
-        </script>
+<main>
+<div class="hero wrap">
+  <div class="kicker"><span class="mono">Servicios de tecnología / Chile</span><span class="mono"><i class="dot"></i>Sistemas operativos · 2026</span></div>
+  <h1>Sistemas que conversan.<br>Procesos que <em>corren solos.</em></h1>
+  <p class="sub">Automatizo operaciones, implemento y extiendo Odoo ERP, conecto WhatsApp, correo y Telegram con tu sistema, y construyo la reportería que gerencia lee cada mañana sin que nadie la arme.</p>
+  <div class="acciones">
+    <a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">Cotiza tu proyecto <span class="arr">↗</span></a>
+    <a class="btn" href="#servicios">Ver servicios</a>
+  </div>
+  <div class="cifras">
+    <div><b>−90 %</b><span>tiempo en procesos automatizados</span></div>
+    <div><b>4+</b><span>años integrando sistemas empresariales</span></div>
+    <div><b>24/7</b><span>reportería y alertas sin intervención manual</span></div>
+  </div>
+  <div class="log" style="margin-top:40px" aria-label="Ejemplo de ejecución">
+    <div class="cab"><span>automatizacion · tu-empresa</span><span>registro de ejecución</span></div>
+    <p class="cmd">python automatizar.py --empresa tu-empresa</p>
+    <p class="ok">1.240 productos actualizados en Odoo</p>
+    <p class="ok">Precios sincronizados con ecommerce</p>
+    <p class="ok">Stock consolidado: 3 bodegas</p>
+    <p class="ok">Reporte diario enviado a gerencia 08:00</p>
+    <p class="ok">17 alertas operativas monitoreando</p>
+    <p class="fin">Completado en 3.2 s — 0 errores, 0 planillas</p>
+  </div>
+</div>
 
-        <link rel="stylesheet" href="./css/tailwind-build.css" />
-        <link rel="stylesheet" href="css/index.css" />
+<section id="marcas">
+  <div class="wrap">
+    <div class="cab-sec">
+      <div><span class="idx">00 / MARCAS</span><h2>Dos marcas,<br>un mismo autor</h2></div>
+      <p>Autopiloto y Sincroniza son marcas hermanas, hechas por Miguel Valenzuela Parada. Una automatiza tu trabajo; la otra conecta tus sistemas.</p>
+    </div>
+    <div class="dos">
+      <a href="#autopiloto">
+        <span class="idx">01 / AUTOPILOTO</span>
+        <h3>Autopiloto</h3>
+        <p class="que">Automatizaciones que trabajan solas</p>
+        <p>Lo que hoy hace una persona a mano, repetido todos los días, lo hace un sistema con tus reglas.</p>
+        <ul><li>Bot de WhatsApp que cotiza, cobra y registra</li><li>Procesos operados con Claude Code</li></ul>
+        <span class="ir">Ver Autopiloto</span>
+      </a>
+      <a href="#sincroniza">
+        <span class="idx">02 / SINCRONIZA</span>
+        <h3>Sincroniza</h3>
+        <p class="que">Conexiones entre tus sistemas</p>
+        <p>Tus sistemas dejan de ser islas: el dato se escribe una vez y llega a donde tiene que llegar.</p>
+        <ul><li>Odoo ERP implementado y extendido</li><li>Correo de Google conectado a tu operación</li><li>Bot de Telegram para tu equipo</li></ul>
+        <span class="ir">Ver Sincroniza</span>
+      </a>
+    </div>
+  </div>
+</section>
 
-        <link
-            rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"
-            integrity="sha512-dPXYcDub/aeb08c63jRq/k6GaKccl256JQy/AnOq7CAnEZ9FzSL9wSbcZkMp4R26vBsMLFYH4kQ67/bbV8XaCQ=="
-            crossorigin="anonymous"
-            referrerpolicy="no-referrer"
-        />
-    </head>
-    <body
-        class="tw-flex tw-min-h-[100vh] tw-flex-col tw-bg-[#070b14] tw-text-white"
-    >
-        <header
-            class="tw-absolute tw-top-0 tw-z-20 tw-flex tw-h-[60px] tw-w-full tw-bg-opacity-0 tw-px-[5%] max-lg:tw-mr-auto max-lg:tw-px-4 lg:tw-justify-around"
-        >
-            <a
-                class="tw-flex tw-h-[50px] tw-place-items-center tw-gap-2 tw-p-[4px] tw-text-xl tw-font-semibold"
-                href="#"
-            >
-                <span class="tw-flex tw-h-[34px] tw-w-[34px] tw-place-content-center tw-place-items-center tw-rounded-lg tw-bg-gradient-to-br tw-from-cyan-400 tw-to-violet-600 tw-font-bold tw-text-white">M</span>
-                <span>Miguel<span class="tw-text-cyan-400">.dev</span></span>
-            </a>
-            <div
-                class="collapsible-header animated-collapse max-lg:tw-shadow-md"
-                id="collapsed-header-items"
-            >
-                <div
-                    class="tw-flex tw-h-full tw-w-max tw-gap-5 tw-text-base max-lg:tw-mt-[30px] max-lg:tw-flex-col max-lg:tw-place-items-end max-lg:tw-gap-5 lg:tw-mx-auto lg:tw-place-items-center"
-                >
-                    <a class="header-links" href="#bot"> Autopiloto </a>
-                    <a class="header-links" href="#odoo"> Sincroniza </a>
-                    <a class="header-links" href="#servicios"> Servicios </a>
-                    <a class="header-links" href="#sobre-mi"> Sobre mí </a>
-                    <a class="header-links" href="./blog/"> Blog </a>
-                    <a class="header-links" href="#contact"> Contacto </a>
-                </div>
-                <div
-                    class="tw-mx-4 tw-flex tw-place-items-center tw-gap-[20px] tw-text-base max-md:tw-w-full max-md:tw-flex-col max-md:tw-place-content-center"
-                >
-                    <a
-                        href="mailto:miguel.valenzuela531@gmail.com"
-                        aria-label="email"
-                        class="tw-flex tw-h-[40px] tw-place-items-center tw-gap-2 tw-rounded-full tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-p-1 tw-pl-4 tw-font-medium tw-text-white"
-                    >
-                        <span>Cotizar proyecto</span>
-                        <div
-                            class="tw-flex tw-h-[30px] tw-w-[30px] tw-place-content-center tw-place-items-center tw-rounded-full tw-bg-white tw-font-semibold tw-text-[#070b14]"
-                        >
-                            <i class="bi bi-arrow-up-right"></i>
-                        </div>
-                    </a>
-                </div>
-            </div>
-            <button
-                class="bi bi-list tw-absolute tw-right-3 tw-top-3 tw-z-50 tw-text-3xl tw-text-white lg:tw-hidden"
-                onclick="toggleHeader()"
-                aria-label="menu"
-                id="collapse-btn"
-            ></button>
-        </header>
-        <a href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar" target="_blank" rel="noopener" aria-label="Escribirme por WhatsApp"
-            class="tw-fixed tw-bottom-5 tw-right-5 tw-z-50 tw-flex tw-h-[52px] tw-place-items-center tw-gap-2 tw-rounded-full tw-bg-green-500 tw-px-5 tw-font-medium tw-text-white tw-shadow-2xl tw-transition-transform hover:tw-scale-105"
-        >
-            <i class="bi bi-whatsapp tw-text-xl"></i>
-            <span class="max-md:tw-hidden">Escríbeme por WhatsApp</span>
-        </a>
+<section id="autopiloto">
+  <div class="wrap">
+    <div class="cab-sec">
+      <div><span class="idx">01 / AUTOPILOTO</span><h2>Automatizaciones que trabajan solas</h2></div>
+      <p>Para empresas que venden y atienden por WhatsApp, usan Odoo y repiten a mano lo que un sistema puede hacer con sus reglas.</p>
+    </div>
 
+    <article class="mod" id="bot">
+      <div>
+        <span class="mono">AUT / 01 · Bot de WhatsApp</span>
+        <h3>Bot de WhatsApp para ventas y servicio técnico</h3>
+        <p class="lead">Tu WhatsApp cotiza, cobra y registra la venta mientras duermes.</p>
+        <ol class="pasos">
+          <li><span class="idx">01</span><div><h4>Entiende el pedido</h4><p>Pide el número de parte o los datos del equipo antes de cotizar.</p></div></li>
+          <li><span class="idx">02</span><div><h4>Consulta tu ERP</h4><p>Revisa stock físico libre y lista de precios en Odoo en el momento.</p></div></li>
+          <li><span class="idx">03</span><div><h4>Cotiza y cobra</h4><p>Con stock, crea la venta y envía PDF, QR y enlace de pago con tarjeta.</p></div></li>
+          <li><span class="idx">04</span><div><h4>Deriva lo difícil</h4><p>Sin stock o con dudas, lo pasa a compras o al vendedor con el caso resumido.</p></div></li>
+          <li><span class="idx">05</span><div><h4>Avisa y registra</h4><p>Informa el estado del pedido y guarda cada conversación como oportunidad.</p></div></li>
+        </ol>
+        <p class="nota">No reemplaza al vendedor: resuelve solo lo que tiene respuesta clara y le entrega al equipo lo demás, ya ordenado. Se instala sobre tu número, con tus precios y tus reglas, por un precio cerrado más soporte mensual.</p>
+        <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20el%20bot%20de%20WhatsApp" target="_blank" rel="noopener">Quiero el bot <span class="arr">↗</span></a></div>
+      </div>
+      <aside class="log" aria-label="Conversación de ejemplo">
+        <div class="cab"><span>conversación · ejemplo</span><span><i class="dot"></i>operativo</span></div>
+        <p class="yo">Buenas tardes, necesito un filtro de aceite, N° de parte LF3349</p>
+        <p class="bot">Buenas tardes. Tengo el filtro LF3349 con entrega inmediata. ¿Cuántas unidades necesita?</p>
+        <p class="yo">4 unidades, con factura</p>
+        <p class="bot">Listo. Le envío la cotización en PDF con el enlace para pagar con tarjeta.</p>
+        <p class="yo">Pagado</p>
+        <p class="bot">Pago recibido. Le adjunto la factura y le aviso cuando el pedido esté listo.</p>
+      </aside>
+    </article>
 
-        <!-- HERO -->
-        <section
-            class="tw-relative tw-flex tw-min-h-[100vh] tw-w-full tw-max-w-[100vw] tw-flex-col tw-overflow-hidden max-lg:tw-p-4 max-md:tw-mt-[50px]"
-        >
-            <div class="tw-absolute tw-left-[-10%] tw-top-[-20%] tw-h-[500px] tw-w-[500px] tw-rounded-full tw-bg-cyan-500 tw-opacity-[0.07] tw-blur-3xl"></div>
-            <div class="tw-absolute tw-bottom-[-20%] tw-right-[-10%] tw-h-[500px] tw-w-[500px] tw-rounded-full tw-bg-violet-600 tw-opacity-[0.08] tw-blur-3xl"></div>
+    <article class="mod" id="claude-code">
+      <div>
+        <span class="mono">AUT / 02 · Claude Code</span>
+        <h3>Procesos operados con Claude Code</h3>
+        <p class="lead">Uso Claude Code como equipo de trabajo: agentes que programan, operan y revisan tus procesos bajo reglas escritas y con aprobación humana.</p>
+        <ol class="pasos">
+          <li><span class="idx">01</span><div><h4>Una consola por área</h4><p>Programación, ventas y tecnología trabajan en paralelo, cada una con sus permisos y su responsable.</p></div></li>
+          <li><span class="idx">02</span><div><h4>Reglas duras por escrito</h4><p>Qué puede tocar cada agente y qué no: producción solo lectura, nada se envía ni se publica sin orden.</p></div></li>
+          <li><span class="idx">03</span><div><h4>Memoria del negocio</h4><p>Decisiones, clientes y pendientes quedan en una base de conocimiento que los agentes leen antes de actuar.</p></div></li>
+          <li><span class="idx">04</span><div><h4>Pruebas y vuelta atrás</h4><p>Cada cambio lleva prueba automática, respaldo y una línea para deshacerlo.</p></div></li>
+          <li><span class="idx">05</span><div><h4>Órdenes por voz o chat</h4><p>Pides el trabajo por Telegram o hablando, y recibes el resumen para aprobar el siguiente paso.</p></div></li>
+        </ol>
+        <p class="nota">Así se construyeron y se operan a diario el bot de WhatsApp, la administración del correo y los módulos de Odoo de esta página.</p>
+        <ul class="tags"><li>Claude Code</li><li>Agentes y subagentes</li><li>MCP</li><li>Git</li><li>Python</li><li>Go</li><li>TypeScript</li></ul>
+        <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20operar%20con%20Claude%20Code" target="_blank" rel="noopener">Quiero operar con Claude Code <span class="arr">↗</span></a></div>
+      </div>
+      <aside class="log" aria-label="Consola de ejemplo">
+        <div class="cab"><span>consola ventas · ejemplo</span><span>sesión / 0084</span></div>
+        <p class="cmd">revisa los pedidos sin responder de hoy</p>
+        <p class="ok">14 conversaciones leídas</p>
+        <p class="ok">3 cotizaciones preparadas en el ERP</p>
+        <p class="ok">566 pruebas automáticas en verde</p>
+        <p class="pz">1 envío espera tu aprobación</p>
+        <p class="fin">Respaldo creado. Para deshacer: una línea.</p>
+      </aside>
+    </article>
+  </div>
+</section>
 
-            <div
-                class="tw-flex tw-h-full tw-min-h-[100vh] tw-w-full tw-place-content-center tw-place-items-center tw-gap-10 tw-p-[5%] max-lg:tw-flex-col"
-            >
-                <div class="tw-flex tw-max-w-[620px] tw-flex-col tw-place-content-center">
-                    <div class="reveal-hero-text tw-mb-5 tw-flex tw-w-fit tw-place-items-center tw-gap-2 tw-rounded-full tw-border tw-border-solid tw-border-cyan-400/30 tw-bg-cyan-400/10 tw-px-4 tw-py-1 tw-text-sm tw-text-cyan-300">
-                        <i class="bi bi-cpu"></i>
-                        Servicios de Tecnología para Empresas
-                    </div>
-                    <div
-                        class="reveal-hero-text tw-text-6xl tw-font-bold tw-leading-tight max-lg:tw-text-4xl"
-                    >
-                        Tu operación,
-                        <span class="tw-bg-gradient-to-r tw-from-cyan-400 tw-to-violet-500 tw-bg-clip-text tw-text-transparent">en piloto automático</span>
-                    </div>
-                    <div
-                        class="reveal-hero-text tw-mt-5 tw-max-w-[540px] tw-text-lg tw-text-gray-400 max-lg:tw-max-w-full"
-                    >
-                        Automatizo procesos, implemento y extiendo <span class="tw-text-white">Odoo ERP</span>, integro sistemas que no conversan entre sí y construyo <span class="tw-text-white">reportería automática</span> para que tu empresa decida con datos, no con planillas.
-                    </div>
+<section id="sincroniza">
+  <div class="wrap">
+    <div class="cab-sec">
+      <div><span class="idx">02 / SINCRONIZA</span><h2>Conexiones entre tus sistemas</h2></div>
+      <p>El cliente escribe por WhatsApp o correo, el equipo responde por Telegram, y todo queda en Odoo. El dato se escribe una vez.</p>
+    </div>
 
-                    <div
-                        class="reveal-hero-text tw-mt-8 tw-flex tw-flex-wrap tw-place-items-center tw-gap-4"
-                    >
-                        <a
-                            href="mailto:miguel.valenzuela531@gmail.com"
-                            aria-label="email"
-                            class="tw-flex tw-h-[46px] tw-place-items-center tw-gap-2 tw-rounded-full tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-6 tw-font-medium tw-text-white tw-transition-transform hover:tw-scale-105"
-                        >
-                            <span>Cotiza tu proyecto</span>
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                        <a
-                            href="#servicios"
-                            class="tw-flex tw-h-[46px] tw-place-items-center tw-gap-2 tw-rounded-full tw-border tw-border-solid tw-border-gray-600 tw-px-6 tw-text-gray-300 tw-transition-colors hover:tw-border-cyan-400 hover:tw-text-cyan-300"
-                        >
-                            Ver servicios
-                        </a>
-                    </div>
+    <article class="mod" id="odoo">
+      <div>
+        <span class="mono">SYN / 01 · Odoo ERP</span>
+        <h3>Odoo ERP implementado y extendido</h3>
+        <p class="lead">Odoo como centro de la operación: ventas, compras, inventario, contabilidad, servicio técnico y sitio web, con módulos a medida cuando el estándar no alcanza.</p>
+        <ol class="pasos">
+          <li><span class="idx">01</span><div><h4>Implementación y migración</h4><p>Puesta en marcha, carga y saneamiento de datos, y migración entre versiones.</p></div></li>
+          <li><span class="idx">02</span><div><h4>Módulos a medida</h4><p>Informes de gerencia, flujo de compras, informes de servicio técnico y reglas propias de tu negocio.</p></div></li>
+          <li><span class="idx">03</span><div><h4>Sitio web y tienda</h4><p>Catálogo, fichas técnicas, pago con tarjeta y stock y precios siempre sincronizados.</p></div></li>
+          <li><span class="idx">04</span><div><h4>Integraciones</h4><p>Odoo conectado a WhatsApp, Telegram, Gmail, bancos, proveedores y servicios del Estado.</p></div></li>
+          <li><span class="idx">05</span><div><h4>Cambios sin sustos</h4><p>Todo se prueba en un ambiente de ensayo antes de llegar a producción.</p></div></li>
+        </ol>
+        <p class="nota">Trabajo con Odoo Enterprise y Community, en Odoo.sh o en servidor propio.</p>
+        <ul class="tags"><li>Odoo 17, 18 y 19</li><li>Odoo.sh</li><li>PostgreSQL</li><li>Python</li><li>Webpay</li><li>Shopify</li><li>Power BI</li></ul>
+        <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20mejorar%20mi%20Odoo" target="_blank" rel="noopener">Quiero mejorar mi Odoo <span class="arr">↗</span></a></div>
+      </div>
+      <aside class="log" aria-label="Pedido de venta de ejemplo">
+        <div class="cab"><span>pedido de venta · ejemplo</span><span><i class="dot"></i>pagado</span></div>
+        <p class="cmd">Pedido S00123 · origen: conversación de WhatsApp</p>
+        <p class="ok">Stock reservado en bodega</p>
+        <p class="ok">Factura emitida y enviada al cliente</p>
+        <p class="ok">Orden de compra creada para lo que falta</p>
+        <p class="fin">Nadie digitó nada dos veces.</p>
+      </aside>
+    </article>
 
-                    <div class="reveal-hero-text tw-mt-10 tw-flex tw-flex-wrap tw-gap-8 max-md:tw-gap-5">
-                        <div class="tw-flex tw-flex-col">
-                            <span class="tw-text-3xl tw-font-bold tw-text-cyan-400">-90%</span>
-                            <span class="tw-text-sm tw-text-gray-500">tiempo en procesos<br/>automatizados</span>
-                        </div>
-                        <div class="tw-flex tw-flex-col">
-                            <span class="tw-text-3xl tw-font-bold tw-text-violet-400">4+</span>
-                            <span class="tw-text-sm tw-text-gray-500">años integrando<br/>sistemas empresariales</span>
-                        </div>
-                        <div class="tw-flex tw-flex-col">
-                            <span class="tw-text-3xl tw-font-bold tw-text-cyan-400">24/7</span>
-                            <span class="tw-text-sm tw-text-gray-500">reportería y alertas<br/>sin intervención manual</span>
-                        </div>
-                    </div>
-                </div>
+    <article class="mod" id="correo">
+      <div>
+        <span class="mono">SYN / 02 · Correo de Google</span>
+        <h3>Correo de Google administrado solo</h3>
+        <p class="lead">Tu Gmail o Google Workspace ordenado, respondido y conectado a tu sistema, sin que nadie viva en la bandeja de entrada.</p>
+        <ol class="pasos">
+          <li><span class="idx">01</span><div><h4>Lee y clasifica</h4><p>Cada correo entrante queda marcado: cotización, reclamo, proveedor, pago o ruido.</p></div></li>
+          <li><span class="idx">02</span><div><h4>Prepara la respuesta</h4><p>Deja el borrador listo en Gmail, con los datos de tu sistema, para que solo apruebes y envíes.</p></div></li>
+          <li><span class="idx">03</span><div><h4>Avisa los cambios de estado</h4><p>Pedido confirmado, pagado o despachado: el cliente recibe un correo formal con tu marca.</p></div></li>
+          <li><span class="idx">04</span><div><h4>Vigila lo que falla</h4><p>Detecta correos rebotados o sin respuesta y te alerta antes de que el cliente reclame.</p></div></li>
+          <li><span class="idx">05</span><div><h4>Registra todo</h4><p>Cada correo queda asociado a su cliente, cotización o pedido en el ERP.</p></div></li>
+        </ol>
+        <p class="nota">Trabaja sobre tus casillas y alias actuales. Nada se envía a un cliente sin las reglas que tú defines.</p>
+        <ul class="tags"><li>Gmail</li><li>Google Workspace</li><li>Odoo</li><li>Claude</li><li>Telegram</li></ul>
+        <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20ordenar%20mi%20correo" target="_blank" rel="noopener">Quiero ordenar mi correo <span class="arr">↗</span></a></div>
+      </div>
+      <aside class="log" aria-label="Bandeja de entrada de ejemplo">
+        <div class="cab"><span>bandeja de entrada · ejemplo</span><span>3 correos</span></div>
+        <p class="cmd">COTIZACIÓN · Solicitud de repuestos para bomba</p>
+        <p class="pz">Borrador listo con precio y plazo. Falta tu aprobación.</p>
+        <p class="cmd">PROVEEDOR · Respuesta con precio y plazo</p>
+        <p class="ok">Precio cargado en la orden de compra.</p>
+        <p class="cmd">PAGO · Comprobante de transferencia</p>
+        <p class="ok">Enviado a finanzas y asociado al pedido.</p>
+        <p class="fin">3 correos resueltos, 0 sin responder</p>
+      </aside>
+    </article>
 
-                <!-- Terminal mock -->
-                <div
-                    class="reveal-hero-img tw-w-full tw-max-w-[540px] tw-overflow-hidden tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-shadow-2xl tw-shadow-cyan-500/10"
-                >
-                    <div class="tw-flex tw-place-items-center tw-gap-2 tw-border-b tw-border-solid tw-border-gray-700/60 tw-bg-[#111a2e] tw-px-4 tw-py-3">
-                        <span class="tw-h-3 tw-w-3 tw-rounded-full tw-bg-red-500"></span>
-                        <span class="tw-h-3 tw-w-3 tw-rounded-full tw-bg-yellow-500"></span>
-                        <span class="tw-h-3 tw-w-3 tw-rounded-full tw-bg-green-500"></span>
-                        <span class="tw-ml-3 tw-font-mono tw-text-xs tw-text-gray-500">automatizacion — tu-empresa</span>
-                    </div>
-                    <div class="tw-flex tw-flex-col tw-gap-2 tw-p-5 tw-font-mono tw-text-sm max-md:tw-text-xs">
-                        <p class="tw-text-gray-400"><span class="tw-text-cyan-400">$</span> python automatizar.py --empresa tu-empresa</p>
-                        <p class="tw-text-green-400">✓ 1.240 productos actualizados en Odoo</p>
-                        <p class="tw-text-green-400">✓ Precios sincronizados con ecommerce</p>
-                        <p class="tw-text-green-400">✓ Stock consolidado: 3 bodegas</p>
-                        <p class="tw-text-green-400">✓ Reporte diario enviado a gerencia 08:00</p>
-                        <p class="tw-text-green-400">✓ 17 alertas operativas monitoreando</p>
-                        <p class="tw-text-gray-500">Completado en 3.2s — 0 errores, 0 planillas</p>
-                        <p class="tw-mt-2 tw-text-gray-400"><span class="tw-text-cyan-400">$</span> <span class="tw-animate-pulse">▌</span></p>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <article class="mod" id="telegram">
+      <div>
+        <span class="mono">SYN / 03 · Telegram</span>
+        <h3>Bot de Telegram para tu equipo</h3>
+        <p class="lead">Un asistente interno: tu equipo le pregunta por Telegram y él consulta, prepara y avisa desde tu sistema.</p>
+        <ol class="pasos">
+          <li><span class="idx">01</span><div><h4>Consulta en segundos</h4><p>Stock, precios, estado de un pedido o de un despacho, sin abrir el ERP.</p></div></li>
+          <li><span class="idx">02</span><div><h4>Prepara documentos</h4><p>Cotizaciones, órdenes de compra e informes listos para revisar.</p></div></li>
+          <li><span class="idx">03</span><div><h4>Pide aprobación</h4><p>Lo que mueve plata o le llega a un cliente espera el visto bueno de quien corresponde.</p></div></li>
+          <li><span class="idx">04</span><div><h4>Alerta a tiempo</h4><p>Pagos recibidos, correos caídos, clientes molestos o plazos vencidos llegan como aviso.</p></div></li>
+          <li><span class="idx">05</span><div><h4>Entiende audios</h4><p>Recibe notas de voz y responde con un resumen breve.</p></div></li>
+        </ol>
+        <p class="nota">Cada persona ve y hace solo lo que su rol permite.</p>
+        <ul class="tags"><li>Telegram</li><li>Odoo</li><li>Gmail</li><li>Claude</li><li>Voz a texto</li></ul>
+        <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20el%20bot%20de%20Telegram" target="_blank" rel="noopener">Quiero el bot de Telegram <span class="arr">↗</span></a></div>
+      </div>
+      <aside class="log" aria-label="Chat del equipo de ejemplo">
+        <div class="cab"><span>chat del equipo · ejemplo</span><span><i class="dot"></i>conectado</span></div>
+        <p class="eq">¿Cuánto stock libre queda del filtro LF3349?</p>
+        <p class="bot">Quedan 12 unidades libres en bodega central. Hay 4 reservadas para un pedido de hoy.</p>
+        <p class="eq">Prepara la orden de compra por 20 más</p>
+        <p class="bot">Lista en borrador para el proveedor habitual. ¿La envío a aprobación?</p>
+        <p class="eq">Sí</p>
+        <p class="bot">Enviada. Te aviso cuando la aprueben.</p>
+      </aside>
+    </article>
 
-        <!-- MARCAS -->
-        <section id="marcas"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <h3 class="reveal-up tw-text-center tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                Dos marcas, un mismo autor
-            </h3>
-            <p class="reveal-up tw-mt-3 tw-max-w-[600px] tw-text-center tw-text-gray-400">
-                Autopiloto y Sincroniza son marcas hermanas, hechas por Miguel Valenzuela Parada. Una automatiza tu trabajo; la otra conecta tus sistemas.
-            </p>
-            <div class="tw-mt-12 tw-grid tw-w-full tw-max-w-[1000px] tw-grid-cols-2 tw-gap-6 max-md:tw-grid-cols-1">
-                <a href="#bot" class="reveal-up tw-flex tw-flex-col tw-gap-4 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-8 tw-transition-colors hover:tw-border-cyan-400/60">
-                    <span class="tw-text-4xl tw-font-bold tw-text-cyan-400">Autopiloto</span>
-                    <span class="tw-text-lg tw-font-semibold">Automatizaciones que trabajan solas</span>
-                    <p class="tw-text-sm tw-text-gray-400">Lo que hoy hace una persona a mano, repetido todos los días, lo hace un sistema con tus reglas.</p>
-                    <ul class="tw-flex tw-flex-col tw-gap-2 tw-text-sm tw-text-gray-300"><li class="tw-flex tw-gap-2"><i class="bi bi-check2 tw-text-cyan-400"></i>Bot de WhatsApp que cotiza, cobra y registra</li><li class="tw-flex tw-gap-2"><i class="bi bi-check2 tw-text-cyan-400"></i>Procesos operados con Claude Code</li></ul>
-                    <span class="tw-mt-auto tw-flex tw-place-items-center tw-gap-2 tw-font-medium tw-text-cyan-400">Ver Autopiloto <i class="bi bi-arrow-down"></i></span>
-                </a>
-                <a href="#odoo" class="reveal-up tw-flex tw-flex-col tw-gap-4 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-8 tw-transition-colors hover:tw-border-violet-400/60">
-                    <span class="tw-text-4xl tw-font-bold tw-text-violet-400">Sincroniza</span>
-                    <span class="tw-text-lg tw-font-semibold">Conexiones entre tus sistemas</span>
-                    <p class="tw-text-sm tw-text-gray-400">Tus sistemas dejan de ser islas: el dato se escribe una vez y llega a donde tiene que llegar.</p>
-                    <ul class="tw-flex tw-flex-col tw-gap-2 tw-text-sm tw-text-gray-300"><li class="tw-flex tw-gap-2"><i class="bi bi-check2 tw-text-violet-400"></i>Odoo ERP implementado y extendido</li><li class="tw-flex tw-gap-2"><i class="bi bi-check2 tw-text-violet-400"></i>Correo de Google conectado a tu operación</li><li class="tw-flex tw-gap-2"><i class="bi bi-check2 tw-text-violet-400"></i>Bot de Telegram para tu equipo</li></ul>
-                    <span class="tw-mt-auto tw-flex tw-place-items-center tw-gap-2 tw-font-medium tw-text-violet-400">Ver Sincroniza <i class="bi bi-arrow-down"></i></span>
-                </a>
-            </div>
-        </section>
+    <div style="margin-top:clamp(40px,5vw,72px)">
+      <span class="idx">SYN / 04 · QUÉ CONECTO</span>
+      <ul class="conecto" style="margin-top:14px">
+        <li>WhatsApp</li><li>Telegram</li><li>Gmail y Google Workspace</li><li>Odoo ERP</li><li>Claude y Claude Code</li><li>Webpay</li><li>Shopify</li><li>PostgreSQL</li><li>Power BI</li><li>Python</li><li>Go</li><li>TypeScript</li><li>AWS y GCP</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
+<section id="servicios">
+  <div class="wrap">
+    <div class="cab-sec">
+      <div><span class="idx">03 / SERVICIOS</span><h2>Servicios a medida</h2></div>
+      <p>¿No calzas en Autopiloto ni en Sincroniza? También hago servicios de tecnología a la medida de tu operación.</p>
+    </div>
+    <ul class="lista">
+      <li><span class="idx">01</span><h3>Odoo ERP</h3><p>Implementación, soporte y módulos a medida: ventas, compras, inventario, contabilidad, sitio web y ecommerce. Migraciones y saneamiento de datos incluidos.</p></li>
+      <li><span class="idx">02</span><h3>Automatización de procesos</h3><p>Elimino tareas manuales repetitivas: cargas masivas de productos y precios, generación de documentos, alertas operativas y flujos de aprobación. Menos horas de planilla, menos errores.</p></li>
+      <li><span class="idx">03</span><h3>Integraciones de sistemas</h3><p>Conecto sistemas que no conversan entre sí: ERP con ecommerce, APIs de proveedores, bancos, servicios estatales y planillas. REST, GraphQL, SOAP y sincronizaciones programadas.</p></li>
+      <li><span class="idx">04</span><h3>Business Intelligence</h3><p>Reportería automática que llega sola: dashboards en Power BI, informes diarios por correo, control de stock, ventas y rentabilidad. Los datos que necesitas, cuando los necesitas.</p></li>
+      <li><span class="idx">05</span><h3>Canales de atención automatizados</h3><p>Bots de WhatsApp y Telegram conectados a tu operación: consultas de stock, estado de pedidos, informes de servicio técnico y notificaciones a clientes, directo desde tu ERP.</p></li>
+      <li><span class="idx">06</span><h3>Ecommerce</h3><p>Tiendas sobre Odoo Website y Shopify: catálogo, fichas técnicas, medios de pago y sincronización de stock y precios con tu sistema de gestión.</p></li>
+    </ul>
+  </div>
+</section>
 
-        <!-- BOT DE WHATSAPP -->
-        <section id="bot"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <span class="reveal-up tw-mb-4 tw-rounded-full tw-border tw-border-solid tw-border-cyan-400/40 tw-px-4 tw-py-1 tw-text-sm tw-font-medium tw-text-cyan-400">Autopiloto</span>
-            <h3 class="reveal-up tw-text-center tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                Bot de WhatsApp para ventas y servicio técnico
-            </h3>
-            <p class="reveal-up tw-mt-3 tw-max-w-[600px] tw-text-center tw-text-gray-400">
-                Tu WhatsApp cotiza, cobra y registra la venta mientras duermes. Para empresas que venden por WhatsApp y usan Odoo.
-            </p>
-            <div class="tw-mt-12 tw-grid tw-w-full tw-max-w-[1200px] tw-grid-cols-2 tw-gap-10 max-lg:tw-grid-cols-1">
-                <div class="reveal-up tw-flex tw-flex-col tw-gap-6">
-                    <ol class="tw-flex tw-flex-col tw-gap-5">
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">01</span>
-                            <div><h4 class="tw-font-semibold">Entiende el pedido</h4><p class="tw-text-sm tw-text-gray-400">Pide el número de parte o los datos del equipo antes de cotizar.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">02</span>
-                            <div><h4 class="tw-font-semibold">Consulta tu ERP</h4><p class="tw-text-sm tw-text-gray-400">Revisa stock físico libre y lista de precios en Odoo en el momento.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">03</span>
-                            <div><h4 class="tw-font-semibold">Cotiza y cobra</h4><p class="tw-text-sm tw-text-gray-400">Con stock, crea la venta y envía PDF, QR y enlace de pago con tarjeta.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">04</span>
-                            <div><h4 class="tw-font-semibold">Deriva lo difícil</h4><p class="tw-text-sm tw-text-gray-400">Sin stock o con dudas, lo pasa a compras o al vendedor con el caso resumido.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">05</span>
-                            <div><h4 class="tw-font-semibold">Avisa y registra</h4><p class="tw-text-sm tw-text-gray-400">Informa el estado del pedido y guarda cada conversación como oportunidad.</p></div>
-                        </li>
-                    </ol>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        No reemplaza al vendedor: resuelve solo lo que tiene respuesta clara y le entrega al equipo lo demás, ya ordenado. Se instala sobre tu número, con tus precios y tus reglas, por un precio cerrado más soporte mensual.
-                    </p>
-                    <a
-                        href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20el%20bot%20de%20WhatsApp" target="_blank" rel="noopener"
-                        class="tw-flex tw-h-[46px] tw-w-max tw-place-items-center tw-gap-2 tw-rounded-full tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-6 tw-font-medium tw-text-white tw-transition-transform hover:tw-scale-105"
-                    >
-                        <span>Quiero el bot</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="reveal-up tw-h-max tw-w-full tw-overflow-hidden tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-shadow-2xl tw-shadow-cyan-500/10">
-                    <div class="tw-flex tw-place-items-center tw-gap-2 tw-border-b tw-border-solid tw-border-gray-700/60 tw-bg-[#111a2e] tw-px-4 tw-py-3">
-                        <i class="bi bi-whatsapp tw-text-green-500"></i>
-                        <span class="tw-text-xs tw-text-gray-500">Conversación de ejemplo</span>
-                    </div>
-                    <div class="tw-flex tw-flex-col tw-gap-3 tw-p-5 tw-text-sm chat-vivo">
-                        <p class="tw-max-w-[85%] tw-self-start tw-rounded-xl tw-rounded-bl-sm tw-bg-[#111a2e] tw-px-4 tw-py-2 tw-text-gray-200">Buenas tardes, necesito un filtro de aceite, N° de parte LF3349</p>
-                        <p class="tw-max-w-[85%] tw-self-end tw-rounded-xl tw-rounded-br-sm tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-4 tw-py-2 tw-text-white">Buenas tardes. Tengo el filtro LF3349 con entrega inmediata. ¿Cuántas unidades necesita?</p>
-                        <p class="tw-max-w-[85%] tw-self-start tw-rounded-xl tw-rounded-bl-sm tw-bg-[#111a2e] tw-px-4 tw-py-2 tw-text-gray-200">4 unidades, con factura</p>
-                        <p class="tw-max-w-[85%] tw-self-end tw-rounded-xl tw-rounded-br-sm tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-4 tw-py-2 tw-text-white">Listo. Le envío la cotización en PDF con el enlace para pagar con tarjeta.</p>
-                        <p class="tw-max-w-[85%] tw-self-start tw-rounded-xl tw-rounded-bl-sm tw-bg-[#111a2e] tw-px-4 tw-py-2 tw-text-gray-200">Pagado 👍</p>
-                        <p class="tw-max-w-[85%] tw-self-end tw-rounded-xl tw-rounded-br-sm tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-4 tw-py-2 tw-text-white">Pago recibido. Le adjunto la factura y le aviso cuando el pedido esté listo.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="proceso">
+  <div class="wrap">
+    <div class="cab-sec">
+      <div><span class="idx">04 / PROCESO</span><h2>Cómo trabajo</h2></div>
+      <p>Un proceso simple, con entregas rápidas y medibles.</p>
+    </div>
+    <ul class="lista">
+      <li><span class="idx">01</span><h3>Diagnóstico</h3><p>Conversamos sobre tu proceso más lento y detecto dónde se pierde el tiempo y la plata.</p></li>
+      <li><span class="idx">02</span><h3>Propuesta</h3><p>Te entrego una propuesta concreta con alcance, plazos y precio cerrado. Sin sorpresas.</p></li>
+      <li><span class="idx">03</span><h3>Implementación</h3><p>Desarrollo por etapas con entregas semanales que puedes probar desde el primer día.</p></li>
+      <li><span class="idx">04</span><h3>Soporte</h3><p>Acompañamiento post-entrega, monitoreo y mejoras continuas sobre lo construido.</p></li>
+    </ul>
+  </div>
+</section>
 
-        <!-- PROCESOS OPERADOS CON CLAUDE CODE -->
-        <section id="claude-code"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <span class="reveal-up tw-mb-4 tw-rounded-full tw-border tw-border-solid tw-border-cyan-400/40 tw-px-4 tw-py-1 tw-text-sm tw-font-medium tw-text-cyan-400">Autopiloto</span>
-            <h3 class="reveal-up tw-text-center tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                Procesos operados con Claude Code
-            </h3>
-            <p class="reveal-up tw-mt-3 tw-max-w-[600px] tw-text-center tw-text-gray-400">
-                Uso Claude Code como equipo de trabajo: agentes de inteligencia artificial que programan, operan y revisan tus procesos bajo reglas escritas y con aprobación humana.
-            </p>
-            <div class="tw-mt-12 tw-grid tw-w-full tw-max-w-[1200px] tw-grid-cols-2 tw-gap-10 max-lg:tw-grid-cols-1">
-                <div class="reveal-up tw-flex tw-flex-col tw-gap-6">
-                    <ol class="tw-flex tw-flex-col tw-gap-5">
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">01</span>
-                            <div><h4 class="tw-font-semibold">Una consola por área</h4><p class="tw-text-sm tw-text-gray-400">Programación, ventas y tecnología trabajan en paralelo, cada una con sus permisos y su responsable.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">02</span>
-                            <div><h4 class="tw-font-semibold">Reglas duras por escrito</h4><p class="tw-text-sm tw-text-gray-400">Qué puede tocar cada agente y qué no: producción solo lectura, nada se envía ni se publica sin orden.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">03</span>
-                            <div><h4 class="tw-font-semibold">Memoria del negocio</h4><p class="tw-text-sm tw-text-gray-400">Decisiones, clientes y pendientes quedan en una base de conocimiento que los agentes leen antes de actuar.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">04</span>
-                            <div><h4 class="tw-font-semibold">Pruebas y vuelta atrás</h4><p class="tw-text-sm tw-text-gray-400">Cada cambio lleva prueba automática, respaldo y una línea para deshacerlo.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">05</span>
-                            <div><h4 class="tw-font-semibold">Órdenes por voz o chat</h4><p class="tw-text-sm tw-text-gray-400">Pides el trabajo por Telegram o hablando, y recibes el resumen para aprobar el siguiente paso.</p></div>
-                        </li>
-                    </ol>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        Así se construyeron y se operan a diario el bot de WhatsApp, la administración del correo y los módulos de Odoo de esta página.
-                    </p>
-                    <div class="tw-flex tw-flex-wrap tw-gap-2"><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Claude Code</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Agentes y subagentes</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">MCP</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Git</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Python</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Go</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">TypeScript</span></div>
-                    <a
-                        href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20operar%20con%20Claude%20Code" target="_blank" rel="noopener"
-                        class="tw-flex tw-h-[46px] tw-w-max tw-place-items-center tw-gap-2 tw-rounded-full tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-6 tw-font-medium tw-text-white tw-transition-transform hover:tw-scale-105"
-                    >
-                        <span>Quiero operar con Claude Code</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="reveal-up tw-h-max tw-w-full tw-overflow-hidden tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-shadow-2xl tw-shadow-cyan-500/10">
-                    <div class="tw-flex tw-place-items-center tw-gap-2 tw-border-b tw-border-solid tw-border-gray-700/60 tw-bg-[#111a2e] tw-px-4 tw-py-3">
-                        <i class="bi bi-terminal-fill tw-text-cyan-400"></i>
-                        <span class="tw-text-xs tw-text-gray-500">consola ventas, ejemplo</span>
-                    </div>
-                    <div class="tw-flex tw-flex-col tw-gap-3 tw-p-5 tw-text-sm tw-font-mono max-md:tw-text-xs">
-                        <p class="tw-text-gray-400"><span class="tw-text-cyan-400">&gt;</span> revisa los pedidos sin responder de hoy</p>
-                        <p class="tw-text-green-400">✓ 14 conversaciones leídas</p>
-                        <p class="tw-text-green-400">✓ 3 cotizaciones preparadas en el ERP</p>
-                        <p class="tw-text-green-400">✓ 566 pruebas automáticas en verde</p>
-                        <p class="tw-text-yellow-400">⏸ 1 envío espera tu aprobación</p>
-                        <p class="tw-text-gray-500">Respaldo creado. Para deshacer: una línea.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="sobre-mi">
+  <div class="wrap">
+    <div class="cab-sec">
+      <div><span class="idx">05 / SOBRE MÍ</span><h2>Miguel Valenzuela</h2></div>
+      <p>Ingeniero de software y analista de datos. Chile. La persona que te cotiza es la misma que escribe el código y la que responde cuando algo falla.</p>
+    </div>
+    <div class="sobre">
+      <dl class="ficha">
+        <dt>Rol</dt><dd>Ingeniero de Software · Analista de datos</dd>
+        <dt>Sectores</dt><dd>Banca · Telecomunicaciones · Sector público · Industria y comercio</dd>
+        <dt>Base</dt><dd>Santiago, Chile</dd>
+        <dt>Enlaces</dt><dd><a href="https://github.com/cyphertechnologiesinc-star" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/miguelvalenzuelaparada" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:miguel.valenzuela531@gmail.com">Correo</a></dd>
+      </dl>
+      <div class="texto">
+        <p>Los últimos años he construido tecnología en mundos bien distintos: banca de inversión, telecomunicaciones, sector público e industria.</p>
+        <p>Ese recorrido me dejó una convicción: la mayoría de las empresas no necesita más gente digitando. Necesita <strong>sistemas que conversen entre sí</strong> y <strong>procesos que corran solos</strong>. Hoy me dedico exactamente a eso: automatizo operaciones, implemento y extiendo Odoo ERP, integro sistemas y construyo la reportería que los gerentes leen cada mañana sin que nadie la arme.</p>
+        <p>Trabajo directo, sin intermediarios. Si te compartieron esta página, probablemente hay un proceso que duele. <a href="#contacto" style="border-bottom:1px solid var(--line);color:var(--ink)">Escríbeme y lo miramos.</a></p>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <!-- ODOO ERP IMPLEMENTADO Y EXTENDIDO -->
-        <section id="odoo"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <span class="reveal-up tw-mb-4 tw-rounded-full tw-border tw-border-solid tw-border-violet-400/40 tw-px-4 tw-py-1 tw-text-sm tw-font-medium tw-text-violet-400">Sincroniza</span>
-            <h3 class="reveal-up tw-text-center tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                Odoo ERP implementado y extendido
-            </h3>
-            <p class="reveal-up tw-mt-3 tw-max-w-[600px] tw-text-center tw-text-gray-400">
-                Odoo como centro de la operación: ventas, compras, inventario, contabilidad, servicio técnico y sitio web, con módulos a medida cuando el estándar no alcanza.
-            </p>
-            <div class="tw-mt-12 tw-grid tw-w-full tw-max-w-[1200px] tw-grid-cols-2 tw-gap-10 max-lg:tw-grid-cols-1">
-                <div class="reveal-up tw-flex tw-flex-col tw-gap-6 lg:tw-order-2">
-                    <ol class="tw-flex tw-flex-col tw-gap-5">
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">01</span>
-                            <div><h4 class="tw-font-semibold">Implementación y migración</h4><p class="tw-text-sm tw-text-gray-400">Puesta en marcha, carga y saneamiento de datos, y migración entre versiones.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">02</span>
-                            <div><h4 class="tw-font-semibold">Módulos a medida</h4><p class="tw-text-sm tw-text-gray-400">Informes de gerencia, flujo de compras, informes de servicio técnico y reglas propias de tu negocio.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">03</span>
-                            <div><h4 class="tw-font-semibold">Sitio web y tienda</h4><p class="tw-text-sm tw-text-gray-400">Catálogo, fichas técnicas, pago con tarjeta y stock y precios siempre sincronizados.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">04</span>
-                            <div><h4 class="tw-font-semibold">Integraciones</h4><p class="tw-text-sm tw-text-gray-400">Odoo conectado a WhatsApp, Telegram, Gmail, bancos, proveedores y servicios del Estado.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">05</span>
-                            <div><h4 class="tw-font-semibold">Cambios sin sustos</h4><p class="tw-text-sm tw-text-gray-400">Todo se prueba en un ambiente de ensayo antes de llegar a producción.</p></div>
-                        </li>
-                    </ol>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        Trabajo con Odoo Enterprise y Community, en Odoo.sh o en servidor propio.
-                    </p>
-                    <div class="tw-flex tw-flex-wrap tw-gap-2"><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Odoo 17, 18 y 19</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Odoo.sh</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">PostgreSQL</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Python</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Webpay</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Shopify</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Power BI</span></div>
-                    <a
-                        href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20mejorar%20mi%20Odoo" target="_blank" rel="noopener"
-                        class="tw-flex tw-h-[46px] tw-w-max tw-place-items-center tw-gap-2 tw-rounded-full tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-6 tw-font-medium tw-text-white tw-transition-transform hover:tw-scale-105"
-                    >
-                        <span>Quiero mejorar mi Odoo</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="reveal-up tw-h-max tw-w-full tw-overflow-hidden tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-shadow-2xl tw-shadow-cyan-500/10">
-                    <div class="tw-flex tw-place-items-center tw-gap-2 tw-border-b tw-border-solid tw-border-gray-700/60 tw-bg-[#111a2e] tw-px-4 tw-py-3">
-                        <i class="bi bi-box-seam-fill tw-text-violet-400"></i>
-                        <span class="tw-text-xs tw-text-gray-500">Pedido de venta, ejemplo</span>
-                    </div>
-                    <div class="tw-flex tw-flex-col tw-gap-3 tw-p-5 tw-text-sm">
-                        <p class="tw-text-gray-300">Pedido S00123 · <span class="tw-text-green-400">Pagado</span></p>
-                        <p class="tw-text-gray-500">Origen: conversación de WhatsApp</p>
-                        <p class="tw-text-green-400">✓ Stock reservado en bodega</p>
-                        <p class="tw-text-green-400">✓ Factura emitida y enviada al cliente</p>
-                        <p class="tw-text-green-400">✓ Orden de compra creada para lo que falta</p>
-                        <p class="tw-text-gray-500">Nadie digitó nada dos veces.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="blog">
+  <div class="wrap">
+    <div class="cab-sec">
+      <div><span class="idx">06 / BLOG</span><h2>Ideas prácticas</h2></div>
+      <p>Sobre automatización, Odoo y datos. Sin humo.</p>
+    </div>
+    <ul class="posts">
+      <li><a href="./blog/senales-para-automatizar.html"><span class="mono">19 sept 2026 · Automatización</span><div><h3>5 señales de que tu empresa necesita automatizar (ya)</h3><p>Si tu equipo pasa las mañanas copiando datos entre planillas, este artículo es para ti.</p></div><span class="arr">↗</span></a></li>
+      <li><a href="./blog/odoo-para-pymes.html"><span class="mono">19 sept 2026 · Odoo ERP</span><div><h3>Odoo ERP: por qué tantas pymes chilenas lo están adoptando</h3><p>Qué es, qué resuelve y qué mirar antes de implementarlo en tu empresa.</p></div><span class="arr">↗</span></a></li>
+      <li><a href="./blog/reporteria-automatica.html"><span class="mono">19 sept 2026 · Datos</span><div><h3>Deja de armar el mismo Excel todos los lunes</h3><p>Cómo funciona la reportería automática y cuánto tiempo real le devuelve a tu equipo.</p></div><span class="arr">↗</span></a></li>
+    </ul>
+    <p style="margin:20px 0 0"><a class="btn" href="./blog/">Ver todos los artículos</a></p>
+  </div>
+</section>
 
-        <!-- CORREO DE GOOGLE ADMINISTRADO SOLO -->
-        <section id="correo"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <span class="reveal-up tw-mb-4 tw-rounded-full tw-border tw-border-solid tw-border-violet-400/40 tw-px-4 tw-py-1 tw-text-sm tw-font-medium tw-text-violet-400">Sincroniza</span>
-            <h3 class="reveal-up tw-text-center tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                Correo de Google administrado solo
-            </h3>
-            <p class="reveal-up tw-mt-3 tw-max-w-[600px] tw-text-center tw-text-gray-400">
-                Tu Gmail o Google Workspace ordenado, respondido y conectado a tu sistema, sin que nadie viva en la bandeja de entrada.
-            </p>
-            <div class="tw-mt-12 tw-grid tw-w-full tw-max-w-[1200px] tw-grid-cols-2 tw-gap-10 max-lg:tw-grid-cols-1">
-                <div class="reveal-up tw-flex tw-flex-col tw-gap-6 lg:tw-order-2">
-                    <ol class="tw-flex tw-flex-col tw-gap-5">
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">01</span>
-                            <div><h4 class="tw-font-semibold">Lee y clasifica</h4><p class="tw-text-sm tw-text-gray-400">Cada correo entrante queda marcado: cotización, reclamo, proveedor, pago o ruido.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">02</span>
-                            <div><h4 class="tw-font-semibold">Prepara la respuesta</h4><p class="tw-text-sm tw-text-gray-400">Deja el borrador listo en Gmail, con los datos de tu sistema, para que solo apruebes y envíes.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">03</span>
-                            <div><h4 class="tw-font-semibold">Avisa los cambios de estado</h4><p class="tw-text-sm tw-text-gray-400">Pedido confirmado, pagado o despachado: el cliente recibe un correo formal con tu marca.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">04</span>
-                            <div><h4 class="tw-font-semibold">Vigila lo que falla</h4><p class="tw-text-sm tw-text-gray-400">Detecta correos rebotados o sin respuesta y te alerta antes de que el cliente reclame.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">05</span>
-                            <div><h4 class="tw-font-semibold">Registra todo</h4><p class="tw-text-sm tw-text-gray-400">Cada correo queda asociado a su cliente, cotización o pedido en el ERP.</p></div>
-                        </li>
-                    </ol>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        Trabaja sobre tus casillas y alias actuales. Nada se envía a un cliente sin las reglas que tú defines.
-                    </p>
-                    <div class="tw-flex tw-flex-wrap tw-gap-2"><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Gmail</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Google Workspace</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Odoo</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Claude</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Telegram</span></div>
-                    <a
-                        href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20ordenar%20mi%20correo" target="_blank" rel="noopener"
-                        class="tw-flex tw-h-[46px] tw-w-max tw-place-items-center tw-gap-2 tw-rounded-full tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-6 tw-font-medium tw-text-white tw-transition-transform hover:tw-scale-105"
-                    >
-                        <span>Quiero ordenar mi correo</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="reveal-up tw-h-max tw-w-full tw-overflow-hidden tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-shadow-2xl tw-shadow-cyan-500/10">
-                    <div class="tw-flex tw-place-items-center tw-gap-2 tw-border-b tw-border-solid tw-border-gray-700/60 tw-bg-[#111a2e] tw-px-4 tw-py-3">
-                        <i class="bi bi-envelope-fill tw-text-red-400"></i>
-                        <span class="tw-text-xs tw-text-gray-500">Bandeja de entrada, ejemplo</span>
-                    </div>
-                    <div class="tw-flex tw-flex-col tw-gap-3 tw-p-5 tw-text-sm">
-                        <p class="tw-text-gray-300"><span class="tw-text-cyan-400">Cotización</span> · Solicitud de repuestos para bomba</p>
-                        <p class="tw-text-gray-500">↳ Borrador listo con precio y plazo. Falta tu aprobación.</p>
-                        <p class="tw-text-gray-300"><span class="tw-text-cyan-400">Proveedor</span> · Respuesta con precio y plazo</p>
-                        <p class="tw-text-gray-500">↳ Precio cargado en la orden de compra.</p>
-                        <p class="tw-text-gray-300"><span class="tw-text-cyan-400">Pago</span> · Comprobante de transferencia</p>
-                        <p class="tw-text-gray-500">↳ Enviado a finanzas y asociado al pedido.</p>
-                        <p class="tw-text-green-400">✓ 3 correos resueltos, 0 sin responder</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="contacto" class="contacto">
+  <div class="wrap">
+    <span class="idx">07 / CONTACTO</span>
+    <h2 style="margin-top:12px">¿Cuál es tu proceso <em>más lento?</em></h2>
+    <p>Cuéntamelo y te propongo cómo automatizarlo. La primera conversación no cuesta nada.</p>
+    <div class="acciones">
+      <a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20sobre%20un%20proceso" target="_blank" rel="noopener">Escríbeme por WhatsApp <span class="arr">↗</span></a>
+      <span class="alt">o por correo: <a href="mailto:miguel.valenzuela531@gmail.com">miguel.valenzuela531@gmail.com</a></span>
+    </div>
+  </div>
+</section>
+</main>
 
-        <!-- BOT DE TELEGRAM PARA TU EQUIPO -->
-        <section id="telegram"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <span class="reveal-up tw-mb-4 tw-rounded-full tw-border tw-border-solid tw-border-violet-400/40 tw-px-4 tw-py-1 tw-text-sm tw-font-medium tw-text-violet-400">Sincroniza</span>
-            <h3 class="reveal-up tw-text-center tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                Bot de Telegram para tu equipo
-            </h3>
-            <p class="reveal-up tw-mt-3 tw-max-w-[600px] tw-text-center tw-text-gray-400">
-                Un asistente interno: tu equipo le pregunta por Telegram y él consulta, prepara y avisa desde tu sistema.
-            </p>
-            <div class="tw-mt-12 tw-grid tw-w-full tw-max-w-[1200px] tw-grid-cols-2 tw-gap-10 max-lg:tw-grid-cols-1">
-                <div class="reveal-up tw-flex tw-flex-col tw-gap-6">
-                    <ol class="tw-flex tw-flex-col tw-gap-5">
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">01</span>
-                            <div><h4 class="tw-font-semibold">Consulta en segundos</h4><p class="tw-text-sm tw-text-gray-400">Stock, precios, estado de un pedido o de un despacho, sin abrir el ERP.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">02</span>
-                            <div><h4 class="tw-font-semibold">Prepara documentos</h4><p class="tw-text-sm tw-text-gray-400">Cotizaciones, órdenes de compra e informes listos para revisar.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">03</span>
-                            <div><h4 class="tw-font-semibold">Pide aprobación</h4><p class="tw-text-sm tw-text-gray-400">Lo que mueve plata o le llega a un cliente espera el visto bueno de quien corresponde.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">04</span>
-                            <div><h4 class="tw-font-semibold">Alerta a tiempo</h4><p class="tw-text-sm tw-text-gray-400">Pagos recibidos, correos caídos, clientes molestos o plazos vencidos llegan como aviso.</p></div>
-                        </li>
-                        <li class="tw-flex tw-gap-4">
-                            <span class="tw-text-2xl tw-font-bold tw-text-cyan-400/40">05</span>
-                            <div><h4 class="tw-font-semibold">Entiende audios</h4><p class="tw-text-sm tw-text-gray-400">Recibe notas de voz y responde con un resumen breve.</p></div>
-                        </li>
-                    </ol>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        Cada persona ve y hace solo lo que su rol permite.
-                    </p>
-                    <div class="tw-flex tw-flex-wrap tw-gap-2"><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Telegram</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Odoo</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Gmail</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Claude</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-3 tw-py-1 tw-text-xs tw-text-gray-300">Voz a texto</span></div>
-                    <a
-                        href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20el%20bot%20de%20Telegram" target="_blank" rel="noopener"
-                        class="tw-flex tw-h-[46px] tw-w-max tw-place-items-center tw-gap-2 tw-rounded-full tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-6 tw-font-medium tw-text-white tw-transition-transform hover:tw-scale-105"
-                    >
-                        <span>Quiero el bot de Telegram</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="reveal-up tw-h-max tw-w-full tw-overflow-hidden tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-shadow-2xl tw-shadow-cyan-500/10">
-                    <div class="tw-flex tw-place-items-center tw-gap-2 tw-border-b tw-border-solid tw-border-gray-700/60 tw-bg-[#111a2e] tw-px-4 tw-py-3">
-                        <i class="bi bi-telegram tw-text-cyan-400"></i>
-                        <span class="tw-text-xs tw-text-gray-500">Chat del equipo, ejemplo</span>
-                    </div>
-                    <div class="tw-flex tw-flex-col tw-gap-3 tw-p-5 tw-text-sm chat-vivo">
-                        <p class="tw-max-w-[85%] tw-self-start tw-rounded-xl tw-rounded-bl-sm tw-bg-[#111a2e] tw-px-4 tw-py-2 tw-text-gray-200">¿Cuánto stock libre queda del filtro LF3349?</p>
-                        <p class="tw-max-w-[85%] tw-self-end tw-rounded-xl tw-rounded-br-sm tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-4 tw-py-2 tw-text-white">Quedan 12 unidades libres en bodega central. Hay 4 reservadas para un pedido de hoy.</p>
-                        <p class="tw-max-w-[85%] tw-self-start tw-rounded-xl tw-rounded-bl-sm tw-bg-[#111a2e] tw-px-4 tw-py-2 tw-text-gray-200">Prepara la orden de compra por 20 más</p>
-                        <p class="tw-max-w-[85%] tw-self-end tw-rounded-xl tw-rounded-br-sm tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-4 tw-py-2 tw-text-white">Lista en borrador para el proveedor habitual. ¿La envío a aprobación?</p>
-                        <p class="tw-max-w-[85%] tw-self-start tw-rounded-xl tw-rounded-bl-sm tw-bg-[#111a2e] tw-px-4 tw-py-2 tw-text-gray-200">Sí</p>
-                        <p class="tw-max-w-[85%] tw-self-end tw-rounded-xl tw-rounded-br-sm tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-4 tw-py-2 tw-text-white">Enviada. Te aviso cuando la aprueben.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<footer>
+  <div class="wrap">
+    <span class="mono">© 2026 · Miguel Ignacio Valenzuela Parada · Chile</span>
+    <div class="links">
+      <a href="https://github.com/cyphertechnologiesinc-star" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/miguelvalenzuelaparada" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:miguel.valenzuela531@gmail.com">Correo</a>
+    </div>
+    <span class="mono"><i class="dot"></i>Sistemas · operativos</span>
+  </div>
+</footer>
 
-        <!-- QUÉ CONECTO -->
-        <section id="conecto"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <h3 class="reveal-up tw-text-center tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                Qué conecto
-            </h3>
-            <p class="reveal-up tw-mt-3 tw-max-w-[600px] tw-text-center tw-text-gray-400">
-                El cliente escribe por WhatsApp o correo, el equipo responde por Telegram, y todo queda en Odoo.
-            </p>
-            <div class="reveal-up tw-mt-10 tw-flex tw-max-w-[900px] tw-flex-wrap tw-place-content-center tw-gap-3">
-                <span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">WhatsApp</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">Telegram</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">Gmail y Google Workspace</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">Odoo ERP</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">Claude y Claude Code</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">Webpay</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">Shopify</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">PostgreSQL</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">Power BI</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">Python</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">Go</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">TypeScript</span><span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700/60 tw-px-4 tw-py-2 tw-text-sm tw-text-gray-300">AWS y GCP</span>
-            </div>
-        </section>
-
-        <!-- SERVICIOS -->
-        <section id="servicios"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <h3 class="reveal-up tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                Servicios
-            </h3>
-            <p class="reveal-up tw-mt-3 tw-max-w-[600px] tw-text-center tw-text-gray-400">
-                ¿No calzas en Autopiloto ni en Sincroniza? También hago servicios de tecnología a la medida de tu operación
-            </p>
-            <div
-                class="tw-mt-12 tw-grid tw-max-w-[1200px] tw-grid-cols-3 tw-gap-6 max-lg:tw-grid-cols-2 max-md:tw-grid-cols-1"
-            >
-                <div
-                    class="reveal-up tw-flex tw-flex-col tw-gap-3 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-6 tw-transition-colors hover:tw-border-cyan-400/60"
-                >
-                    <div class="tw-flex tw-h-[46px] tw-w-[46px] tw-place-content-center tw-place-items-center tw-rounded-lg tw-bg-gradient-to-br tw-from-cyan-400 tw-to-violet-600 tw-text-xl tw-text-white">
-                        <i class="bi bi-boxes"></i>
-                    </div>
-                    <h3 class="tw-text-xl tw-font-semibold">Odoo ERP</h3>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        Implementación, soporte y módulos a medida: ventas, compras, inventario, contabilidad, sitio web y ecommerce. Migraciones y saneamiento de datos incluidos.
-                    </p>
-                </div>
-
-                <div
-                    class="reveal-up tw-flex tw-flex-col tw-gap-3 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-6 tw-transition-colors hover:tw-border-cyan-400/60"
-                >
-                    <div class="tw-flex tw-h-[46px] tw-w-[46px] tw-place-content-center tw-place-items-center tw-rounded-lg tw-bg-gradient-to-br tw-from-cyan-400 tw-to-violet-600 tw-text-xl tw-text-white">
-                        <i class="bi bi-lightning-charge-fill"></i>
-                    </div>
-                    <h3 class="tw-text-xl tw-font-semibold">Automatización de procesos</h3>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        Elimino tareas manuales repetitivas: cargas masivas de productos y precios, generación de documentos, alertas operativas y flujos de aprobación. Menos horas de planilla, menos errores.
-                    </p>
-                </div>
-
-                <div
-                    class="reveal-up tw-flex tw-flex-col tw-gap-3 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-6 tw-transition-colors hover:tw-border-cyan-400/60"
-                >
-                    <div class="tw-flex tw-h-[46px] tw-w-[46px] tw-place-content-center tw-place-items-center tw-rounded-lg tw-bg-gradient-to-br tw-from-cyan-400 tw-to-violet-600 tw-text-xl tw-text-white">
-                        <i class="bi bi-diagram-3-fill"></i>
-                    </div>
-                    <h3 class="tw-text-xl tw-font-semibold">Integraciones de sistemas</h3>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        Conecto sistemas que no conversan entre sí: ERP con ecommerce, APIs de proveedores, bancos, servicios estatales y planillas. REST, GraphQL, SOAP y sincronizaciones programadas.
-                    </p>
-                </div>
-
-                <div
-                    class="reveal-up tw-flex tw-flex-col tw-gap-3 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-6 tw-transition-colors hover:tw-border-cyan-400/60"
-                >
-                    <div class="tw-flex tw-h-[46px] tw-w-[46px] tw-place-content-center tw-place-items-center tw-rounded-lg tw-bg-gradient-to-br tw-from-cyan-400 tw-to-violet-600 tw-text-xl tw-text-white">
-                        <i class="bi bi-bar-chart-fill"></i>
-                    </div>
-                    <h3 class="tw-text-xl tw-font-semibold">Business Intelligence</h3>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        Reportería automática que llega sola: dashboards en Power BI, informes diarios por correo, control de stock, ventas y rentabilidad. Los datos que necesitas, cuando los necesitas.
-                    </p>
-                </div>
-
-                <div
-                    class="reveal-up tw-flex tw-flex-col tw-gap-3 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-6 tw-transition-colors hover:tw-border-cyan-400/60"
-                >
-                    <div class="tw-flex tw-h-[46px] tw-w-[46px] tw-place-content-center tw-place-items-center tw-rounded-lg tw-bg-gradient-to-br tw-from-cyan-400 tw-to-violet-600 tw-text-xl tw-text-white">
-                        <i class="bi bi-whatsapp"></i>
-                    </div>
-                    <h3 class="tw-text-xl tw-font-semibold">Canales de atención automatizados</h3>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        Bots de WhatsApp y Telegram conectados a tu operación: consultas de stock, estado de pedidos, informes de servicio técnico y notificaciones a clientes, directo desde tu ERP.
-                    </p>
-                </div>
-
-                <div
-                    class="reveal-up tw-flex tw-flex-col tw-gap-3 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-6 tw-transition-colors hover:tw-border-cyan-400/60"
-                >
-                    <div class="tw-flex tw-h-[46px] tw-w-[46px] tw-place-content-center tw-place-items-center tw-rounded-lg tw-bg-gradient-to-br tw-from-cyan-400 tw-to-violet-600 tw-text-xl tw-text-white">
-                        <i class="bi bi-cart-fill"></i>
-                    </div>
-                    <h3 class="tw-text-xl tw-font-semibold">Ecommerce</h3>
-                    <p class="tw-text-sm tw-text-gray-400">
-                        Tiendas sobre Odoo Website y Shopify: catálogo, fichas técnicas, medios de pago y sincronización de stock y precios con tu sistema de gestión.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROCESO -->
-        <section id="proceso"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <h3 class="reveal-up tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                Cómo trabajo
-            </h3>
-            <p class="reveal-up tw-mt-3 tw-max-w-[600px] tw-text-center tw-text-gray-400">
-                Un proceso simple, con entregas rápidas y medibles
-            </p>
-            <div class="tw-mt-12 tw-grid tw-max-w-[1200px] tw-grid-cols-4 tw-gap-6 max-lg:tw-grid-cols-2 max-md:tw-grid-cols-1">
-                <div class="reveal-up tw-flex tw-flex-col tw-gap-2 tw-rounded-xl tw-bg-[#0d1424] tw-p-6">
-                    <span class="tw-text-4xl tw-font-bold tw-text-cyan-400/40">01</span>
-                    <h4 class="tw-text-lg tw-font-semibold">Diagnóstico</h4>
-                    <p class="tw-text-sm tw-text-gray-400">Conversamos sobre tu proceso más lento y detecto dónde se pierde el tiempo y la plata.</p>
-                </div>
-                <div class="reveal-up tw-flex tw-flex-col tw-gap-2 tw-rounded-xl tw-bg-[#0d1424] tw-p-6">
-                    <span class="tw-text-4xl tw-font-bold tw-text-cyan-400/40">02</span>
-                    <h4 class="tw-text-lg tw-font-semibold">Propuesta</h4>
-                    <p class="tw-text-sm tw-text-gray-400">Te entrego una propuesta concreta con alcance, plazos y precio cerrado. Sin sorpresas.</p>
-                </div>
-                <div class="reveal-up tw-flex tw-flex-col tw-gap-2 tw-rounded-xl tw-bg-[#0d1424] tw-p-6">
-                    <span class="tw-text-4xl tw-font-bold tw-text-cyan-400/40">03</span>
-                    <h4 class="tw-text-lg tw-font-semibold">Implementación</h4>
-                    <p class="tw-text-sm tw-text-gray-400">Desarrollo por etapas con entregas semanales que puedes probar desde el primer día.</p>
-                </div>
-                <div class="reveal-up tw-flex tw-flex-col tw-gap-2 tw-rounded-xl tw-bg-[#0d1424] tw-p-6">
-                    <span class="tw-text-4xl tw-font-bold tw-text-cyan-400/40">04</span>
-                    <h4 class="tw-text-lg tw-font-semibold">Soporte</h4>
-                    <p class="tw-text-sm tw-text-gray-400">Acompañamiento post-entrega, monitoreo y mejoras continuas sobre lo construido.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- SOBRE MÍ -->
-        <section id="sobre-mi"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <div class="tw-absolute tw-right-[-15%] tw-top-[10%] tw-h-[400px] tw-w-[400px] tw-rounded-full tw-bg-cyan-500 tw-opacity-[0.06] tw-blur-3xl"></div>
-            <div class="tw-flex tw-w-full tw-max-w-[1200px] tw-place-items-center tw-gap-12 max-lg:tw-flex-col">
-                <div class="reveal-up tw-flex tw-shrink-0 tw-flex-col tw-place-items-center tw-gap-4">
-                    <div class="tw-flex tw-h-[180px] tw-w-[180px] tw-place-content-center tw-place-items-center tw-rounded-full tw-bg-gradient-to-br tw-from-cyan-400 tw-to-violet-600 tw-text-7xl tw-font-bold tw-text-white">
-                        MV
-                    </div>
-                    <div class="tw-flex tw-flex-col tw-place-items-center tw-gap-1">
-                        <span class="tw-text-xl tw-font-semibold">Miguel Valenzuela</span>
-                        <span class="tw-text-sm tw-text-gray-400">Ingeniero de Software · Chile</span>
-                    </div>
-                    <div class="tw-flex tw-gap-4 tw-text-xl">
-                        <a href="https://github.com/cyphertechnologiesinc-star" aria-label="Github" class="tw-text-gray-400 tw-transition-colors hover:tw-text-cyan-400"><i class="bi bi-github"></i></a>
-                        <a href="https://linkedin.com/in/miguelvalenzuelaparada" aria-label="LinkedIn" class="tw-text-gray-400 tw-transition-colors hover:tw-text-cyan-400"><i class="bi bi-linkedin"></i></a>
-                        <a href="mailto:miguel.valenzuela531@gmail.com" aria-label="email" class="tw-text-gray-400 tw-transition-colors hover:tw-text-cyan-400"><i class="bi bi-envelope-fill"></i></a>
-                    </div>
-                </div>
-                <div class="tw-flex tw-flex-col tw-gap-4">
-                    <h3 class="reveal-up tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                        Sobre <span class="tw-bg-gradient-to-r tw-from-cyan-400 tw-to-violet-500 tw-bg-clip-text tw-text-transparent">mí</span>
-                    </h3>
-                    <p class="reveal-up tw-text-gray-300">
-                        Soy Miguel Valenzuela, ingeniero de software y analista de datos chileno. Los últimos años he construido tecnología en mundos bien distintos: banca de inversión, telecomunicaciones, sector público e industria.
-                    </p>
-                    <p class="reveal-up tw-text-gray-400">
-                        Ese recorrido me dejó una convicción: la mayoría de las empresas no necesita más gente digitando — necesita <span class="tw-text-white">sistemas que conversen entre sí</span> y <span class="tw-text-white">procesos que corran solos</span>. Hoy me dedico exactamente a eso: automatizo operaciones, implemento y extiendo Odoo ERP, integro sistemas y construyo la reportería que los gerentes leen cada mañana sin que nadie la arme.
-                    </p>
-                    <p class="reveal-up tw-text-gray-400">
-                        Trabajo directo, sin intermediarios: la persona que te cotiza es la misma que escribe el código y la que responde cuando algo falla. Si te compartieron esta página, probablemente hay un proceso que duele. <a href="#contact" class="tw-text-cyan-400 hover:tw-underline">Escríbeme y lo miramos</a>.
-                    </p>
-                    <div class="reveal-up tw-mt-2 tw-flex tw-flex-wrap tw-gap-3">
-                        <span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700 tw-px-4 tw-py-1 tw-text-sm tw-text-gray-300">Banca</span>
-                        <span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700 tw-px-4 tw-py-1 tw-text-sm tw-text-gray-300">Telecomunicaciones</span>
-                        <span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700 tw-px-4 tw-py-1 tw-text-sm tw-text-gray-300">Sector público</span>
-                        <span class="tw-rounded-full tw-border tw-border-solid tw-border-gray-700 tw-px-4 tw-py-1 tw-text-sm tw-text-gray-300">Industria y comercio</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- BLOG -->
-        <section id="blog"
-            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-items-center tw-overflow-hidden tw-p-6 tw-py-16"
-        >
-            <h3 class="reveal-up tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                Blog
-            </h3>
-            <p class="reveal-up tw-mt-3 tw-max-w-[600px] tw-text-center tw-text-gray-400">
-                Ideas prácticas sobre automatización, Odoo y datos — sin humo
-            </p>
-            <div class="tw-mt-12 tw-grid tw-max-w-[1200px] tw-grid-cols-3 tw-gap-6 max-lg:tw-grid-cols-2 max-md:tw-grid-cols-1">
-                <a href="./blog/senales-para-automatizar.html"
-                    class="reveal-up tw-flex tw-flex-col tw-gap-3 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-6 tw-transition-colors hover:tw-border-cyan-400/60"
-                >
-                    <span class="tw-text-xs tw-text-gray-500">19 sept 2026 · Automatización</span>
-                    <h4 class="tw-text-lg tw-font-semibold tw-text-white">5 señales de que tu empresa necesita automatizar (ya)</h4>
-                    <p class="tw-text-sm tw-text-gray-400">Si tu equipo pasa las mañanas copiando datos entre planillas, este artículo es para ti.</p>
-                    <span class="tw-mt-auto tw-text-sm tw-text-cyan-400">Leer artículo →</span>
-                </a>
-                <a href="./blog/odoo-para-pymes.html"
-                    class="reveal-up tw-flex tw-flex-col tw-gap-3 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-6 tw-transition-colors hover:tw-border-cyan-400/60"
-                >
-                    <span class="tw-text-xs tw-text-gray-500">19 sept 2026 · Odoo ERP</span>
-                    <h4 class="tw-text-lg tw-font-semibold tw-text-white">Odoo ERP: por qué tantas pymes chilenas lo están adoptando</h4>
-                    <p class="tw-text-sm tw-text-gray-400">Qué es, qué resuelve y qué mirar antes de implementarlo en tu empresa.</p>
-                    <span class="tw-mt-auto tw-text-sm tw-text-cyan-400">Leer artículo →</span>
-                </a>
-                <a href="./blog/reporteria-automatica.html"
-                    class="reveal-up tw-flex tw-flex-col tw-gap-3 tw-rounded-xl tw-border tw-border-solid tw-border-gray-700/60 tw-bg-[#0d1424] tw-p-6 tw-transition-colors hover:tw-border-cyan-400/60"
-                >
-                    <span class="tw-text-xs tw-text-gray-500">19 sept 2026 · Datos</span>
-                    <h4 class="tw-text-lg tw-font-semibold tw-text-white">Deja de armar el mismo Excel todos los lunes</h4>
-                    <p class="tw-text-sm tw-text-gray-400">Cómo funciona la reportería automática y cuánto tiempo real le devuelve a tu equipo.</p>
-                    <span class="tw-mt-auto tw-text-sm tw-text-cyan-400">Leer artículo →</span>
-                </a>
-            </div>
-            <a href="./blog/" class="reveal-up tw-mt-8 tw-flex tw-h-[44px] tw-place-items-center tw-gap-2 tw-rounded-full tw-border tw-border-solid tw-border-gray-600 tw-px-6 tw-text-gray-300 tw-transition-colors hover:tw-border-cyan-400 hover:tw-text-cyan-300">
-                Ver todos los artículos <i class="bi bi-arrow-right"></i>
-            </a>
-        </section>
-
-        <!-- CONTACTO -->
-        <section
-            class="tw-relative tw-flex tw-min-h-[70vh] tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-content-center tw-place-items-center tw-overflow-hidden tw-p-6"
-            id="contact"
-        >
-            <div class="tw-absolute tw-left-[30%] tw-top-[20%] tw-h-[400px] tw-w-[400px] tw-rounded-full tw-bg-violet-600 tw-opacity-[0.08] tw-blur-3xl"></div>
-            <div
-                class="tw-mt-8 tw-flex tw-flex-col tw-place-items-center tw-gap-5"
-            >
-                <div
-                    class="reveal-up tw-mt-5 tw-flex tw-flex-col tw-gap-3 tw-text-center"
-                >
-                    <h2 class="tw-text-5xl tw-font-bold max-lg:tw-text-3xl">
-                        ¿Cuál es tu proceso <span class="tw-bg-gradient-to-r tw-from-cyan-400 tw-to-violet-500 tw-bg-clip-text tw-text-transparent">más lento</span>?
-                    </h2>
-                    <p class="tw-text-gray-400">Cuéntamelo y te propongo cómo automatizarlo. La primera conversación no cuesta nada.</p>
-                </div>
-
-                <a
-                    href="mailto:miguel.valenzuela531@gmail.com"
-                    aria-label="email"
-                    class="reveal-up tw-mt-4 tw-flex tw-h-[50px] tw-place-items-center tw-gap-2 tw-rounded-full tw-bg-gradient-to-r tw-from-cyan-500 tw-to-violet-600 tw-px-8 tw-text-lg tw-font-medium tw-text-white tw-transition-transform hover:tw-scale-105"
-                >
-                    <span>Escríbeme</span>
-                    <i class="bi bi-envelope-fill"></i>
-                </a>
-
-                <div
-                    class="tw-mt-8 tw-flex tw-flex-wrap tw-place-content-center tw-gap-10 max-md:tw-flex-col max-md:tw-gap-4"
-                >
-                    <div class="reveal-up tw-flex tw-place-items-center tw-gap-2 tw-text-gray-400">
-                        <i class="bi bi-envelope-fill tw-text-cyan-400"></i>
-                        miguel.valenzuela531@gmail.com
-                    </div>
-                    <div class="reveal-up tw-flex tw-place-items-center tw-gap-2 tw-text-gray-400">
-                        <i class="bi bi-github tw-text-cyan-400"></i>
-                        github.com/cyphertechnologiesinc-star
-                    </div>
-                    <div class="reveal-up tw-flex tw-place-items-center tw-gap-2 tw-text-gray-400">
-                        <i class="bi bi-linkedin tw-text-cyan-400"></i>
-                        linkedin.com/in/miguelvalenzuelaparada
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <hr class="tw-mt-4 tw-border-gray-800" />
-
-        <footer
-            class="tw-mt-auto tw-flex tw-min-h-[100px] tw-w-full tw-place-content-around tw-place-items-center tw-gap-3 tw-p-[2%] tw-px-[10%] max-md:tw-flex-col"
-        >
-            <div class="tw-flex tw-gap-6 tw-text-2xl">
-                <a href="https://github.com/cyphertechnologiesinc-star" aria-label="Github" class="tw-text-gray-400 tw-transition-colors hover:tw-text-cyan-400">
-                    <i class="bi bi-github"></i>
-                </a>
-                <a
-                    href="https://linkedin.com/in/miguelvalenzuelaparada"
-                    aria-label="LinkedIn"
-                    class="tw-text-gray-400 tw-transition-colors hover:tw-text-cyan-400"
-                >
-                    <i class="bi bi-linkedin"></i>
-                </a>
-                <a
-                    href="mailto:miguel.valenzuela531@gmail.com"
-                    aria-label="email"
-                    class="tw-text-gray-400 tw-transition-colors hover:tw-text-cyan-400"
-                >
-                    <i class="bi bi-envelope-fill"></i>
-                </a>
-            </div>
-            <p class="tw-text-gray-500">© 2026 Miguel Ignacio Valenzuela Parada</p>
-        </footer>
-
-        <style>
-            /* Conversaciones de ejemplo: los mensajes aparecen uno a uno al llegar a la sección */
-            .chat-vivo.armado > p { opacity: 0; transform: translateY(8px); transition: opacity .35s, transform .35s; }
-            .chat-vivo.armado > p.ver { opacity: 1; transform: none; }
-        </style>
-        <script>
-            { const seccion = { "autopiloto.cl": "#bot", "sincroniza.cl": "#odoo" }[location.hostname.replace(/^www\./, "")]; if (seccion && !location.hash) location.hash = seccion; }
-            (() => {
-                if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
-                const vigia = new IntersectionObserver((entradas) => entradas.forEach((e) => {
-                    if (!e.isIntersecting) return;
-                    vigia.unobserve(e.target);
-                    [...e.target.children].forEach((m, i) => setTimeout(() => m.classList.add("ver"), 400 + i * 1100));
-                }), { threshold: 0.35 });
-                document.querySelectorAll(".chat-vivo").forEach((c) => { c.classList.add("armado"); vigia.observe(c); });
-            })();
-        </script>
-    </body>
-
-    <script
-        src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.0/gsap.min.js"
-        integrity="sha512-B1lby8cGcAUU3GR+Fd809/ZxgHbfwJMp0jLTVfHiArTuUt++VqSlJpaJvhNtRf3NERaxDNmmxkdx2o+aHd4bvw=="
-        crossorigin="anonymous"
-        referrerpolicy="no-referrer"
-    ></script>
-    <script
-        src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.0/ScrollTrigger.min.js"
-        integrity="sha512-AY2+JxnBETJ0wcXnLPCcZJIJx0eimyhz3OJ55k2Jx4RtYC+XdIi2VtJQ+tP3BaTst4otlGG1TtPJ9fKrAUnRdQ=="
-        crossorigin="anonymous"
-        referrerpolicy="no-referrer"
-    ></script>
-
-    <script src="./index.js"></script>
+<script>
+// autopiloto.cl y sincroniza.cl abren en su marca; el menú móvil se cierra al elegir.
+(function(){var s={"autopiloto.cl":"#autopiloto","sincroniza.cl":"#sincroniza"}[location.hostname.replace(/^www\./,"")];if(s&&!location.hash)location.replace(s);
+var m=document.getElementById("menu");document.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){m.checked=false;});});})();
+</script>
+</body>
 </html>
