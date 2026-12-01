@@ -97,3 +97,4 @@ nav{position:sticky;top:0;z-index:6;background:var(--cua-papel);padding:14px 0 1
 .pliegue summary::-webkit-details-marker{display:none}
 .pliegue summary::after{content:"+";margin-left:auto;font-size:1.125rem}
 .pliegue[open] summary::after{content:"−"}
+@media(max-width:899px){nav{position:static}}
