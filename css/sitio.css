@@ -233,3 +233,4 @@ body[data-marca="sincroniza"] .esquema li.centro{border-left-color:#a78bfa}
 .log .bot{margin-left:auto;background:var(--signal);color:#fff;border-radius:14px;border-bottom-right-radius:4px}
 .log .yo::before,.log .eq::before,.log .bot::before{content:"CLIENTE";display:block;font-family:var(--mono);font-size:9px;letter-spacing:.1em;opacity:.65;margin-bottom:2px;color:inherit}
 .log .eq::before{content:"EQUIPO"}.log .bot::before{content:"BOT"}
+.pasos li .idx{white-space:nowrap}
