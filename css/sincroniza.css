@@ -126,3 +126,6 @@ footer a{color:var(--syn-tinta);text-decoration:none}footer a:hover{text-decorat
 .marco{isolation:isolate}.reticula{z-index:-1}
 section.lamina.conversacion{padding:64px var(--m)}
 @media(max-width:899px){section.lamina.conversacion{padding:48px var(--m)}}
+
+/* foto en lámina: tal cual, sin filter */
+.foto-lamina{margin:0 0 24px}.foto-lamina img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;object-position:center 30%;border:1px solid var(--syn-tinta)}

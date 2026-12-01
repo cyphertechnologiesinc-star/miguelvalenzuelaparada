@@ -84,3 +84,7 @@ footer a{color:var(--cua-boli)}
 @media(max-width:1099px){.hoja{max-width:calc(68ch + 2*var(--m))}}
 
 .frase{max-width:30ch}
+
+/* recortes pegados en el cuaderno */
+.recorte{grid-column:1;margin:8px 0 32px;max-width:68ch}.recorte img{display:block;width:100%;height:auto;border:1px solid color-mix(in srgb,var(--cua-tinta) 30%,transparent);transform:rotate(-.6deg)}.recorte:nth-of-type(even) img{transform:rotate(.6deg)}.recorte figcaption{font:400 var(--cua-t-nota)/1.5 var(--cua-mono);color:var(--cua-lapiz);margin-top:10px}
+@media(max-width:600px){.recorte img{transform:none}}
