@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Miguel Valenzuela · prototipo · Cuaderno</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--cua-papel:#FBF8F1;--cua-cuadricula:#E6E1D6;--cua-tinta:#1C1B18;--cua-boli:#2B4C9B;--cua-rojo:#B3261E;--cua-lapiz:#7A756B;
+--cua-serif:"Newsreader",Georgia,serif;--cua-mono:"IBM Plex Mono",ui-monospace,monospace;
+--cua-t-nota:.8125rem;--cua-t-texto:1.125rem;--cua-t-lead:1.3125rem;--cua-t-titulo:1.75rem;--cua-t-frase:clamp(1.75rem,1.4vw + 1.25rem,2.5rem);--m:24px}
+@media(min-width:900px){:root{--m:64px}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--cua-papel) linear-gradient(var(--cua-cuadricula) 1px,transparent 1px) 0 0/100% 24px,linear-gradient(90deg,var(--cua-cuadricula) 1px,transparent 1px) 0 0/24px 100%;background-color:var(--cua-papel);color:var(--cua-tinta);font:400 var(--cua-t-texto)/1.6 var(--cua-serif)}
+.skip{position:absolute;left:-999px}.skip:focus{left:var(--m);top:8px;background:var(--cua-tinta);color:#fff;padding:8px 12px;z-index:9}
+a{color:var(--cua-boli)}:focus-visible{outline:2px solid var(--cua-boli);outline-offset:2px}
+.hoja{max-width:1180px;margin:0 auto;padding:0 var(--m)}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;padding:20px 0 12px;border-bottom:1px solid color-mix(in srgb,var(--cua-tinta) 20%,transparent);font-size:1.0625rem}
+nav .yo{color:inherit;text-decoration:none;font-weight:500}
+nav ul{display:flex;gap:20px;list-style:none;padding:0;margin-left:auto}nav li a{color:inherit;text-decoration:none;padding:12px 0;display:inline-block}
+nav li a[aria-current]{text-decoration:underline;text-decoration-color:var(--cua-boli);text-underline-offset:4px}
+@media(max-width:600px){nav ul{margin-left:0;flex-wrap:wrap}}
+.entrada{display:grid;grid-template-columns:minmax(0,68ch) 240px;column-gap:48px;padding:56px 0 64px}
+@media(max-width:1099px){.entrada{grid-template-columns:minmax(0,68ch)}}
+.meta{grid-column:1;font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz);display:flex;gap:16px;border-top:1px solid color-mix(in srgb,var(--cua-tinta) 20%,transparent);padding-top:10px}
+.meta time{color:var(--cua-boli)}
+.frase{grid-column:1;font-size:var(--cua-t-frase);line-height:1.2;font-weight:400;letter-spacing:-.005em;margin:24px 0 24px;max-width:26ch}
+.frase em{font-style:italic}
+.cuerpo{grid-column:1}
+.cuerpo p{margin-bottom:1em}
+.cuerpo p:first-child{font-size:var(--cua-t-lead)}
+aside.nota{grid-column:2;grid-row:3;align-self:start;font:400 var(--cua-t-nota)/1.5 var(--cua-mono);color:var(--cua-lapiz);position:relative;padding-top:4px;margin-top:2.4em}
+aside.nota svg{position:absolute;left:-44px;top:14px;width:40px;height:14px;stroke:var(--cua-boli);fill:none;stroke-width:1.5;stroke-dasharray:60;stroke-dashoffset:60}
+aside.nota s{color:var(--cua-rojo);text-decoration-color:var(--cua-rojo)}
+@media(max-width:1099px){aside.nota{grid-column:1;grid-row:auto;border-left:2px solid var(--cua-boli);padding:4px 0 4px 16px;margin:8px 0 24px}aside.nota svg{display:none}}
+.diagrama{grid-column:1;margin:16px 0 8px}
+.diagrama svg{width:100%;max-width:520px;height:auto;display:block;font:12px var(--cua-mono);stroke:var(--cua-boli);fill:none;stroke-width:1.5;stroke-linecap:round}
+.diagrama text{fill:var(--cua-tinta);stroke:none}
+.diagrama path,.diagrama rect{stroke-dasharray:600;stroke-dashoffset:600}
+.diagrama figcaption{font:400 var(--cua-t-nota)/1.5 var(--cua-mono);color:var(--cua-lapiz);margin-top:6px}
+@media(prefers-reduced-motion:no-preference){.vivo .diagrama path,.vivo .diagrama rect{animation:trazo .6s ease-in-out forwards}.vivo aside.nota svg{animation:trazo .3s ease-out .3s forwards}}
+@media(prefers-reduced-motion:reduce){.diagrama path,.diagrama rect,aside.nota svg{stroke-dashoffset:0}}
+@keyframes trazo{to{stroke-dashoffset:0}}
+.indice{grid-column:1/-1;margin-top:40px;border-top:1px solid color-mix(in srgb,var(--cua-tinta) 20%,transparent)}
+.indice h2{font:500 var(--cua-t-titulo)/1.2 var(--cua-serif);margin:16px 0 8px}
+.indice ol{list-style:none;padding:0}
+.indice li{display:grid;grid-template-columns:7rem 1fr auto;gap:16px;padding:12px 0;border-bottom:1px solid var(--cua-cuadricula);align-items:baseline}
+.indice time,.indice .tags{font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz)}
+.indice a{color:inherit;text-decoration:none}.indice a:hover{text-decoration:underline;text-decoration-color:var(--cua-boli)}
+@media(max-width:600px){.indice li{grid-template-columns:1fr;gap:4px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="hoja">
+ <nav aria-label="Principal"><a class="yo" href="/">Miguel Valenzuela</a>
+  <ul><li><a href="#proyectos">Proyectos</a></li><li><a href="/notas/">Notas</a></li><li><a href="#laboratorio">Laboratorio</a></li><li><a href="#contacto">Contacto</a></li></ul>
+ </nav>
+ <main id="contenido" class="entrada" lang="es-CL">
+  <p class="meta"><span>Entrada 1</span><time datetime="2026-12-01">1 de diciembre de 2026</time><span>Santiago</span></p>
+  <h1 class="frase">Soy Miguel Valenzuela. Construyo sistemas que conversan entre sí y escribo aquí <em>cómo lo hago</em>.</h1>
+  <div class="cuerpo">
+   <p>Ingeniero de software y analista de datos. Desde mayo de 2026 llevo la plataforma de un distribuidor industrial en Santiago: un ERP Odoo conectado con WhatsApp, Gmail, Telegram, couriers y pagos, y un hub propio escrito en Go que decide qué puede hacer cada automatización y qué debe confirmar una persona.</p>
+   <p>Este cuaderno guarda los proyectos como los viví: el problema, las decisiones, lo que se rompió y lo que haría distinto. Las cifras son las que se pueden contar en el repositorio o en el sistema; no hay porcentajes de folleto.</p>
+   <figure class="diagrama">
+    <svg viewBox="0 0 520 150" role="img" aria-labelledby="dt dd"><title id="dt">Esquema del hub</title><desc id="dd">Un hub en Go entre Odoo y los canales: WhatsApp, Gmail, Telegram, DHL y Webpay. Una persona confirma los cambios.</desc>
+     <rect x="200" y="50" width="120" height="44" rx="2"/><text x="260" y="77" text-anchor="middle">hub (Go)</text>
+     <rect x="20" y="50" width="100" height="44" rx="2"/><text x="70" y="77" text-anchor="middle">Odoo</text>
+     <path d="M120 72 C150 70 170 74 200 72"/><path d="M320 60 C360 30 400 28 440 32"/><path d="M320 72 C360 72 400 72 440 72"/><path d="M320 84 C360 112 400 116 440 112"/>
+     <text x="446" y="36">WhatsApp · Telegram</text><text x="446" y="76">Gmail · correo</text><text x="446" y="116">DHL · Webpay</text>
+     <path d="M260 94 C258 112 262 124 260 138"/><text x="268" y="142">una persona confirma</text>
+    </svg>
+    <figcaption>Fig. 1 · Lo que hay detrás de casi todas las entradas. Dibujado para esta página, diciembre de 2026.</figcaption>
+   </figure>
+  </div>
+  <aside class="nota"><svg viewBox="0 0 40 14" aria-hidden="true"><path d="M38 7 L4 7 M10 2 L4 7 L10 12"/></svg>Este sitio también es una entrada: lo rediseñé en diciembre de 2026 junto con Sincroniza y Autopiloto, tres identidades distintas desde un solo repositorio. <s>Empecé por el CSS</s>. Qué haría distinto: empezar por el contenido.</aside>
+  <section class="indice" id="proyectos">
+   <h2>Entradas</h2>
+   <ol>
+    <li><time datetime="2026-11">nov 2026</time><a href="#">Un hub en Go que decide qué automatizar y qué confirmar</a><span class="tags">go · odoo · política de alcance</span></li>
+    <li><time datetime="2026-10">oct 2026</time><a href="#">Bot de ventas por WhatsApp: de la pregunta al pago</a><span class="tags">whatsapp · webpay · odoo</span></li>
+    <li><time datetime="2026-10">oct 2026</time><a href="#">Un asistente de Telegram que lee el correo de cada persona, y solo el suyo</a><span class="tags">telegram · gmail · permisos</span></li>
+    <li><time datetime="2026-09">sep 2026</time><a href="#">Reportería diaria para gerencia sin tocar el ERP a mano</a><span class="tags">python · pdf · launchd</span></li>
+    <li><time datetime="2026-08">ago 2026</time><a href="#">Cotización asistida de compras: RFQ a proveedores por correo</a><span class="tags">gmail · proveedores · pruebas</span></li>
+    <li><time datetime="2026-12">dic 2026</time><a href="#">Rediseñar tres sitios con tres identidades (este cuaderno)</a><span class="tags">html · css · dirección de arte</span></li>
+   </ol>
+  </section>
+ </main>
+</div>
+<script>
+(()=>{const m=document.querySelector('main');new IntersectionObserver((es,io)=>es.forEach(e=>{if(e.isIntersecting){m.classList.add('vivo');io.disconnect()}}),{threshold:.2}).observe(m)})();
+</script>
+</body>
+</html>

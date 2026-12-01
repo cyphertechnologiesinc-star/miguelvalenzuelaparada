@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Autopiloto · prototipo de hero · Libro de operaciones</title>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--aut-crema:#F4F0E8;--aut-tinta:#1A1A1A;--aut-persona:#C2410C;--aut-listo:#166534;--aut-pendiente:#78716C;--aut-marco:#D6CFC4;
+--aut-sans:"General Sans",system-ui,sans-serif;--aut-mono:"JetBrains Mono",ui-monospace,monospace;
+--aut-t-estado:.8125rem;--aut-t-texto:1.0625rem;--aut-t-lead:1.25rem;--aut-t-display:clamp(2.5rem,4vw + .75rem,4rem);--m:20px}
+@media(min-width:900px){:root{--m:40px}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--aut-crema);color:var(--aut-tinta);font:400 var(--aut-t-texto)/1.5 var(--aut-sans);-webkit-font-smoothing:antialiased}
+.skip{position:absolute;left:-999px}.skip:focus{left:var(--m);top:8px;background:var(--aut-tinta);color:#fff;padding:8px 12px;z-index:9}
+:focus-visible{outline:2px solid var(--aut-persona);outline-offset:2px}
+.marco{max-width:1360px;margin:0 auto;padding:0 var(--m)}
+nav{height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav .marca{font-weight:600;font-size:1.25rem;letter-spacing:-.02em;color:inherit;text-decoration:none}
+nav ul{display:flex;gap:28px;list-style:none;padding:0}nav li a{color:inherit;text-decoration:none;display:inline-block;padding:18px 0}
+nav li a[aria-current]{box-shadow:inset 0 -2px var(--aut-tinta)}
+@media(max-width:899px){nav ul{display:none}}
+.hero{display:grid;grid-template-columns:minmax(320px,1fr) 2fr;gap:40px;min-height:calc(100vh - 60px);align-items:center;padding:24px 0 64px}
+@media(max-width:899px){.hero{grid-template-columns:1fr;min-height:0;gap:32px}.hero .texto{order:2}}
+h1{font-size:var(--aut-t-display);font-weight:600;letter-spacing:-.03em;line-height:1;max-width:14ch}
+.lead{font-size:var(--aut-t-lead);margin:24px 0 32px;max-width:30rem}
+.acciones{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid var(--aut-tinta);border-radius:2px;color:var(--aut-tinta);text-decoration:none;font-weight:500}
+.btn.p{background:var(--aut-persona);border-color:var(--aut-persona);color:#fff}
+.nota{margin-top:32px;font-family:var(--aut-mono);font-size:var(--aut-t-estado);color:var(--aut-pendiente)}
+/* registro */
+.registro{border-top:1px solid var(--aut-tinta);font-size:var(--aut-t-texto)}
+.registro .cab{display:grid;grid-template-columns:7.5rem 1fr 11rem;font:500 var(--aut-t-estado)/1 var(--aut-mono);text-transform:uppercase;letter-spacing:.06em;padding:10px 0;border-bottom:1px solid var(--aut-tinta)}
+.registro ol{list-style:none;padding:0}
+.registro li{display:grid;grid-template-columns:7.5rem 1fr 11rem;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--aut-marco);min-height:52px}
+.registro time,.registro .estado{font-family:var(--aut-mono);font-size:var(--aut-t-estado);letter-spacing:.04em;text-transform:uppercase}
+.registro .evento{position:relative;overflow:hidden}
+.registro .evento::after{content:"";position:absolute;inset:0;background:var(--aut-marco);transform-origin:left;transition:transform .42s cubic-bezier(.2,.8,.2,1)}
+.registro li.listo .evento::after,.registro li.persona .evento::after,.registro li.curso .evento::after{transform:translateX(101%)}
+.registro .estado{color:var(--aut-pendiente)}
+.registro .estado::before{content:"○ ";}
+.registro li.curso .estado{color:var(--aut-tinta)}.registro li.curso .estado::before{content:"● ";animation:parpadeo 1s steps(1) infinite}
+.registro li.persona .estado{color:var(--aut-persona)}.registro li.persona .estado::before{content:"✋ "}
+.registro li.listo .estado{color:var(--aut-listo)}.registro li.listo .estado::before{content:"✓ "}
+.registro li{opacity:.45}.registro li.curso,.registro li.persona,.registro li.listo{opacity:1}
+.registro .confirmar{display:none;min-height:44px;padding:0 14px;border:1px solid var(--aut-persona);border-radius:2px;background:#fff;color:var(--aut-persona);font:500 var(--aut-t-estado) var(--aut-mono);letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
+.registro li.persona .confirmar{display:inline-flex;align-items:center}
+.registro li.persona .estado-txt{display:none}
+.pie{display:flex;justify-content:space-between;align-items:center;padding-top:12px;font-family:var(--aut-mono);font-size:var(--aut-t-estado);color:var(--aut-pendiente)}
+.pie button{min-height:44px;padding:0 12px;border:1px solid var(--aut-marco);border-radius:2px;background:transparent;color:var(--aut-tinta);font:inherit;cursor:pointer}
+@keyframes parpadeo{50%{opacity:0}}
+@media(max-width:600px){.registro .cab{display:none}.registro li{grid-template-columns:1fr auto;grid-template-areas:"hora estado" "evento evento";row-gap:6px}.registro time{grid-area:hora}.registro .estado{grid-area:estado;justify-self:end}.registro .evento{grid-area:evento}}
+@media(prefers-reduced-motion:reduce){.registro .evento::after{transition:none;transform:translateX(101%)}.registro li{opacity:1}.registro li.curso .estado::before{animation:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="marco">
+ <nav aria-label="Principal"><a class="marca" href="/">autopiloto</a>
+  <ul><li><a href="#demo" aria-current="page">Demo</a></li><li><a href="#opera">Cómo opera</a></li><li><a href="#capacidades">Capacidades</a></li><li><a href="#control">Control</a></li><li><a href="#contacto">Contacto</a></li></ul>
+  <a class="btn" href="#contacto" style="min-height:40px">Pedir una demo</a>
+ </nav>
+ <main id="contenido" class="hero">
+  <section class="texto">
+   <h1>Trabajo que corre solo.</h1>
+   <p class="lead">Autopiloto recibe el pedido por WhatsApp, cotiza con los datos del ERP, pide la confirmación a una persona y lo deja registrado en Odoo.</p>
+   <div class="acciones"><a class="btn p" href="#contacto">Pedir una demo con mi caso</a><a class="btn" href="#opera">Ver el recorrido</a></div>
+   <p class="nota">Registro de una venta real, anonimizada. Operando en producción desde 2026.</p>
+  </section>
+  <section class="registro" id="demo" aria-label="Registro de una operación">
+   <div class="cab" aria-hidden="true"><span>Hora</span><span>Evento</span><span>Estado</span></div>
+   <ol aria-live="polite">
+    <li data-estado="listo"><time datetime="09:14:02">09:14:02</time><span class="evento">Cliente por WhatsApp: «Necesito dos válvulas de retención de 2" para la planta»</span><span class="estado"><span class="estado-txt">recibido</span></span></li>
+    <li data-estado="listo"><time datetime="09:14:05">09:14:05</time><span class="evento">Autopiloto interpreta: 2 × válvula de retención 2", uso industrial</span><span class="estado"><span class="estado-txt">interpretado</span></span></li>
+    <li data-estado="listo"><time datetime="09:14:07">09:14:07</time><span class="evento">Consulta stock, costo y precio de lista en Odoo</span><span class="estado"><span class="estado-txt">consultado</span></span></li>
+    <li data-estado="listo"><time datetime="09:14:09">09:14:09</time><span class="evento">Cotización en borrador: 2 unidades · [monto] · despacho a [comuna]</span><span class="estado"><span class="estado-txt">cotizado</span></span></li>
+    <li data-estado="persona"><time datetime="09:14:10">09:14:10</time><span class="evento">Una persona del equipo revisa precio y plazo antes de enviar</span><span class="estado"><span class="estado-txt">validado</span><button class="confirmar" type="button">Confirmar</button></span></li>
+    <li data-estado="listo"><time datetime="09:21:41">09:21:41</time><span class="evento">Cotización y enlace de pago Webpay enviados al cliente por WhatsApp y correo</span><span class="estado"><span class="estado-txt">enviado</span></span></li>
+    <li data-estado="listo"><time datetime="09:35:12">09:35:12</time><span class="evento">Pago recibido · venta confirmada en Odoo con origen WhatsApp</span><span class="estado"><span class="estado-txt">cobrado</span></span></li>
+    <li data-estado="listo"><time datetime="09:35:13">09:35:13</time><span class="evento">Aviso al equipo por Telegram · guía de despacho creada</span><span class="estado"><span class="estado-txt">registrado</span></span></li>
+   </ol>
+   <div class="pie"><span id="estado-reg">Operación en curso</span><button type="button" id="pausa" aria-pressed="false">Pausar</button></div>
+  </section>
+ </main>
+</div>
+<script>
+(()=>{
+const reg=document.querySelector('.registro'),filas=[...reg.querySelectorAll('li')],pausa=document.getElementById('pausa'),txt=document.getElementById('estado-reg');
+const reducido=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let i=0,t=null,visible=true,pausado=false,esperando=null;
+if(reducido){filas.forEach(f=>f.classList.add(f.dataset.estado));txt.textContent='Operación completa';return}
+function paso(){if(pausado||!visible)return;if(i>=filas.length){txt.textContent='Operación completa · se repite en 6 s';t=setTimeout(()=>{filas.forEach(f=>f.className='');i=0;txt.textContent='Operación en curso';paso()},6000);return}
+ const f=filas[i];f.classList.add('curso');t=setTimeout(()=>{f.classList.remove('curso');
+  if(f.dataset.estado==='persona'){f.classList.add('persona');esperando=f;txt.textContent='Esperando confirmación de una persona';t=setTimeout(()=>confirmar(f),1600)}
+  else{f.classList.add('listo');i++;t=setTimeout(paso,500)}},420)}
+function confirmar(f){if(!esperando)return;clearTimeout(t);esperando=null;f.classList.remove('persona');f.classList.add('listo');f.querySelector('.estado-txt').textContent='validado';txt.textContent='Confirmado por una persona · la operación sigue';i++;t=setTimeout(paso,500)}
+reg.addEventListener('click',e=>{const b=e.target.closest('.confirmar');if(b)confirmar(b.closest('li'))});
+pausa.addEventListener('click',()=>{pausado=!pausado;pausa.setAttribute('aria-pressed',pausado);pausa.textContent=pausado?'Reanudar':'Pausar';if(pausado){clearTimeout(t);txt.textContent='En pausa'}else{txt.textContent='Operación en curso';paso()}});
+new IntersectionObserver(es=>es.forEach(e=>{visible=e.isIntersecting;if(visible&&!pausado&&!esperando){clearTimeout(t);paso()}else if(!visible)clearTimeout(t)}),{threshold:.3}).observe(reg);
+})();
+</script>
+</body>
+</html>
