@@ -1,137 +1,209 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-CL">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sincroniza — Conexiones entre tus sistemas | Odoo ERP, correo de Google y Telegram</title>
-<meta name="description" content="Sincroniza: Odoo ERP implementado y extendido, correo de Google y Telegram conectados a tu operación, couriers por API (DHL, FedEx, Enviame) y tienda online en Odoo o Shopify con Webpay y SII. Tus sistemas dejan de ser islas. Chile.">
+<title>Sincroniza · Integración de sistemas: Odoo, WhatsApp, Gmail, Telegram, couriers y pagos</title>
+<meta name="description" content="Sincroniza conecta Odoo ERP con WhatsApp, Gmail, Telegram, couriers y pagos para que un dato escrito una vez llegue a todas partes. Planos de integración, caso real de siete meses, metodología por etapas.">
 <link rel="canonical" href="https://sincroniza.cl/">
-<link rel="icon" href="/assets/simbolo-sincroniza.svg" type="image/svg+xml">
-<meta property="og:title" content="Sincroniza — Conexiones entre tus sistemas | Odoo ERP, correo de Google y Telegram">
-<meta property="og:description" content="Sincroniza: Odoo ERP implementado y extendido, correo de Google y Telegram conectados a tu operación, couriers por API (DHL, FedEx, Enviame) y tienda online en Odoo o Shopify con Webpay y SII. Tus sistemas dejan de ser islas. Chile.">
-<meta property="og:type" content="website">
+<link rel="icon" href="/assets/marca/simbolo-sincroniza.svg" type="image/svg+xml">
+<meta property="og:title" content="Sincroniza · Tus sistemas, un solo plano">
+<meta property="og:description" content="Integración de Odoo con WhatsApp, Gmail, Telegram, couriers y pagos. Caso real de siete meses en producción.">
 <meta property="og:url" content="https://sincroniza.cl/">
-<meta property="og:locale" content="es_CL">
-<meta name="theme-color" content="#ffffff">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Sincroniza","url":"https://sincroniza.cl/","founder":{"@type":"Person","name":"Miguel Ignacio Valenzuela Parada","url":"https://miguelvalenzuelaparada.cl/"},"areaServed":"CL"}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://api.fontshare.com">
-<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/css/sitio.css?v=15">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Sincroniza · Tus sistemas, un solo plano"><meta name="twitter:description" content="Integración de Odoo con WhatsApp, Gmail, Telegram, couriers y pagos. Caso real de siete meses en producción.">
+<meta property="og:type" content="website">
+<link rel="preload" href="/assets/fuentes/erode-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fuentes/geist-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/sincroniza.css?v=7">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Sincroniza","url":"https://sincroniza.cl/","description":"Integración de sistemas: Odoo ERP, WhatsApp, Gmail, Telegram, couriers y pagos.","areaServed":"CL","founder":{"@type":"Person","name":"Miguel Valenzuela","url":"https://miguelvalenzuelaparada.cl/"}}</script>
 </head>
-<body data-marca="sincroniza">
-<header>
-  <div class="wrap">
-    <a class="marca" href="/"><img class="logo" src="/assets/logo-sincroniza.svg" alt="Sincroniza" width="159" height="34"><span><i></i><b>Conexiones entre tus sistemas</b></span></a>
-    <input type="checkbox" id="menu" aria-label="Abrir menú">
-    <label class="hamb" for="menu">Menú</label>
-    <nav aria-label="Secciones">
-      <a href="#que-hace"><span class="idx">01</span>Qué hace</a><a href="#como"><span class="idx">02</span>Cómo se contrata</a><a href="#autor"><span class="idx">03</span>Quién lo hace</a><a href="#contacto"><span class="idx">04</span>Contacto</a>
-      <a class="cta" href="https://wa.me/56971536310?text=Hola%2C%20vi%20sincroniza.cl%20y%20quiero%20conectar%20mis%20sistemas" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
-    </nav>
-  </div>
-</header>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="marco">
+ <nav aria-label="Principal"><a class="marca" href="/"><img src="/assets/marca/logo-sincroniza.svg" alt="Sincroniza" width="130" height="45" style="display:block;height:34px;width:auto"></a>
+  <ul class="escritorio"><li><a href="#arquitectura">Arquitectura</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#servicios-detalle">En detalle</a></li><li><a href="#caso">Caso</a></li><li><a href="#metodologia">Metodología</a></li><li><a href="#contacto">Contacto</a></li></ul>
+  <details><summary aria-label="Menú">MENÚ</summary><ul><li><a href="#islas">El problema</a></li><li><a href="#arquitectura">Arquitectura</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#caso">Caso</a></li><li><a href="#metodologia">Metodología</a></li><li><a href="#contacto">Contacto</a></li></ul></details>
+  <a class="marca" href="#contacto" style="font-family:var(--syn-mono);font-weight:400">Pide el mapa →</a>
+ </nav>
+ <div class="reticula" aria-hidden="true"></div>
+ <main id="contenido"><div class="lamina" id="inicio">
+  <p class="cartela"><span>Lámina 01 · Integración en producción</span><span>Sincroniza · 2026</span></p>
+  <section class="texto">
+   <h1>Tus sistemas, un solo plano.</h1>
+   <p class="lead">Sincroniza conecta Odoo, WhatsApp, Gmail, Telegram, couriers y pagos para que un dato escrito una vez llegue a todas partes.</p>
+   <div class="acciones"><a class="btn p" href="#contacto">Pide el mapa de tus sistemas</a><a class="btn" href="#caso">Ver el caso real</a></div>
+   <dl class="cotas"><dt>Desde</dt><dd>Mayo de 2026, en producción</dd><dt>Conecta</dt><dd>Odoo, WhatsApp, Gmail, Telegram y Webpay; couriers en integración</dd><dt>Caso</dt><dd>Un distribuidor industrial de Santiago, siete meses documentados</dd></dl>
+  </section>
+  <figure class="figura">
+   <svg class="mapa ancho" viewBox="0 0 600 420" role="img" aria-labelledby="t1 d1"><defs><linearGradient id="g-hub" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1f2933"/><stop offset="1" stop-color="#5c6b7a"/></linearGradient></defs><title id="t1">Plano de la integración</title><desc id="d1">Un hub central conectado por rutas con Odoo, WhatsApp, Gmail, Telegram, DHL y Webpay.</desc>
+    <path class="ruta" d="M300 190 L300 60"/><path class="ruta" d="M300 190 L120 110"/><path class="ruta" d="M300 190 L480 110"/><path class="ruta" d="M300 190 L120 290"/><path class="ruta sec" d="M300 190 L480 290"/><path class="ruta" d="M300 190 L300 330"/>
+    
+    <g class="nodo hub"><rect x="245" y="170" width="110" height="40"/><text x="300" y="195" text-anchor="middle">SINCRONIZA</text></g>
+    <g class="nodo"><rect x="255" y="40" width="90" height="36"/><text x="300" y="63" text-anchor="middle">ODOO</text></g>
+    <g class="nodo"><rect x="60" y="92" width="120" height="36"/><text x="120" y="115" text-anchor="middle">WHATSAPP</text></g>
+    <g class="nodo"><rect x="420" y="92" width="120" height="36"/><text x="480" y="115" text-anchor="middle">GMAIL</text></g>
+    <g class="nodo"><rect x="60" y="272" width="120" height="36"/><text x="120" y="295" text-anchor="middle">TELEGRAM</text></g>
+    <g class="nodo"><rect x="415" y="272" width="130" height="36"/><text x="480" y="295" text-anchor="middle">COURIERS</text></g>
+    <g class="nodo"><rect x="245" y="312" width="110" height="36"/><text x="300" y="335" text-anchor="middle">WEBPAY</text></g>
+        <g class="leyenda"><line x1="20" y1="392" x2="44" y2="392" stroke="#1F2933"/><text x="52" y="396">EN PRODUCCIÓN</text><line x1="190" y1="392" x2="214" y2="392" stroke="#8FA3B8" stroke-dasharray="4 3"/><text x="222" y="396">EN INTEGRACIÓN</text></g>
+    <g class="cartela-svg"><text x="580" y="396" text-anchor="end">LÁM. 01 · 1:1</text></g>
+   </svg>
+   <svg class="mapa apilado" viewBox="0 0 360 520" role="img" aria-labelledby="t2 d2"><title id="t2">Plano de la integración (apilado)</title><desc id="d2">El hub arriba, los seis sistemas en columna debajo.</desc>
+    <path class="ruta" d="M180 60 L180 110"/><path class="ruta" d="M180 60 L60 190"/><path class="ruta" d="M180 60 L300 190"/><path class="ruta" d="M180 60 L60 330"/><path class="ruta sec" d="M180 60 L300 330"/><path class="ruta" d="M180 60 L180 440"/>
+    <g class="nodo hub"><rect x="125" y="20" width="110" height="40"/><text x="180" y="45" text-anchor="middle">SINCRONIZA</text></g>
+    <g class="nodo"><rect x="135" y="110" width="90" height="36"/><text x="180" y="133" text-anchor="middle">ODOO</text></g>
+    <g class="nodo"><rect x="10" y="190" width="110" height="36"/><text x="65" y="213" text-anchor="middle">WHATSAPP</text></g>
+    <g class="nodo"><rect x="240" y="190" width="110" height="36"/><text x="295" y="213" text-anchor="middle">GMAIL</text></g>
+    <g class="nodo"><rect x="10" y="330" width="110" height="36"/><text x="65" y="353" text-anchor="middle">TELEGRAM</text></g>
+    <g class="nodo"><rect x="240" y="330" width="110" height="36"/><text x="295" y="353" text-anchor="middle">COURIERS</text></g>
+    <g class="nodo"><rect x="125" y="440" width="110" height="36"/><text x="180" y="463" text-anchor="middle">WEBPAY</text></g>
+    <g class="cartela-svg"><text x="350" y="510" text-anchor="end">LÁM. 01 · APILADA</text></g>
+   </svg>
+   <figcaption><dl class="cotas" style="margin-top:12px"><dt>Lámina</dt><dd>Integración Odoo · WhatsApp · Gmail · Telegram · couriers · pagos, en producción desde mayo de 2026.</dd></dl></figcaption>
+  </figure>
+ </div>
 
-<main>
-<div class="marca-hero foto" style="--img:url(/assets/fotos/hero-sincroniza.jpg)"><div class="wrap hero-grid">
-  <div>
-    <div class="nombre">Sincroniza · sincroniza.cl</div>
-    <h1>Tus sistemas dejan de ser <em>islas.</em></h1>
-    <p class="sub">El dato se escribe una vez y llega a donde tiene que llegar. Odoo ERP implementado y extendido, correo de Google y Telegram conectados a tu operación, con reglas por escrito y registro de cada cambio.</p>
-    <div class="acciones">
-      <a class="btn p" href="https://wa.me/56971536310?text=Hola%2C%20vi%20sincroniza.cl%20y%20quiero%20conectar%20mis%20sistemas" target="_blank" rel="noopener">Conversemos por WhatsApp <span class="arr">↗</span></a>
-      <a class="btn" href="#que-hace">Ver qué conecta</a>
-    </div>
+ <section class="lamina" id="islas">
+  <p class="cartela"><span>Lámina 02 · El problema de las islas</span><span>Sincroniza · 2026</span></p>
+  <div class="texto" style="grid-column:1/6">
+   <h2 class="titulo">Nadie tiene el dato completo.</h2>
+   <p class="lead">El cliente escribe por WhatsApp, el proveedor responde por correo, la venta vive en el ERP y el equipo se avisa por Telegram. Entre medio, alguien copia.</p>
+   <p>Cada copia a mano es una demora, un error posible y un dato que ya no coincide con el de al lado. La integración no agrega un sistema más: decide qué sistema es dueño de cada dato y por dónde viaja.</p>
   </div>
-  <aside class="esquema" aria-label="Esquema de conexiones">
-    <div class="cab mono">topología · ejemplo</div>
-    <ul>
-      <li><span class="mono">ENTRADA</span><b>WhatsApp</b><span>cliente pide un repuesto</span></li>
-      <li><span class="mono">ENTRADA</span><b>Correo de Google</b><span>proveedor responde precio y plazo</span></li>
-      <li class="centro"><span class="mono">CENTRO</span><b>Odoo ERP</b><span>venta, stock, compra y factura en un solo registro</span></li>
-      <li><span class="mono">SALIDA</span><b>Telegram</b><span>el equipo aprueba y recibe alertas</span></li>
-      <li><span class="mono">SALIDA</span><b>Reportería</b><span>gerencia lee cada mañana sin armar nada</span></li>
-    </ul>
-    <div class="pie mono"><i class="dot"></i>5 sistemas · 1 dato · 0 digitación doble</div>
-  </aside>
-</div></div>
-
-<section id="que-hace"><div class="wrap">
-  <div class="cab-sec"><div><span class="idx">01 / QUÉ HACE</span><h2>Un dato, escrito una vez,<br>llega a todas partes</h2></div>
-  <p>Cinco conexiones. El cliente escribe por WhatsApp o correo, el equipo responde por Telegram, y todo queda en Odoo.</p></div>
-  <article class="mod" id="odoo"><div><span class="mono">SYN / 01 · Odoo ERP</span><h3>Odoo ERP implementado y extendido</h3><p class="lead">Odoo como centro de la operación: ventas, compras, inventario, contabilidad, servicio técnico y sitio web, con módulos a medida cuando el estándar no alcanza.</p><ol class="pasos"><li><span class="idx">01</span><div><h4>Implementación y migración</h4><p>Puesta en marcha, carga y saneamiento de datos, y migración entre versiones.</p></div></li><li><span class="idx">02</span><div><h4>Módulos a medida</h4><p>Informes de gerencia, flujo de compras, informes de servicio técnico y reglas propias de tu negocio.</p></div></li><li><span class="idx">03</span><div><h4>Sitio web y tienda</h4><p>Catálogo, fichas técnicas, pago con tarjeta y stock y precios siempre sincronizados.</p></div></li><li><span class="idx">04</span><div><h4>Integraciones</h4><p>Odoo conectado a WhatsApp, Telegram, Gmail, bancos, proveedores y servicios del Estado.</p></div></li><li><span class="idx">05</span><div><h4>Cambios sin sustos</h4><p>Todo se prueba en un ambiente de ensayo antes de llegar a producción.</p></div></li></ol><p class="nota">Trabajo con Odoo Enterprise y Community, en Odoo.sh o en servidor propio.</p><ul class="tags"><li>Odoo 17, 18 y 19</li><li>Odoo.sh</li><li>PostgreSQL</li><li>Python</li><li>Webpay y Transbank</li><li>Mercado Pago</li><li>Shopify</li><li>DHL Express</li><li>FedEx</li><li>Enviame</li><li>SII</li><li>Meta y Google Ads</li><li>Power BI</li></ul><div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%2C%20quiero%20mejorar%20mi%20Odoo%20(Sincroniza)" target="_blank" rel="noopener">Quiero mejorar mi Odoo <span class="arr">↗</span></a></div></div><aside class="log"><div class="cab"><span>pedido de venta · ejemplo</span><span><i class="dot"></i>pagado</span></div><p class="cmd">Pedido S00123 · origen: conversación de WhatsApp</p><p class="ok">Stock reservado en bodega</p><p class="ok">Factura emitida y enviada al cliente</p><p class="ok">Orden de compra creada para lo que falta</p><p class="fin">Nadie digitó nada dos veces.</p></aside></article><article class="mod" id="correo"><div><span class="mono">SYN / 02 · Correo de Google</span><h3>Correo de Google administrado solo</h3><p class="lead">Tu Gmail o Google Workspace ordenado, respondido y conectado a tu sistema, sin que nadie viva en la bandeja de entrada.</p><ol class="pasos"><li><span class="idx">01</span><div><h4>Lee y clasifica</h4><p>Cada correo entrante queda marcado: cotización, reclamo, proveedor, pago o ruido.</p></div></li><li><span class="idx">02</span><div><h4>Prepara la respuesta</h4><p>Deja el borrador listo en Gmail, con los datos de tu sistema, para que solo apruebes y envíes.</p></div></li><li><span class="idx">03</span><div><h4>Avisa los cambios de estado</h4><p>Pedido confirmado, pagado o despachado: el cliente recibe un correo formal con tu marca.</p></div></li><li><span class="idx">04</span><div><h4>Vigila lo que falla</h4><p>Detecta correos rebotados o sin respuesta y te alerta antes de que el cliente reclame.</p></div></li><li><span class="idx">05</span><div><h4>Registra todo</h4><p>Cada correo queda asociado a su cliente, cotización o pedido en el ERP.</p></div></li></ol><p class="nota">Trabaja sobre tus casillas y alias actuales. Nada se envía a un cliente sin las reglas que tú defines.</p><ul class="tags"><li>Gmail</li><li>Google Workspace</li><li>Odoo</li><li>Claude</li><li>Telegram</li></ul><div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%2C%20quiero%20ordenar%20mi%20correo%20(Sincroniza)" target="_blank" rel="noopener">Quiero ordenar mi correo <span class="arr">↗</span></a></div></div><aside class="log"><div class="cab"><span>bandeja de entrada · ejemplo</span><span>3 correos</span></div><p class="cmd">COTIZACIÓN · Solicitud de repuestos para bomba</p><p class="pz">Borrador listo con precio y plazo. Falta tu aprobación.</p><p class="cmd">PROVEEDOR · Respuesta con precio y plazo</p><p class="ok">Precio cargado en la orden de compra.</p><p class="cmd">PAGO · Comprobante de transferencia</p><p class="ok">Enviado a finanzas y asociado al pedido.</p><p class="fin">3 correos resueltos, 0 sin responder</p></aside></article><article class="mod" id="telegram"><div><span class="mono">SYN / 03 · Telegram</span><h3>Bot de Telegram para tu equipo</h3><p class="lead">Un asistente interno: tu equipo le pregunta por Telegram y él consulta, prepara y avisa desde tu sistema.</p><ol class="pasos"><li><span class="idx">01</span><div><h4>Consulta en segundos</h4><p>Stock, precios, estado de un pedido o de un despacho, sin abrir el ERP.</p></div></li><li><span class="idx">02</span><div><h4>Prepara documentos</h4><p>Cotizaciones, órdenes de compra e informes listos para revisar.</p></div></li><li><span class="idx">03</span><div><h4>Pide aprobación</h4><p>Lo que mueve plata o le llega a un cliente espera el visto bueno de quien corresponde.</p></div></li><li><span class="idx">04</span><div><h4>Alerta a tiempo</h4><p>Pagos recibidos, correos caídos, clientes molestos o plazos vencidos llegan como aviso.</p></div></li><li><span class="idx">05</span><div><h4>Entiende audios</h4><p>Recibe notas de voz y responde con un resumen breve.</p></div></li></ol><p class="nota">Cada persona ve y hace solo lo que su rol permite.</p><ul class="tags"><li>Telegram</li><li>Odoo</li><li>Gmail</li><li>Claude</li><li>Voz a texto</li></ul><div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%2C%20quiero%20el%20bot%20de%20Telegram%20(Sincroniza)" target="_blank" rel="noopener">Quiero el bot de Telegram <span class="arr">↗</span></a></div></div><aside class="log"><div class="cab"><span>chat del equipo · ejemplo</span><span><i class="dot"></i>conectado</span></div><p class="eq">¿Cuánto stock libre queda del filtro LF3349?</p><p class="bot">Quedan 12 unidades libres en bodega central. Hay 4 reservadas para un pedido de hoy.</p><p class="eq">Prepara la orden de compra por 20 más</p><p class="bot">Lista en borrador para el proveedor habitual. ¿La envío a aprobación?</p><p class="eq">Sí</p><p class="bot">Enviada. Te aviso cuando la aprueben.</p></aside></article>
-  <article class="mod" id="couriers"><div><span class="mono">SYN / 04 · Couriers y despacho</span><h3>Couriers conectados por API al pedido</h3><p class="lead">El pedido sale de Odoo con su etiqueta, su guía y su seguimiento, sin copiar datos en la página del courier. DHL Express y FedEx por API directa; Chilexpress, Starken, Bluexpress y Correos de Chile a través de Enviame; retiro en tienda con QR y despacho propio por región.</p><ol class="pasos"><li><span class="idx">01</span><div><h4>Tarifa y método en el checkout</h4><p>El cliente ve retiro en sede, despacho propio o courier según su región y el peso volumétrico de la ficha.</p></div></li><li><span class="idx">02</span><div><h4>Etiqueta y guía desde Odoo</h4><p>Al confirmar, se crea el envío en el courier, sale la etiqueta y la guía de despacho electrónica con el mismo dato.</p></div></li><li><span class="idx">03</span><div><h4>Seguimiento en el pedido</h4><p>El número de seguimiento y cada estado del courier quedan en el pedido, en el portal del cliente y en una página pública de seguimiento.</p></div></li><li><span class="idx">04</span><div><h4>Importaciones con DHL</h4><p>Las órdenes de compra internacionales se rastrean con la API de DHL, con documentos aduaneros electrónicos (Paperless Trade).</p></div></li><li><span class="idx">05</span><div><h4>Alertas de retraso</h4><p>Si el courier no se mueve en el plazo prometido, avisa al equipo antes de que el cliente pregunte.</p></div></li></ol><p class="nota">Cualquier otro courier con API (Blue Express directo, Chilexpress directo, Urbano, 99minutos, Envia.com) se conecta con el mismo patrón.</p><ul class="tags"><li>DHL Express</li><li>FedEx</li><li>Enviame</li><li>Envia.com</li><li>Chilexpress</li><li>Starken</li><li>Bluexpress</li><li>Correos de Chile</li><li>Odoo</li></ul><div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%2C%20quiero%20conectar%20couriers%20a%20mi%20sistema%20(Sincroniza)" target="_blank" rel="noopener">Quiero conectar mis couriers <span class="arr">↗</span></a></div></div><aside class="log"><div class="cab"><span>despacho · ejemplo</span><span><i class="dot"></i>en ruta</span></div><p class="cmd">Pedido S00123 · despacho a Puerto Montt</p><p class="ok">Método: Starken vía Enviame · 2 días hábiles</p><p class="ok">Etiqueta y guía de despacho generadas</p><p class="ok">Seguimiento publicado en el portal del cliente</p><p class="pz">Entrega demorada 1 día · aviso al equipo</p><p class="fin">Cliente avisado por WhatsApp y correo. Nadie entró a la web del courier.</p></aside></article><article class="mod" id="ecommerce"><div><span class="mono">SYN / 05 · E-commerce</span><h3>Tienda online que vende de verdad, en Odoo o en Shopify</h3><p class="lead">Catálogo, pago con tarjeta, boleta o factura al SII y despacho, desde el mismo sistema que lleva tu stock y tu contabilidad. Si ya vendes en Shopify, la conecto a Odoo; si partes de cero, la tienda nativa de Odoo.</p><ol class="pasos"><li><span class="idx">01</span><div><h4>Catálogo desde el ERP</h4><p>Fichas técnicas, precios con IVA, stock real por sede y SEO de cada producto generados desde Odoo. Miles de productos publicados sin planillas.</p></div></li><li><span class="idx">02</span><div><h4>Checkout chileno</h4><p>RUT validado, boleta o factura electrónica emitida al SII en el momento del pago, códigos promocionales y retiro agendado con QR.</p></div></li><li><span class="idx">03</span><div><h4>Pago con tarjeta y transferencia</h4><p>Webpay Plus con el SDK oficial de Transbank, transferencia con referencia única y conciliación automática. Mercado Pago disponible.</p></div></li><li><span class="idx">04</span><div><h4>Marketing medible</h4><p>Meta Pixel y Conversions API, Google Ads con consentimiento, origen de campaña en cada pedido, reseñas de Google.</p></div></li><li><span class="idx">05</span><div><h4>Postventa automática</h4><p>Correo y WhatsApp por cada hito, línea de tiempo del pedido, reseñas solo de compradores verificados y recompra en un clic.</p></div></li></ol><p class="nota">Con Shopify: productos, stock, precios y pedidos sincronizados con Odoo por API; la contabilidad, la facturación y el despacho siguen en el ERP.</p><ul class="tags"><li>Odoo eCommerce</li><li>Shopify</li><li>Webpay Plus</li><li>Transbank</li><li>Mercado Pago</li><li>SII</li><li>Meta Ads</li><li>Google Ads</li></ul><div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%2C%20quiero%20una%20tienda%20online%20conectada%20a%20mi%20sistema%20(Sincroniza)" target="_blank" rel="noopener">Quiero mi tienda conectada <span class="arr">↗</span></a></div></div><aside class="log"><div class="cab"><span>compra web · ejemplo</span><span><i class="dot"></i>pagado</span></div><p class="cmd">Carrito: filtro LF3349 × 4 · factura</p><p class="ok">Pago Webpay aprobado</p><p class="ok">Factura electrónica aceptada por el SII</p><p class="ok">Stock reservado en Huechuraba</p><p class="ok">Retiro agendado · QR enviado al cliente</p><p class="fin">Pedido confirmado sin intervención humana.</p></aside></article>
-  <div style="margin-top:clamp(40px,5vw,72px)"><span class="idx">SYN / 06 · QUÉ CONECTO</span>
-  <ul class="conecto" style="margin-top:14px"><li>WhatsApp</li><li>Telegram</li><li>Gmail y Google Workspace</li><li>Odoo ERP</li><li>Claude y Claude Code</li><li>Webpay</li><li>Shopify</li><li>PostgreSQL</li><li>Power BI</li><li>Python</li><li>Go</li><li>TypeScript</li><li>AWS y GCP</li></ul></div>
-<div style="margin-top:clamp(40px,5vw,72px)"><span class="idx">SYN / 07 · UN CASO REAL · MAYO A NOVIEMBRE 2026</span><p class="lead" style="margin:14px 0 0;max-width:62ch">Distribuidor industrial chileno con dos sedes, Odoo 18 Enterprise. Siete meses de trabajo continuo, todo en producción, cada cambio con prueba y vuelta atrás.</p>
-  <div class="cifras" style="margin-top:28px"><div><b>1.200+</b><span>cambios en producción en 7 meses</span></div><div><b>30+</b><span>módulos propios de Odoo en uso diario</span></div><div><b>6.000+</b><span>productos publicados con stock por sede</span></div></div>
-  <ol class="pasos" style="margin-top:28px"><li><span class="idx">JUL</span><div><h4>Servicio técnico por WhatsApp</h4><p>El técnico dicta el informe desde terreno; sale un PDF con QR y firma del cliente.</p></div></li><li><span class="idx">AGO</span><div><h4>Compras inteligentes</h4><p>Cuatro proveedores por producto, línea de crédito, alarmas y fechas venta → compra → recepción → despacho.</p></div></li><li><span class="idx">SEP</span><div><h4>Gerencia en vivo</h4><p>Ventas, metas por vendedor, backlog, flujo de caja a 13 semanas y P&amp;L en un panel dentro de Odoo.</p></div></li><li><span class="idx">OCT</span><div><h4>La tienda cobra sola</h4><p>Webpay Plus, boleta o factura al SII al pagar, conciliación Transbank, SEO, Meta y Google Ads. El WhatsApp también cobra con Webpay.</p></div></li><li><span class="idx">NOV</span><div><h4>Reglas y logística</h4><p>Aprobaciones de venta con dos firmas en código, visitas comerciales con QR y GPS, DHL por API con Paperless Trade.</p></div></li><li><span class="idx">HOY</span><div><h4>Operado con agentes</h4><p>Bot de WhatsApp, Telegram del equipo y reportería diaria corren con Claude Code bajo reglas escritas.</p></div></li></ol></div>
-</div></section>
-
-<section id="como">
-  <div class="wrap">
-    <div class="cab-sec">
-      <div><span class="idx">02 / CÓMO SE CONTRATA</span><h2>Se diseña,<br>se prueba, se vigila</h2></div>
-      <p>Conexiones entre sistemas con alcance y precio cerrados, probadas en un ambiente de ensayo antes de tocar producción, y una cuota mensual por vigilarlas.</p>
-    </div>
-    <ul class="precio">
-      <li><span class="idx">01</span><h3>Mapa de sistemas</h3><p>Levantamos qué sistema es dueño de cada dato (clientes, productos, precios, stock, pedidos) y por dónde viaja hoy a mano.</p></li>
-      <li><span class="idx">02</span><h3>Diseño de la conexión</h3><p>Qué se escribe dónde, en qué orden y qué pasa cuando un sistema no responde. Alcance, plazo y precio por escrito.</p></li>
-      <li><span class="idx">03</span><h3>Conexión por etapas</h3><p>Cada integración entra primero en ensayo, con datos reales copiados, y pasa a producción solo cuando cuadra. Vuelta atrás en una línea.</p></li>
-      <li><span class="idx">04</span><h3>Soporte y vigilancia</h3><p>Alertas cuando una conexión falla o un dato no llega, ajustes cuando cambian versiones o proveedores. Cuota fija.</p></li>
-    </ul>
+  <div class="figura" style="grid-column:6/-1">
+   <figure class="foto-lamina"><picture><source srcset="/assets/fotos-cc/sala-servidores.webp" type="image/webp"><img src="/assets/fotos-cc/sala-servidores.jpg" width="903" height="1200" alt="Rack de red con decenas de cables de parche sin ordenar" loading="lazy" decoding="async"></picture><figcaption><dl class="cotas" style="margin-top:8px"><dt>Fig.</dt><dd>Así se ven los sistemas antes del plano: cada cable llega a alguna parte y nadie sabe a cuál.</dd></dl></figcaption></figure>
+   <dl class="islas">
+    <div><dt>Entrada</dt><dd>WhatsApp y correo: el cliente pide, el proveedor cotiza. Hoy se copia a mano al ERP.</dd></div>
+    <div><dt>Centro</dt><dd>Odoo: venta, stock, compra, factura y despacho. Es el dueño del dato, si el dato llega.</dd></div>
+    <div><dt>Salida</dt><dd>Telegram y reportes: el equipo aprueba, gerencia lee. Hoy alguien lo arma cada mañana.</dd></div>
+   </dl>
   </div>
-</section>
+ </section>
 
-<section id="autor">
-  <div class="wrap">
-    <div class="cab-sec">
-      <div><span class="idx">03 / QUIÉN LO HACE</span><h2>Miguel Valenzuela</h2></div>
-    </div>
-    <div class="autor">
-      <dl class="ficha" style="margin:0;border-top:1px solid var(--line);padding-top:16px">
-        <dt class="mono">Rol</dt><dd style="margin:4px 0 14px">Ingeniero de software · Chile</dd>
-        <dt class="mono">Marcas</dt><dd style="margin:4px 0 14px">Autopiloto · Sincroniza</dd>
-        <dt class="mono">Sitio</dt><dd style="margin:4px 0 0"><a href="https://miguelvalenzuelaparada.cl/" style="border-bottom:1px solid var(--line)">miguelvalenzuelaparada</a></dd>
-      </dl>
-      <div><p>Ingeniero de software y analista de datos. Implemento y extiendo Odoo ERP, conecto correo, WhatsApp, Telegram, bancos y proveedores con el sistema de gestión, y construyo la reportería que gerencia lee cada mañana sin que nadie la arme.</p><p>Trabajo directo, sin intermediarios: la persona que te cotiza es la misma que escribe el código y la que responde cuando algo falla. Autopiloto es la marca hermana: <a href="https://autopiloto.cl/">automatizaciones que trabajan solas</a>.</p></div>
-    </div>
+ <section class="lamina" id="arquitectura">
+  <p class="cartela"><span>Lámina 03 · Arquitectura de integración</span><span>Sincroniza · 2026</span></p>
+  <div class="texto" style="grid-column:1/6">
+   <h2 class="titulo">Un hub decide; una persona confirma.</h2>
+   <p class="lead">No conecto sistemas de a dos. Un hub propio, escrito en Go, recibe cada evento, consulta el ERP y aplica reglas escritas en código y probadas.</p>
+   <p>Lo que mueve dinero o le llega a un cliente espera la confirmación de una persona. Todo lo demás corre solo y queda registrado.</p>
   </div>
-</section>
+  <div class="figura" style="grid-column:6/-1">
+   <ol class="capas">
+    <li><span class="n">Capa 1</span><div><strong>Canales</strong>WhatsApp, Gmail y Telegram entran por sus API oficiales; cada mensaje queda asociado a su cliente, cotización o pedido.</div></li>
+    <li><span class="n">Capa 2</span><div><strong>Hub con reglas</strong>Qué puede escribir cada proceso en el ERP está en código: los procesos automáticos solo tocan lo que nació en su canal; nada creado a mano se modifica solo.</div></li>
+    <li><span class="n">Capa 3</span><div><strong>Odoo como dueño del dato</strong>Ventas, compras, inventario, contabilidad, servicio técnico y tienda en un solo registro; módulos propios cuando el estándar no alcanza.</div></li>
+    <li><span class="n">Capa 4</span><div><strong>Pagos y despacho</strong>Webpay Plus y transferencia con conciliación; etiquetas, guías y seguimiento de couriers desde el pedido.</div></li>
+    <li><span class="n">Capa 5</span><div><strong>Personas</strong>Aprobaciones con nombre, avisos por Telegram, reportería que gerencia lee cada mañana sin armar nada.</div></li>
+   </ol>
+  </div>
+ </section>
 
-<section id="contacto" class="contacto foto" style="--img:url(/assets/fotos/contacto.jpg)">
-  <div class="wrap">
-    <span class="idx">04 / CONTACTO</span>
-    <h2 style="margin-top:12px">¿Qué sistemas tuyos <em>no conversan?</em></h2>
-    <p>Cuéntame qué proceso duele y te propongo cómo resolverlo. La primera conversación no cuesta nada.</p>
-    <div class="acciones">
-      <a class="btn p" href="https://wa.me/56971536310?text=Hola%2C%20vi%20sincroniza.cl%20y%20quiero%20conectar%20mis%20sistemas" target="_blank" rel="noopener">Escríbeme por WhatsApp <span class="arr">↗</span></a>
-      <span class="alt">o por correo: <a href="mailto:miguel.valenzuela531@gmail.com">miguel.valenzuela531@gmail.com</a></span>
-    </div>
+ <section class="lamina" id="servicios">
+  <p class="cartela"><span>Lámina 04 · Servicios, desde la necesidad</span><span>Sincroniza · 2026</span></p>
+  <div class="texto" style="grid-column:1/-1">
+   <h2 class="titulo">Lo que duele y qué lo resuelve.</h2>
   </div>
-</section>
-</main>
+  <div class="figura" style="grid-column:1/-1">
+   <ul class="necesidades">
+    <li><p class="q">«Digitamos dos veces lo que el cliente ya escribió.»</p><p class="r">WhatsApp y correo conectados al ERP: el pedido nace donde el cliente escribe y llega a ventas con su contexto.</p><span class="s">WhatsApp · Gmail · Odoo</span></li>
+    <li><p class="q">«Nadie sabe si el correo del proveedor ya se respondió.»</p><p class="r">La bandeja se clasifica sola: cotización, reclamo, proveedor, pago. Borradores listos con datos del sistema; alerta si algo rebota o queda sin respuesta.</p><span class="s">Gmail · Google Workspace · Odoo</span></li>
+    <li><p class="q">«Para ver el stock hay que abrir el ERP.»</p><p class="r">Un asistente de Telegram para el equipo: stock, precios, estado de un pedido, órdenes en borrador. Cada persona ve solo lo que su rol permite.</p><span class="s">Telegram · Odoo</span></li>
+    <li><p class="q">«Copiamos los datos del pedido en la web del courier.»</p><p class="r">Etiqueta, guía electrónica y seguimiento desde el pedido. DHL Express y FedEx por API directa, el resto vía Enviame. Hoy en integración.</p><span class="s">DHL · FedEx · Enviame · Odoo</span></li>
+    <li><p class="q">«La tienda vende, pero la contabilidad va aparte.»</p><p class="r">Tienda en Odoo o Shopify conectada: catálogo desde el ERP, Webpay Plus, boleta o factura al SII al pagar, conciliación y postventa automática.</p><span class="s">Odoo eCommerce · Shopify · Webpay · SII</span></li>
+    <li><p class="q">«Gerencia pide el reporte y alguien lo arma a mano.»</p><p class="r">Panel de ventas, metas, backlog y flujo de caja dentro de Odoo, y un reporte diario que llega solo.</p><span class="s">Odoo · Telegram · PDF</span></li>
+   </ul>
+  </div>
+ </section>
 
-<footer>
-  <div class="wrap">
-    <span class="mono">© 2026 · Sincroniza · una marca de Miguel Ignacio Valenzuela Parada · Chile</span>
-    <div class="links">
-      <a href="https://miguelvalenzuelaparada.cl/">Autor</a>
-      <a href="https://autopiloto.cl/">Autopiloto</a>
-      <a href="mailto:miguel.valenzuela531@gmail.com">Correo</a>
-    </div>
-    <span class="mono"><i class="dot"></i>Sistemas · operativos</span>
+ <section class="lamina" id="servicios-detalle">
+  <p class="cartela"><span>Lámina 04b · Servicios en detalle</span><span>Sincroniza · 2026</span></p>
+  <div class="texto" style="grid-column:1/-1">
+   <h2 class="titulo">Cinco conexiones, paso a paso.</h2>
+   <p class="lead">Lo que entrega cada conexión, en el orden en que se construye. Todo esto ya corre en producción en al menos un cliente.</p>
   </div>
-  <p class="wrap mono" style="margin:14px auto 0;font-size:11px;letter-spacing:.02em;text-transform:none">Fotografías de dominio público (CC0): rawpixel, StockSnap, Wikimedia Commons.</p>
-</footer>
+  <div class="figura" style="grid-column:1/-1">
+   <ol class="capas">
+    <li><span class="n">SYN 01</span><div><strong>Odoo ERP implementado y extendido</strong>Ventas, compras, inventario, contabilidad, servicio técnico y sitio web en un solo registro. 01 Implementación y migración: puesta en marcha, carga y saneamiento de datos, migración entre versiones. 02 Módulos a medida: informes de gerencia, flujo de compras, informes de servicio técnico, reglas propias. 03 Sitio web y tienda: catálogo, fichas técnicas, pago con tarjeta, stock y precios siempre sincronizados. 04 Integraciones: WhatsApp, Telegram, Gmail, bancos, proveedores y servicios del Estado. 05 Cambios sin sustos: todo se prueba en un ambiente de ensayo antes de llegar a producción. Odoo Enterprise y Community, en Odoo.sh o en servidor propio.</div></li>
+    <li><span class="n">SYN 02</span><div><strong>Correo de Google administrado solo</strong>01 Lee y clasifica cada correo entrante: cotización, reclamo, proveedor, pago o ruido. 02 Prepara la respuesta: deja el borrador listo en Gmail con los datos del sistema, para que solo apruebes y envíes. 03 Avisa los cambios de estado: pedido confirmado, pagado o despachado, con un correo formal con tu marca. 04 Vigila lo que falla: correos rebotados o sin respuesta, con alerta antes de que el cliente reclame. 05 Registra todo: cada correo asociado a su cliente, cotización o pedido. Trabaja sobre tus casillas y alias actuales; nada se envía sin las reglas que tú defines.</div></li>
+    <li><span class="n">SYN 03</span><div><strong>Bot de Telegram para tu equipo</strong>01 Consulta en segundos: stock, precios, estado de un pedido o de un despacho, sin abrir el ERP. 02 Prepara documentos: cotizaciones, órdenes de compra e informes listos para revisar. 03 Pide aprobación: lo que mueve plata o le llega a un cliente espera el visto bueno de quien corresponde. 04 Alerta a tiempo: pagos recibidos, correos caídos, clientes molestos o plazos vencidos. 05 Entiende audios: recibe notas de voz y responde con un resumen. Cada persona ve y hace solo lo que su rol permite.</div></li>
+    <li><span class="n">SYN 04</span><div><strong>Couriers conectados por API al pedido</strong>01 Tarifa y método en el checkout según región y peso volumétrico. 02 Etiqueta y guía electrónica desde Odoo al confirmar. 03 Seguimiento en el pedido, en el portal del cliente y en una página pública. 04 Importaciones con DHL por API, con documentos aduaneros electrónicos (Paperless Trade). 05 Alertas de retraso antes de que el cliente pregunte. DHL Express y FedEx por API directa; Chilexpress, Starken, Bluexpress y Correos de Chile a través de Enviame; retiro en tienda con QR y despacho propio por región. Hoy en integración; cualquier otro courier con API se conecta con el mismo patrón.</div></li>
+    <li><span class="n">SYN 05</span><div><strong>Tienda online en Odoo o en Shopify</strong>01 Catálogo desde el ERP: fichas técnicas, precios con IVA, stock real por sede y SEO de cada producto. 02 Checkout chileno: RUT validado, boleta o factura electrónica al SII en el momento del pago, códigos promocionales, retiro agendado con QR. 03 Pago con tarjeta y transferencia: Webpay Plus con el SDK oficial de Transbank, transferencia con referencia única y conciliación automática; Mercado Pago disponible. 04 Marketing medible: Meta Pixel y Conversions API, Google Ads con consentimiento, origen de campaña en cada pedido, reseñas de Google. 05 Postventa automática: correo y WhatsApp por cada hito, línea de tiempo del pedido, reseñas solo de compradores verificados, recompra en un clic. Con Shopify: productos, stock, precios y pedidos sincronizados con Odoo por API; contabilidad, facturación y despacho siguen en el ERP.</div></li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="lamina" id="caso">
+  <p class="cartela"><span>Lámina 05 · Un caso real · mayo a noviembre de 2026</span><span>Sincroniza · 2026</span></p>
+  <div class="texto" style="grid-column:1/6">
+   <h2 class="titulo">Siete meses, todo en producción.</h2>
+   <p class="lead">Distribuidor industrial chileno con dos sedes, Odoo 18 Enterprise. Cada cambio con prueba en ensayo y vuelta atrás escrita.</p>
+   <p>Las cifras salen del repositorio y del sistema, no de una estimación. El cliente se nombra solo con su autorización.</p>
+  </div>
+  <div class="figura" style="grid-column:6/-1">
+   <div class="cifras">
+    <div><b>1.214</b><span>cambios en producción</span></div>
+    <div><b>34</b><span>módulos propios de Odoo</span></div>
+    <div><b>6.306</b><span>productos publicados con stock por sede</span></div>
+   </div>
+   <ol class="hitos">
+    <li><span class="m">Jun · Jul</span><strong>Servicio técnico por WhatsApp</strong>El técnico dicta el informe desde terreno; sale un PDF con QR y firma del cliente.</li>
+    <li><span class="m">Ago</span><strong>Compras inteligentes y canal e-commerce</strong>Cuatro proveedores por producto, línea de crédito, alarmas y fechas venta → compra → recepción → despacho. Transferencia bancaria de punta a punta.</li>
+    <li><span class="m">Sep</span><strong>Gerencia en vivo</strong>Ventas, metas, backlog, flujo de caja y P&amp;L en un panel dentro de Odoo.</li>
+    <li><span class="m">Oct</span><strong>La tienda cobra sola</strong>Webpay Plus, boleta o factura al SII al pagar, conciliación Transbank, SEO, Meta y Google Ads. El WhatsApp también cobra.</li>
+    <li><span class="m">Nov</span><strong>Reglas y logística</strong>Aprobaciones de venta con dos firmas en código, visitas comerciales con QR y GPS, DHL por API en integración.</li>
+    <li class="hoy"><span class="m">Hoy</span><strong>Operado con agentes</strong>Bot de WhatsApp, Telegram del equipo y reportería diaria corren bajo reglas escritas y confirmación humana.</li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="lamina" id="metodologia">
+  <p class="cartela"><span>Lámina 06 · Metodología</span><span>Sincroniza · 2026</span></p>
+  <div class="texto" style="grid-column:1/-1">
+   <h2 class="titulo">Se dibuja, se prueba, se vigila.</h2>
+   <p class="lead">Alcance y precio cerrados por conexión. Nada toca producción sin haber corrido en ensayo con datos reales copiados.</p>
+  </div>
+  <div class="figura" style="grid-column:1/-1">
+   <ol class="pasos">
+    <li><span class="n">01</span><h3>Mapa de sistemas</h3><p>Qué sistema es dueño de cada dato y por dónde viaja hoy a mano. Es el primer entregable y se puede pedir solo.</p></li>
+    <li><span class="n">02</span><h3>Diseño de la conexión</h3><p>Qué se escribe dónde, en qué orden, qué pasa cuando un sistema no responde. Por escrito.</p></li>
+    <li><span class="n">03</span><h3>Conexión por etapas</h3><p>Cada integración entra primero en ensayo y pasa a producción cuando cuadra. Vuelta atrás en una línea.</p></li>
+    <li><span class="n">04</span><h3>Vigilancia</h3><p>Alertas cuando una conexión falla o un dato no llega; ajustes cuando cambian versiones o proveedores. Cuota fija.</p></li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="lamina" id="sistemas">
+  <p class="cartela"><span>Lámina 07 · Sistemas compatibles</span><span>Sincroniza · 2026</span></p>
+  <div class="texto" style="grid-column:1/-1">
+   <h2 class="titulo">Lo que ya se ha conectado.</h2>
+  </div>
+  <div class="figura" style="grid-column:1/-1">
+   <dl class="sistemas">
+    <div><dt>ERP y datos</dt><dd>Odoo 17, 18 y 19 · Enterprise y Community</dd><dd>Odoo.sh y servidor propio</dd><dd>PostgreSQL · Python · Go</dd><dd>Power BI</dd></div>
+    <div><dt>Canales</dt><dd>WhatsApp Business (Meta Cloud API)</dd><dd>Gmail y Google Workspace</dd><dd>Telegram</dd><dd>Claude y Claude Code</dd></div>
+    <div><dt>Pagos y SII</dt><dd>Webpay Plus · Transbank</dd><dd>Transferencia con conciliación</dd><dd>Mercado Pago</dd><dd>Boleta y factura electrónica (SII)</dd></div>
+    <div><dt>Tienda y despacho</dt><dd>Odoo eCommerce · Shopify</dd><dd>Meta Ads · Google Ads</dd><dd>DHL Express · FedEx (en integración)</dd><dd>Enviame: Chilexpress, Starken, Bluexpress, Correos de Chile</dd></div>
+   </dl>
+  </div>
+ </section>
+
+ <section class="lamina conversacion" id="contacto">
+  <p class="cartela" style="border-top:1px solid var(--syn-acero);padding-top:8px;color:var(--syn-acero)"><span>Lámina 08 · Conversación</span><span>Sincroniza · 2026</span></p>
+  <div class="texto" style="grid-column:1/7">
+   <h2 class="titulo">Pide el mapa de tus sistemas.</h2>
+   <p class="lead">Cuéntame qué dato se copia a mano hoy. Te devuelvo un mapa de tus sistemas con lo que conviene conectar primero. La primera conversación no cuesta nada.</p>
+   <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%2C%20vi%20sincroniza.cl%20y%20quiero%20el%20mapa%20de%20mis%20sistemas">Escribir por WhatsApp</a></div>
+  </div>
+  <div class="figura" style="grid-column:7/-1;align-self:end">
+   <dl class="cotas" style="margin-top:0"><dt>Quién</dt><dd><a href="https://miguelvalenzuelaparada.cl/">Miguel Valenzuela</a>, ingeniero de software. La persona que cotiza es la que escribe el código.</dd><dt>Marca hermana</dt><dd><a href="https://autopiloto.cl/">Autopiloto</a>: el trabajo que corre solo sobre estas conexiones.</dd><dt>Dónde</dt><dd>Santiago de Chile · trabajo remoto en todo el país</dd></dl>
+  </div>
+ </section>
+
+ <footer><span>Foto: rack de red, Moses Cursor Ssebunya, CC0.</span><span>© 2026 Sincroniza · una marca de Miguel Ignacio Valenzuela Parada · Chile</span><span><a href="https://miguelvalenzuelaparada.cl/">Autor</a> · <a href="https://autopiloto.cl/">Autopiloto</a></span></footer>
+</div>
 <script>
-(function(){var m=document.getElementById("menu");document.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){m.checked=false;});});})();
+(()=>{const m=document.querySelectorAll('svg.mapa');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vivo');io.unobserve(e.target)}}),{threshold:.3});m.forEach(s=>io.observe(s));
+const d=document.querySelector('nav details');if(d)d.addEventListener('click',e=>{if(e.target.closest('a'))d.removeAttribute('open')})})();
 </script>
-<script src="/js/vivo.js?v=1" defer></script>
 </body>
 </html>
