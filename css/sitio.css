@@ -224,3 +224,12 @@ body[data-marca="sincroniza"] .esquema li.centro{border-left-color:#a78bfa}
 .esquema li.centro b{color:#a78bfa}
 .esquema .pie{display:block;padding-top:12px;color:#c9c9c9}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-grid h1{max-width:16ch}}
+/* Bloques "en vivo" (js/vivo.js): se reproducen como un video y las conversaciones van en burbujas de chat */
+.vivo > p,.vivo > ul > li,.vivo > .pie{opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s}
+.vivo .ver{opacity:1;transform:none}
+.log.esc{position:relative}.log.esc::after{content:"escribiendo";position:absolute;left:24px;bottom:8px;color:#8a8a8a;font-size:11px;letter-spacing:.06em;animation:parpadeo 1s infinite}
+@keyframes parpadeo{50%{opacity:.3}}
+.log .yo,.log .eq,.log .bot{display:block;width:fit-content;max-width:88%;padding:8px 12px;margin:6px 0;border-radius:14px;background:#2b2b2b;color:#ededed;font-family:var(--sans);font-size:14px;line-height:1.45;border-bottom-left-radius:4px}
+.log .bot{margin-left:auto;background:var(--signal);color:#fff;border-radius:14px;border-bottom-right-radius:4px}
+.log .yo::before,.log .eq::before,.log .bot::before{content:"CLIENTE";display:block;font-family:var(--mono);font-size:9px;letter-spacing:.1em;opacity:.65;margin-bottom:2px;color:inherit}
+.log .eq::before{content:"EQUIPO"}.log .bot::before{content:"BOT"}
