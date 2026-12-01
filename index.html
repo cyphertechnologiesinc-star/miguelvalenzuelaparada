@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="./css/sitio.css?v=5">
+<link rel="stylesheet" href="./css/sitio.css?v=6">
 </head>
 <body>
 
@@ -30,12 +30,11 @@
     <input type="checkbox" id="menu" aria-label="Abrir menú">
     <label class="hamb" for="menu">Menú</label>
     <nav aria-label="Secciones">
-      <a href="#autopiloto"><span class="idx">01</span>Autopiloto</a>
-      <a href="#sincroniza"><span class="idx">02</span>Sincroniza</a>
-      <a href="#servicios"><span class="idx">03</span>Servicios</a>
-      <a href="#proceso"><span class="idx">04</span>Proceso</a>
-      <a href="#sobre-mi"><span class="idx">05</span>Sobre mí</a>
-      <a href="./blog/"><span class="idx">06</span>Blog</a>
+      <a href="#marcas"><span class="idx">01</span>Marcas</a>
+      <a href="#servicios"><span class="idx">02</span>Servicios</a>
+      <a href="#proceso"><span class="idx">03</span>Proceso</a>
+      <a href="#sobre-mi"><span class="idx">04</span>Sobre mí</a>
+      <a href="./blog/"><span class="idx">05</span>Blog</a>
       <a class="cta" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20sobre%20un%20proceso" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
     </nav>
   </div>
@@ -70,193 +69,36 @@
 <section id="marcas">
   <div class="wrap">
     <div class="cab-sec">
-      <div><span class="idx">00 / MARCAS</span><h2>Dos marcas,<br>un mismo autor</h2></div>
-      <p>Autopiloto y Sincroniza son marcas hermanas, hechas por Miguel Valenzuela Parada. Una automatiza tu trabajo; la otra conecta tus sistemas.</p>
+      <div><span class="idx">01 / MARCAS</span><h2>Dos marcas,<br>un mismo autor</h2></div>
+      <p>Autopiloto y Sincroniza son marcas hermanas, hechas por Miguel Valenzuela Parada. Una automatiza tu trabajo; la otra conecta tus sistemas. Cada una tiene su propio sitio.</p>
     </div>
     <div class="dos">
-      <a href="#autopiloto">
-        <span class="idx">01 / AUTOPILOTO</span>
+      <a href="https://autopiloto.cl/" data-marca="autopiloto">
+        <span class="idx">01 / AUTOPILOTO · autopiloto.cl</span>
         <h3>Autopiloto</h3>
         <p class="que">Automatizaciones que trabajan solas</p>
         <p>Lo que hoy hace una persona a mano, repetido todos los días, lo hace un sistema con tus reglas.</p>
         <ul><li>Bot de WhatsApp que cotiza, cobra y registra</li><li>Procesos operados con Claude Code</li></ul>
-        <span class="ir">Ver Autopiloto</span>
+        <span class="ir">Ir a autopiloto.cl</span>
       </a>
-      <a href="#sincroniza">
-        <span class="idx">02 / SINCRONIZA</span>
+      <a href="https://sincroniza.cl/" data-marca="sincroniza">
+        <span class="idx">02 / SINCRONIZA · sincroniza.cl</span>
         <h3>Sincroniza</h3>
         <p class="que">Conexiones entre tus sistemas</p>
         <p>Tus sistemas dejan de ser islas: el dato se escribe una vez y llega a donde tiene que llegar.</p>
         <ul><li>Odoo ERP implementado y extendido</li><li>Correo de Google conectado a tu operación</li><li>Bot de Telegram para tu equipo</li></ul>
-        <span class="ir">Ver Sincroniza</span>
+        <span class="ir">Ir a sincroniza.cl</span>
       </a>
     </div>
   </div>
 </section>
 
-<section id="autopiloto">
-  <div class="wrap">
-    <div class="cab-sec">
-      <div><span class="idx">01 / AUTOPILOTO</span><h2>Automatizaciones que trabajan solas</h2></div>
-      <p>Para empresas que venden y atienden por WhatsApp, usan Odoo y repiten a mano lo que un sistema puede hacer con sus reglas. <a href="./autopiloto/" class="ir" style="display:block;margin-top:12px">Página de Autopiloto</a></p>
-    </div>
 
-    <article class="mod" id="bot">
-      <div>
-        <span class="mono">AUT / 01 · Bot de WhatsApp</span>
-        <h3>Bot de WhatsApp para ventas y servicio técnico</h3>
-        <p class="lead">Tu WhatsApp cotiza, cobra y registra la venta mientras duermes.</p>
-        <ol class="pasos">
-          <li><span class="idx">01</span><div><h4>Entiende el pedido</h4><p>Pide el número de parte o los datos del equipo antes de cotizar.</p></div></li>
-          <li><span class="idx">02</span><div><h4>Consulta tu ERP</h4><p>Revisa stock físico libre y lista de precios en Odoo en el momento.</p></div></li>
-          <li><span class="idx">03</span><div><h4>Cotiza y cobra</h4><p>Con stock, crea la venta y envía PDF, QR y enlace de pago con tarjeta.</p></div></li>
-          <li><span class="idx">04</span><div><h4>Deriva lo difícil</h4><p>Sin stock o con dudas, lo pasa a compras o al vendedor con el caso resumido.</p></div></li>
-          <li><span class="idx">05</span><div><h4>Avisa y registra</h4><p>Informa el estado del pedido y guarda cada conversación como oportunidad.</p></div></li>
-        </ol>
-        <p class="nota">No reemplaza al vendedor: resuelve solo lo que tiene respuesta clara y le entrega al equipo lo demás, ya ordenado. Se instala sobre tu número, con tus precios y tus reglas, por un precio cerrado más soporte mensual.</p>
-        <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20el%20bot%20de%20WhatsApp" target="_blank" rel="noopener">Quiero el bot <span class="arr">↗</span></a></div>
-      </div>
-      <aside class="log" aria-label="Conversación de ejemplo">
-        <div class="cab"><span>conversación · ejemplo</span><span><i class="dot"></i>operativo</span></div>
-        <p class="yo">Buenas tardes, necesito un filtro de aceite, N° de parte LF3349</p>
-        <p class="bot">Buenas tardes. Tengo el filtro LF3349 con entrega inmediata. ¿Cuántas unidades necesita?</p>
-        <p class="yo">4 unidades, con factura</p>
-        <p class="bot">Listo. Le envío la cotización en PDF con el enlace para pagar con tarjeta.</p>
-        <p class="yo">Pagado</p>
-        <p class="bot">Pago recibido. Le adjunto la factura y le aviso cuando el pedido esté listo.</p>
-      </aside>
-    </article>
-
-    <article class="mod" id="claude-code">
-      <div>
-        <span class="mono">AUT / 02 · Claude Code</span>
-        <h3>Procesos operados con Claude Code</h3>
-        <p class="lead">Uso Claude Code como equipo de trabajo: agentes que programan, operan y revisan tus procesos bajo reglas escritas y con aprobación humana.</p>
-        <ol class="pasos">
-          <li><span class="idx">01</span><div><h4>Una consola por área</h4><p>Programación, ventas y tecnología trabajan en paralelo, cada una con sus permisos y su responsable.</p></div></li>
-          <li><span class="idx">02</span><div><h4>Reglas duras por escrito</h4><p>Qué puede tocar cada agente y qué no: producción solo lectura, nada se envía ni se publica sin orden.</p></div></li>
-          <li><span class="idx">03</span><div><h4>Memoria del negocio</h4><p>Decisiones, clientes y pendientes quedan en una base de conocimiento que los agentes leen antes de actuar.</p></div></li>
-          <li><span class="idx">04</span><div><h4>Pruebas y vuelta atrás</h4><p>Cada cambio lleva prueba automática, respaldo y una línea para deshacerlo.</p></div></li>
-          <li><span class="idx">05</span><div><h4>Órdenes por voz o chat</h4><p>Pides el trabajo por Telegram o hablando, y recibes el resumen para aprobar el siguiente paso.</p></div></li>
-        </ol>
-        <p class="nota">Así se construyeron y se operan a diario el bot de WhatsApp, la administración del correo y los módulos de Odoo de esta página.</p>
-        <ul class="tags"><li>Claude Code</li><li>Agentes y subagentes</li><li>MCP</li><li>Git</li><li>Python</li><li>Go</li><li>TypeScript</li></ul>
-        <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20operar%20con%20Claude%20Code" target="_blank" rel="noopener">Quiero operar con Claude Code <span class="arr">↗</span></a></div>
-      </div>
-      <aside class="log" aria-label="Consola de ejemplo">
-        <div class="cab"><span>consola ventas · ejemplo</span><span>sesión / 0084</span></div>
-        <p class="cmd">revisa los pedidos sin responder de hoy</p>
-        <p class="ok">14 conversaciones leídas</p>
-        <p class="ok">3 cotizaciones preparadas en el ERP</p>
-        <p class="ok">566 pruebas automáticas en verde</p>
-        <p class="pz">1 envío espera tu aprobación</p>
-        <p class="fin">Respaldo creado. Para deshacer: una línea.</p>
-      </aside>
-    </article>
-  </div>
-</section>
-
-<section id="sincroniza">
-  <div class="wrap">
-    <div class="cab-sec">
-      <div><span class="idx">02 / SINCRONIZA</span><h2>Conexiones entre tus sistemas</h2></div>
-      <p>El cliente escribe por WhatsApp o correo, el equipo responde por Telegram, y todo queda en Odoo. El dato se escribe una vez. <a href="./sincroniza/" class="ir" style="display:block;margin-top:12px">Página de Sincroniza</a></p>
-    </div>
-
-    <article class="mod" id="odoo">
-      <div>
-        <span class="mono">SYN / 01 · Odoo ERP</span>
-        <h3>Odoo ERP implementado y extendido</h3>
-        <p class="lead">Odoo como centro de la operación: ventas, compras, inventario, contabilidad, servicio técnico y sitio web, con módulos a medida cuando el estándar no alcanza.</p>
-        <ol class="pasos">
-          <li><span class="idx">01</span><div><h4>Implementación y migración</h4><p>Puesta en marcha, carga y saneamiento de datos, y migración entre versiones.</p></div></li>
-          <li><span class="idx">02</span><div><h4>Módulos a medida</h4><p>Informes de gerencia, flujo de compras, informes de servicio técnico y reglas propias de tu negocio.</p></div></li>
-          <li><span class="idx">03</span><div><h4>Sitio web y tienda</h4><p>Catálogo, fichas técnicas, pago con tarjeta y stock y precios siempre sincronizados.</p></div></li>
-          <li><span class="idx">04</span><div><h4>Integraciones</h4><p>Odoo conectado a WhatsApp, Telegram, Gmail, bancos, proveedores y servicios del Estado.</p></div></li>
-          <li><span class="idx">05</span><div><h4>Cambios sin sustos</h4><p>Todo se prueba en un ambiente de ensayo antes de llegar a producción.</p></div></li>
-        </ol>
-        <p class="nota">Trabajo con Odoo Enterprise y Community, en Odoo.sh o en servidor propio.</p>
-        <ul class="tags"><li>Odoo 17, 18 y 19</li><li>Odoo.sh</li><li>PostgreSQL</li><li>Python</li><li>Webpay</li><li>Shopify</li><li>Power BI</li></ul>
-        <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20mejorar%20mi%20Odoo" target="_blank" rel="noopener">Quiero mejorar mi Odoo <span class="arr">↗</span></a></div>
-      </div>
-      <aside class="log" aria-label="Pedido de venta de ejemplo">
-        <div class="cab"><span>pedido de venta · ejemplo</span><span><i class="dot"></i>pagado</span></div>
-        <p class="cmd">Pedido S00123 · origen: conversación de WhatsApp</p>
-        <p class="ok">Stock reservado en bodega</p>
-        <p class="ok">Factura emitida y enviada al cliente</p>
-        <p class="ok">Orden de compra creada para lo que falta</p>
-        <p class="fin">Nadie digitó nada dos veces.</p>
-      </aside>
-    </article>
-
-    <article class="mod" id="correo">
-      <div>
-        <span class="mono">SYN / 02 · Correo de Google</span>
-        <h3>Correo de Google administrado solo</h3>
-        <p class="lead">Tu Gmail o Google Workspace ordenado, respondido y conectado a tu sistema, sin que nadie viva en la bandeja de entrada.</p>
-        <ol class="pasos">
-          <li><span class="idx">01</span><div><h4>Lee y clasifica</h4><p>Cada correo entrante queda marcado: cotización, reclamo, proveedor, pago o ruido.</p></div></li>
-          <li><span class="idx">02</span><div><h4>Prepara la respuesta</h4><p>Deja el borrador listo en Gmail, con los datos de tu sistema, para que solo apruebes y envíes.</p></div></li>
-          <li><span class="idx">03</span><div><h4>Avisa los cambios de estado</h4><p>Pedido confirmado, pagado o despachado: el cliente recibe un correo formal con tu marca.</p></div></li>
-          <li><span class="idx">04</span><div><h4>Vigila lo que falla</h4><p>Detecta correos rebotados o sin respuesta y te alerta antes de que el cliente reclame.</p></div></li>
-          <li><span class="idx">05</span><div><h4>Registra todo</h4><p>Cada correo queda asociado a su cliente, cotización o pedido en el ERP.</p></div></li>
-        </ol>
-        <p class="nota">Trabaja sobre tus casillas y alias actuales. Nada se envía a un cliente sin las reglas que tú defines.</p>
-        <ul class="tags"><li>Gmail</li><li>Google Workspace</li><li>Odoo</li><li>Claude</li><li>Telegram</li></ul>
-        <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20ordenar%20mi%20correo" target="_blank" rel="noopener">Quiero ordenar mi correo <span class="arr">↗</span></a></div>
-      </div>
-      <aside class="log" aria-label="Bandeja de entrada de ejemplo">
-        <div class="cab"><span>bandeja de entrada · ejemplo</span><span>3 correos</span></div>
-        <p class="cmd">COTIZACIÓN · Solicitud de repuestos para bomba</p>
-        <p class="pz">Borrador listo con precio y plazo. Falta tu aprobación.</p>
-        <p class="cmd">PROVEEDOR · Respuesta con precio y plazo</p>
-        <p class="ok">Precio cargado en la orden de compra.</p>
-        <p class="cmd">PAGO · Comprobante de transferencia</p>
-        <p class="ok">Enviado a finanzas y asociado al pedido.</p>
-        <p class="fin">3 correos resueltos, 0 sin responder</p>
-      </aside>
-    </article>
-
-    <article class="mod" id="telegram">
-      <div>
-        <span class="mono">SYN / 03 · Telegram</span>
-        <h3>Bot de Telegram para tu equipo</h3>
-        <p class="lead">Un asistente interno: tu equipo le pregunta por Telegram y él consulta, prepara y avisa desde tu sistema.</p>
-        <ol class="pasos">
-          <li><span class="idx">01</span><div><h4>Consulta en segundos</h4><p>Stock, precios, estado de un pedido o de un despacho, sin abrir el ERP.</p></div></li>
-          <li><span class="idx">02</span><div><h4>Prepara documentos</h4><p>Cotizaciones, órdenes de compra e informes listos para revisar.</p></div></li>
-          <li><span class="idx">03</span><div><h4>Pide aprobación</h4><p>Lo que mueve plata o le llega a un cliente espera el visto bueno de quien corresponde.</p></div></li>
-          <li><span class="idx">04</span><div><h4>Alerta a tiempo</h4><p>Pagos recibidos, correos caídos, clientes molestos o plazos vencidos llegan como aviso.</p></div></li>
-          <li><span class="idx">05</span><div><h4>Entiende audios</h4><p>Recibe notas de voz y responde con un resumen breve.</p></div></li>
-        </ol>
-        <p class="nota">Cada persona ve y hace solo lo que su rol permite.</p>
-        <ul class="tags"><li>Telegram</li><li>Odoo</li><li>Gmail</li><li>Claude</li><li>Voz a texto</li></ul>
-        <div class="acciones"><a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20el%20bot%20de%20Telegram" target="_blank" rel="noopener">Quiero el bot de Telegram <span class="arr">↗</span></a></div>
-      </div>
-      <aside class="log" aria-label="Chat del equipo de ejemplo">
-        <div class="cab"><span>chat del equipo · ejemplo</span><span><i class="dot"></i>conectado</span></div>
-        <p class="eq">¿Cuánto stock libre queda del filtro LF3349?</p>
-        <p class="bot">Quedan 12 unidades libres en bodega central. Hay 4 reservadas para un pedido de hoy.</p>
-        <p class="eq">Prepara la orden de compra por 20 más</p>
-        <p class="bot">Lista en borrador para el proveedor habitual. ¿La envío a aprobación?</p>
-        <p class="eq">Sí</p>
-        <p class="bot">Enviada. Te aviso cuando la aprueben.</p>
-      </aside>
-    </article>
-
-    <div style="margin-top:clamp(40px,5vw,72px)">
-      <span class="idx">SYN / 04 · QUÉ CONECTO</span>
-      <ul class="conecto" style="margin-top:14px">
-        <li>WhatsApp</li><li>Telegram</li><li>Gmail y Google Workspace</li><li>Odoo ERP</li><li>Claude y Claude Code</li><li>Webpay</li><li>Shopify</li><li>PostgreSQL</li><li>Power BI</li><li>Python</li><li>Go</li><li>TypeScript</li><li>AWS y GCP</li>
-      </ul>
-    </div>
-  </div>
-</section>
 
 <section id="servicios">
   <div class="wrap">
     <div class="cab-sec">
-      <div><span class="idx">03 / SERVICIOS</span><h2>Servicios a medida</h2></div>
+      <div><span class="idx">02 / SERVICIOS</span><h2>Servicios a medida</h2></div>
       <p>¿No calzas en Autopiloto ni en Sincroniza? También hago servicios de tecnología a la medida de tu operación.</p>
     </div>
     <ul class="lista">
@@ -273,7 +115,7 @@
 <section id="proceso">
   <div class="wrap">
     <div class="cab-sec">
-      <div><span class="idx">04 / PROCESO</span><h2>Cómo trabajo</h2></div>
+      <div><span class="idx">03 / PROCESO</span><h2>Cómo trabajo</h2></div>
       <p>Un proceso simple, con entregas rápidas y medibles.</p>
     </div>
     <ul class="lista">
@@ -288,7 +130,7 @@
 <section id="sobre-mi">
   <div class="wrap">
     <div class="cab-sec">
-      <div><span class="idx">05 / SOBRE MÍ</span><h2>Miguel Valenzuela</h2></div>
+      <div><span class="idx">04 / SOBRE MÍ</span><h2>Miguel Valenzuela</h2></div>
       <p>Ingeniero de software y analista de datos. Chile. La persona que te cotiza es la misma que escribe el código y la que responde cuando algo falla.</p>
     </div>
     <div class="sobre">
@@ -310,7 +152,7 @@
 <section id="blog">
   <div class="wrap">
     <div class="cab-sec">
-      <div><span class="idx">06 / BLOG</span><h2>Ideas prácticas</h2></div>
+      <div><span class="idx">05 / BLOG</span><h2>Ideas prácticas</h2></div>
       <p>Sobre automatización, Odoo y datos. Sin humo.</p>
     </div>
     <ul class="posts">
@@ -324,7 +166,7 @@
 
 <section id="contacto" class="contacto">
   <div class="wrap">
-    <span class="idx">07 / CONTACTO</span>
+    <span class="idx">06 / CONTACTO</span>
     <h2 style="margin-top:12px">¿Cuál es tu proceso <em>más lento?</em></h2>
     <p>Cuéntamelo y te propongo cómo automatizarlo. La primera conversación no cuesta nada.</p>
     <div class="acciones">
@@ -349,8 +191,7 @@
 
 <script>
 // autopiloto.cl y sincroniza.cl abren en su marca; el menú móvil se cierra al elegir.
-(function(){var s={"autopiloto.cl":"/autopiloto/","sincroniza.cl":"/sincroniza/"}[location.hostname.replace(/^www\./,"")];if(s&&location.pathname==="/")location.replace(s);
-var m=document.getElementById("menu");document.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){m.checked=false;});});})();
+(function(){var m=document.getElementById("menu");document.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){m.checked=false;});});})();
 </script>
 </body>
 </html>

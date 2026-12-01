@@ -200,3 +200,16 @@ footer .links a:hover{color:var(--ink)}
 .precio h3{margin:0;font-size:clamp(18px,1.8vw,24px);font-weight:600}
 .precio p{margin:0;color:var(--ink-2);font-size:15px;max-width:62ch}
 @media(max-width:760px){.precio li{grid-template-columns:48px minmax(0,1fr)}.precio p{grid-column:2}}
+
+/* identidad por marca: mismo sistema, acento propio (plano). Autopiloto celeste, Sincroniza violeta (decisión admin). */
+body[data-marca="autopiloto"]{--signal:#2bb3ff}
+body[data-marca="sincroniza"]{--signal:#a78bfa}
+body[data-marca] .btn.p{color:#0b0b0d}
+body[data-marca] .btn.p:hover{background:var(--signal);border-color:var(--signal);filter:brightness(1.1)}
+body[data-marca] nav a.cta{color:#0b0b0d}
+body[data-marca] nav a.cta:hover{background:var(--signal);filter:brightness(1.1)}
+body[data-marca] .marca .m{border-color:var(--signal);color:var(--signal)}
+body[data-marca] ::selection{background:var(--signal);color:#0b0b0d}
+.dos>a[data-marca="autopiloto"] .idx,.dos>a[data-marca="autopiloto"] .ir::after{color:#2bb3ff}
+.dos>a[data-marca="sincroniza"] .idx,.dos>a[data-marca="sincroniza"] .ir::after{color:#a78bfa}
+.dos>a[data-marca="autopiloto"]:hover h3{color:#2bb3ff}.dos>a[data-marca="sincroniza"]:hover h3{color:#a78bfa}
