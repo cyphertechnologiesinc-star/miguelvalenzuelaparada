@@ -78,3 +78,7 @@ footer{padding:32px 0 48px;border-top:1px solid color-mix(in srgb,var(--cua-tint
 footer .mono{font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz)}
 footer a{color:var(--cua-boli)}
 .caso h1,.caso .cuerpo,.caso .meta{grid-column:1}
+
+/* paso 29: la hoja se centra sobre el ancho real del contenido (columna + margen de notas) */
+.hoja{max-width:calc(68ch + 48px + 240px + 2*var(--m))}
+@media(max-width:1099px){.hoja{max-width:calc(68ch + 2*var(--m))}}

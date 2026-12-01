@@ -116,3 +116,6 @@ nav details{display:none}
  nav details ul{position:absolute;right:0;top:48px;background:var(--aut-crema);border:1px solid var(--aut-tinta);min-width:220px;z-index:5;display:flex;flex-direction:column;gap:0;padding:0}nav details li a{display:block;padding:14px 16px;min-height:48px}}
 footer{padding:24px 0 40px;font-family:var(--aut-mono);font-size:var(--aut-t-estado);color:var(--aut-pendiente);display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;border-top:1px solid var(--aut-marco)}
 footer a{color:var(--aut-tinta);text-decoration:none}footer a:hover{text-decoration:underline}
+
+/* paso 29 */
+a{color:var(--aut-zafiro);text-underline-offset:3px}section.oscuro a{color:#AEB8CC}
