@@ -152,3 +152,5 @@ section.oscuro .pliegue summary{color:var(--aut-crema);border-top:1px solid #2E3
 @keyframes riel{to{transform:translateX(-100%)}}
 img-auto-parallax{display:block;max-width:100%;height:auto}
 .foto{margin:32px 0 0}.foto img,.foto img-auto-parallax{display:block;width:100%;height:auto;max-height:440px;object-fit:cover;border:1px solid var(--aut-marco)}.foto figcaption{font:400 .8125rem/1.4 var(--aut-mono);color:var(--aut-pendiente);margin-top:8px}
+/* el componente recorta con aspect-ratio, no con max-height */
+.foto img-auto-parallax{max-height:none;aspect-ratio:1200/440;object-fit:cover}
