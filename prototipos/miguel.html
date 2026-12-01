@@ -24,7 +24,7 @@ nav li a[aria-current]{text-decoration:underline;text-decoration-color:var(--cua
 @media(max-width:600px){nav ul{margin-left:0;flex-wrap:wrap}}
 .entrada{display:grid;grid-template-columns:minmax(0,68ch) 240px;column-gap:48px;padding:56px 0 64px}
 @media(max-width:1099px){.entrada{grid-template-columns:minmax(0,68ch)}}
-.meta{grid-column:1;font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz);display:flex;gap:16px;border-top:1px solid color-mix(in srgb,var(--cua-tinta) 20%,transparent);padding-top:10px}
+.meta{grid-column:1;font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz);display:flex;flex-wrap:wrap;gap:4px 16px;white-space:nowrap;border-top:1px solid color-mix(in srgb,var(--cua-tinta) 20%,transparent);padding-top:10px}
 .meta time{color:var(--cua-boli)}
 .frase{grid-column:1;font-size:var(--cua-t-frase);line-height:1.2;font-weight:400;letter-spacing:-.005em;margin:24px 0 24px;max-width:26ch}
 .frase em{font-style:italic}
@@ -36,7 +36,7 @@ aside.nota svg{position:absolute;left:-44px;top:14px;width:40px;height:14px;stro
 aside.nota s{color:var(--cua-rojo);text-decoration-color:var(--cua-rojo)}
 @media(max-width:1099px){aside.nota{grid-column:1;grid-row:auto;border-left:2px solid var(--cua-boli);padding:4px 0 4px 16px;margin:8px 0 24px}aside.nota svg{display:none}}
 .diagrama{grid-column:1;margin:16px 0 8px}
-.diagrama svg{width:100%;max-width:520px;height:auto;display:block;font:12px var(--cua-mono);stroke:var(--cua-boli);fill:none;stroke-width:1.5;stroke-linecap:round}
+.diagrama svg{width:100%;max-width:620px;height:auto;display:block;font:12px var(--cua-mono);stroke:var(--cua-boli);fill:none;stroke-width:1.5;stroke-linecap:round}
 .diagrama text{fill:var(--cua-tinta);stroke:none}
 .diagrama path,.diagrama rect{stroke-dasharray:600;stroke-dashoffset:600}
 .diagrama figcaption{font:400 var(--cua-t-nota)/1.5 var(--cua-mono);color:var(--cua-lapiz);margin-top:6px}
@@ -65,7 +65,7 @@ aside.nota s{color:var(--cua-rojo);text-decoration-color:var(--cua-rojo)}
    <p>Ingeniero de software y analista de datos. Desde mayo de 2026 llevo la plataforma de un distribuidor industrial en Santiago: un ERP Odoo conectado con WhatsApp, Gmail, Telegram, couriers y pagos, y un hub propio escrito en Go que decide qué puede hacer cada automatización y qué debe confirmar una persona.</p>
    <p>Este cuaderno guarda los proyectos como los viví: el problema, las decisiones, lo que se rompió y lo que haría distinto. Las cifras son las que se pueden contar en el repositorio o en el sistema; no hay porcentajes de folleto.</p>
    <figure class="diagrama">
-    <svg viewBox="0 0 520 150" role="img" aria-labelledby="dt dd"><title id="dt">Esquema del hub</title><desc id="dd">Un hub en Go entre Odoo y los canales: WhatsApp, Gmail, Telegram, DHL y Webpay. Una persona confirma los cambios.</desc>
+    <svg viewBox="0 0 620 150" role="img" aria-labelledby="dt dd"><title id="dt">Esquema del hub</title><desc id="dd">Un hub en Go entre Odoo y los canales: WhatsApp, Gmail, Telegram, DHL y Webpay. Una persona confirma los cambios.</desc>
      <rect x="200" y="50" width="120" height="44" rx="2"/><text x="260" y="77" text-anchor="middle">hub (Go)</text>
      <rect x="20" y="50" width="100" height="44" rx="2"/><text x="70" y="77" text-anchor="middle">Odoo</text>
      <path d="M120 72 C150 70 170 74 200 72"/><path d="M320 60 C360 30 400 28 440 32"/><path d="M320 72 C360 72 400 72 440 72"/><path d="M320 84 C360 112 400 116 440 112"/>
