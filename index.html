@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="./css/sitio.css?v=3">
+<link rel="stylesheet" href="./css/sitio.css?v=4">
 </head>
 <body>
 
@@ -98,7 +98,7 @@
   <div class="wrap">
     <div class="cab-sec">
       <div><span class="idx">01 / AUTOPILOTO</span><h2>Automatizaciones que trabajan solas</h2></div>
-      <p>Para empresas que venden y atienden por WhatsApp, usan Odoo y repiten a mano lo que un sistema puede hacer con sus reglas.</p>
+      <p>Para empresas que venden y atienden por WhatsApp, usan Odoo y repiten a mano lo que un sistema puede hacer con sus reglas. <a href="./autopiloto/" class="ir" style="display:block;margin-top:12px">Página de Autopiloto</a></p>
     </div>
 
     <article class="mod" id="bot">
@@ -160,7 +160,7 @@
   <div class="wrap">
     <div class="cab-sec">
       <div><span class="idx">02 / SINCRONIZA</span><h2>Conexiones entre tus sistemas</h2></div>
-      <p>El cliente escribe por WhatsApp o correo, el equipo responde por Telegram, y todo queda en Odoo. El dato se escribe una vez.</p>
+      <p>El cliente escribe por WhatsApp o correo, el equipo responde por Telegram, y todo queda en Odoo. El dato se escribe una vez. <a href="./sincroniza/" class="ir" style="display:block;margin-top:12px">Página de Sincroniza</a></p>
     </div>
 
     <article class="mod" id="odoo">
@@ -349,7 +349,7 @@
 
 <script>
 // autopiloto.cl y sincroniza.cl abren en su marca; el menú móvil se cierra al elegir.
-(function(){var s={"autopiloto.cl":"#autopiloto","sincroniza.cl":"#sincroniza"}[location.hostname.replace(/^www\./,"")];if(s&&!location.hash)location.replace(s);
+(function(){var s={"autopiloto.cl":"/autopiloto/","sincroniza.cl":"/sincroniza/"}[location.hostname.replace(/^www\./,"")];if(s&&location.pathname==="/")location.replace(s);
 var m=document.getElementById("menu");document.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){m.checked=false;});});})();
 </script>
 </body>
