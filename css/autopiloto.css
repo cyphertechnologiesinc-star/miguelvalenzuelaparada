@@ -1,4 +1,9 @@
 /* AUTOPILOTO · sistema "Libro de operaciones" · tokens --aut-* · fuente: docs/identidad-3-marcas/paso-12 */
+/* fuentes autoalojadas (paso 25): Satoshi 400/500/700 (Fontshare, ITF FFL), JetBrains Mono variable (OFL) */
+@font-face{font-family:"Satoshi";src:url(/assets/fuentes/satoshi-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Satoshi";src:url(/assets/fuentes/satoshi-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Satoshi";src:url(/assets/fuentes/satoshi-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(/assets/fuentes/jetbrains-mono-normal-400.woff2) format("woff2");font-weight:100 800;font-style:normal;font-display:swap}
 :root{--aut-crema:#F4F0E8;--aut-tinta:#081A3A;--aut-zafiro:#2F5FD0;--aut-persona:#C2410C;--aut-listo:#166534;--aut-pendiente:#5F5953;--aut-marco:#D6CFC4;
 --aut-sans:"Satoshi",system-ui,sans-serif;--aut-mono:"JetBrains Mono",ui-monospace,monospace;
 --aut-t-estado:.8125rem;--aut-t-texto:1.0625rem;--aut-t-lead:1.25rem;--aut-t-display:clamp(2.5rem,4vw + .75rem,4rem);--m:20px}

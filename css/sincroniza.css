@@ -1,4 +1,8 @@
 /* SINCRONIZA · sistema "Plano de red" · tokens --syn-* · fuente: docs/identidad-3-marcas/paso-11 */
+/* fuentes autoalojadas (paso 25): Erode 500 (Fontshare, ITF FFL), Geist y Geist Mono variables (OFL) */
+@font-face{font-family:"Erode";src:url(/assets/fuentes/erode-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist";src:url(/assets/fuentes/geist-normal-400.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(/assets/fuentes/geist-mono-normal-400.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 :root{--syn-papel:#EEF1F4;--syn-tinta:#1F2933;--syn-trazo:#1F2933;--syn-ruta:#5C6B7A;--syn-acero:#8FA3B8;--syn-plano:#1F2933;--syn-nodo:#fff;
 --syn-sans:"Geist",system-ui,sans-serif;--syn-serif:"Erode",Georgia,serif;--syn-mono:"Geist Mono",ui-monospace,monospace;
 --syn-t-cota:.8125rem;--syn-t-texto:1.0625rem;--syn-t-lead:1.25rem;--syn-t-titulo:clamp(2rem,2vw + 1.25rem,2.75rem);--syn-t-display:clamp(2.5rem,3.4vw + 1rem,4rem);

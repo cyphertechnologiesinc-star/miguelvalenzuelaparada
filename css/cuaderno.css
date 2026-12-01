@@ -1,4 +1,9 @@
 /* MIGUEL VALENZUELA · sistema "Cuaderno cuadriculado" · tokens --cua-* · fuente: docs/identidad-3-marcas/paso-13 */
+/* fuentes autoalojadas (paso 25): Newsreader variable roman e itálica (OFL), IBM Plex Mono 400/500 (OFL) */
+@font-face{font-family:"Newsreader";src:url(/assets/fuentes/newsreader-normal-400.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(/assets/fuentes/newsreader-italic-400.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/assets/fuentes/ibm-plex-mono-normal-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/assets/fuentes/ibm-plex-mono-normal-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
 :root{--cua-papel:#FBF8F1;--cua-cuadricula:#E6E1D6;--cua-tinta:#1C1B18;--cua-boli:#2B4C9B;--cua-rojo:#B3261E;--cua-lapiz:#7A756B;
 --cua-serif:"Newsreader",Georgia,serif;--cua-mono:"IBM Plex Mono",ui-monospace,monospace;
 --cua-t-nota:.875rem;--cua-t-texto:1.125rem;--cua-t-lead:1.3125rem;--cua-t-titulo:1.75rem;--cua-t-frase:clamp(2rem,2vw + 1.25rem,3.25rem);--m:24px}
