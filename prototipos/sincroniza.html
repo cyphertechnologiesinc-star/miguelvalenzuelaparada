@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Sincroniza · prototipo de hero · Plano de red</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=erode@400,500,600&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap">
 <style>
-:root{--syn-papel:#EEF1F4;--syn-tinta:#101418;--syn-trazo:#1F3FD6;--syn-ruta:#6B7480;--syn-plano:#0B2A5B;--syn-nodo:#fff;
---syn-sans:"Geist",system-ui,sans-serif;--syn-mono:"Geist Mono",ui-monospace,monospace;
+:root{--syn-papel:#EEF1F4;--syn-tinta:#1F2933;--syn-trazo:#1F2933;--syn-ruta:#5C6B7A;--syn-acero:#8FA3B8;--syn-plano:#1F2933;--syn-nodo:#fff;
+--syn-sans:"Geist",system-ui,sans-serif;--syn-serif:"Erode",Georgia,serif;--syn-mono:"Geist Mono",ui-monospace,monospace;
 --syn-t-cota:.8125rem;--syn-t-texto:1.0625rem;--syn-t-lead:1.25rem;--syn-t-titulo:clamp(2rem,2vw + 1.25rem,2.75rem);--syn-t-display:clamp(2.5rem,3.4vw + 1rem,4rem);
---m:24px;--linea:color-mix(in srgb,var(--syn-tinta) 8%,transparent)}
+--m:24px;--linea:color-mix(in srgb,var(--syn-acero) 45%,transparent)}
 @media(min-width:900px){:root{--m:48px}}
 *{box-sizing:border-box;margin:0}
 body{background:var(--syn-papel);color:var(--syn-tinta);font:400 var(--syn-t-texto)/1.55 var(--syn-sans);-webkit-font-smoothing:antialiased}
@@ -30,7 +31,7 @@ nav li a[aria-current]{border-bottom:2px solid var(--syn-trazo)}
 .cartela{grid-column:1/-1;font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 24px;border-top:1px solid var(--syn-tinta);padding-top:8px}
 .texto{grid-column:1/6}.figura{grid-column:6/-1;align-self:center}
 @media(max-width:899px){.texto,.figura{grid-column:1/-1}.lamina{padding:24px 0 40px;min-height:0}.figura{margin-top:8px}}
-h1{font-size:var(--syn-t-display);font-weight:500;letter-spacing:-.01em;line-height:1;text-transform:uppercase;max-width:14ch;margin:32px 0 24px}
+h1{font-family:var(--syn-serif);font-size:var(--syn-t-display);font-weight:500;letter-spacing:0;line-height:1.02;text-transform:uppercase;max-width:14ch;margin:32px 0 24px}
 .lead{font-size:var(--syn-t-lead);max-width:36rem;color:var(--syn-tinta)}
 .acciones{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid var(--syn-tinta);color:var(--syn-tinta);text-decoration:none;font-weight:500;font-size:var(--syn-t-texto)}
@@ -40,10 +41,10 @@ h1{font-size:var(--syn-t-display);font-weight:500;letter-spacing:-.01em;line-hei
 /* mapa */
 svg.mapa{width:100%;height:auto;display:block;font-family:var(--syn-mono);font-size:12px;letter-spacing:.06em}
 .mapa .ruta{fill:none;stroke:var(--syn-trazo);stroke-width:1.5;stroke-dasharray:1000;stroke-dashoffset:1000}
-.mapa .ruta.sec{stroke:var(--syn-ruta);stroke-dasharray:4 3}
+.mapa .ruta.sec{stroke:var(--syn-acero);stroke-dasharray:4 3}
 .mapa .nodo rect{fill:var(--syn-nodo);stroke:var(--syn-tinta);stroke-width:1}
 .mapa .nodo text{fill:var(--syn-tinta)}
-.mapa .hub rect{fill:var(--syn-plano)}.mapa .hub text{fill:#fff}
+.mapa .hub rect{fill:url(#g-hub)}.mapa .hub text{fill:#fff}
 .mapa .nodo{opacity:0;transform:scale(.96);transform-box:fill-box;transform-origin:center}
 .mapa .dato{fill:var(--syn-trazo);opacity:0}
 .mapa .leyenda text{fill:var(--syn-tinta)}.mapa .leyenda line{stroke-width:1.5}
@@ -63,7 +64,7 @@ svg.mapa.apilado{display:none}@media(max-width:899px){svg.mapa.apilado{display:b
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <div class="marco">
- <nav aria-label="Principal"><a class="marca" href="/">SINCRONIZA</a>
+ <nav aria-label="Principal"><a class="marca" href="/"><img src="/assets/marca/logo-sincroniza.svg" alt="Sincroniza" width="130" height="45" style="display:block;height:34px;width:auto"></a>
   <ul><li><a href="#arquitectura" aria-current="page">Arquitectura</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#caso">Caso</a></li><li><a href="#metodologia">Metodología</a></li><li><a href="#contacto">Contacto</a></li></ul>
   <a class="marca" href="#contacto" style="font-family:var(--syn-mono);font-weight:400">Pide el mapa →</a>
  </nav>
@@ -77,7 +78,7 @@ svg.mapa.apilado{display:none}@media(max-width:899px){svg.mapa.apilado{display:b
    <dl class="cotas"><dt>Desde</dt><dd>Mayo de 2026, en producción</dd><dt>Conecta</dt><dd>Odoo, WhatsApp, Gmail, Telegram y Webpay; couriers en integración</dd><dt>Caso</dt><dd>Un distribuidor industrial de Santiago, siete meses documentados</dd></dl>
   </section>
   <figure class="figura">
-   <svg class="mapa ancho" viewBox="0 0 600 420" role="img" aria-labelledby="t1 d1"><title id="t1">Plano de la integración</title><desc id="d1">Un hub central conectado por rutas con Odoo, WhatsApp, Gmail, Telegram, DHL y Webpay.</desc>
+   <svg class="mapa ancho" viewBox="0 0 600 420" role="img" aria-labelledby="t1 d1"><defs><linearGradient id="g-hub" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1f2933"/><stop offset="1" stop-color="#5c6b7a"/></linearGradient></defs><title id="t1">Plano de la integración</title><desc id="d1">Un hub central conectado por rutas con Odoo, WhatsApp, Gmail, Telegram, DHL y Webpay.</desc>
     <path class="ruta" d="M300 190 L300 60"/><path class="ruta" d="M300 190 L120 110"/><path class="ruta" d="M300 190 L480 110"/><path class="ruta" d="M300 190 L120 290"/><path class="ruta sec" d="M300 190 L480 290"/><path class="ruta" d="M300 190 L300 330"/>
     
     <g class="nodo hub"><rect x="245" y="170" width="110" height="40"/><text x="300" y="195" text-anchor="middle">SINCRONIZA</text></g>
@@ -88,7 +89,7 @@ svg.mapa.apilado{display:none}@media(max-width:899px){svg.mapa.apilado{display:b
     <g class="nodo"><rect x="415" y="272" width="130" height="36"/><text x="480" y="295" text-anchor="middle">COURIERS</text></g>
     <g class="nodo"><rect x="245" y="312" width="110" height="36"/><text x="300" y="335" text-anchor="middle">WEBPAY</text></g>
     <circle class="dato" r="4" cx="0" cy="0"/>
-    <g class="leyenda"><line x1="20" y1="392" x2="44" y2="392" stroke="#1F3FD6"/><text x="52" y="396">EN PRODUCCIÓN</text><line x1="190" y1="392" x2="214" y2="392" stroke="#6B7480" stroke-dasharray="4 3"/><text x="222" y="396">EN INTEGRACIÓN</text></g>
+    <g class="leyenda"><line x1="20" y1="392" x2="44" y2="392" stroke="#1F2933"/><text x="52" y="396">EN PRODUCCIÓN</text><line x1="190" y1="392" x2="214" y2="392" stroke="#8FA3B8" stroke-dasharray="4 3"/><text x="222" y="396">EN INTEGRACIÓN</text></g>
     <g class="cartela-svg"><text x="580" y="396" text-anchor="end">LÁM. 01 · 1:1</text></g>
    </svg>
    <svg class="mapa apilado" viewBox="0 0 360 520" role="img" aria-labelledby="t2 d2"><title id="t2">Plano de la integración (apilado)</title><desc id="d2">El hub arriba, los seis sistemas en columna debajo.</desc>
