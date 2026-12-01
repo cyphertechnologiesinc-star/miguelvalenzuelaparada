@@ -1,4 +1,11 @@
 {
   "buildCommand": "npm run build:tailwind",
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://miguelvalenzuelaparada.cl/$1",
+      "permanent": true
+    }
+  ]
 }
