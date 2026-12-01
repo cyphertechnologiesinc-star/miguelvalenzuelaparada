@@ -1,0 +1,7 @@
+{
+  "name": "miguelvalenzuelaparada",
+  "private": true,
+  "scripts": {
+    "build:tailwind": "echo \"sitio estático: sin build\""
+  }
+}
