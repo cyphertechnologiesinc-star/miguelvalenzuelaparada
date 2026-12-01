@@ -138,3 +138,4 @@ section.sec{padding:44px 0}
 .pasos-op .pliegue .pantalla{margin:8px 0 20px}
 .estados li{cursor:pointer}.estados li:hover{color:var(--aut-tinta)}
 @media(max-width:600px){.pasos-op .pliegue summary{flex-wrap:wrap;gap:2px 12px}.pasos-op .pliegue summary .mono{min-width:0;width:100%}}
+section.oscuro .pliegue summary{color:var(--aut-crema);border-top:1px solid #2E3E62}section.oscuro .pliegue summary::after{color:#AEB8CC}
