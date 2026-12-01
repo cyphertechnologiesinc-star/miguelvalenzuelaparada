@@ -128,12 +128,12 @@ section.lamina.conversacion{padding:64px var(--m)}
 @media(max-width:899px){section.lamina.conversacion{padding:48px var(--m)}}
 
 /* foto en lámina: tal cual, sin filter */
-.foto-lamina{margin:0 0 24px}.foto-lamina img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;object-position:center 30%;border:1px solid var(--syn-tinta)}
+.foto-lamina{margin:0 0 24px}.foto-lamina img,.foto-lamina img-auto-parallax{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;object-position:center 30%;border:1px solid var(--syn-tinta)}
 
 /* landing compacta (admin 2026-12-01 "tiene que ser una landing page"): menú fijo, pliegues nativos */
 nav{position:sticky;top:0;z-index:6;background:var(--syn-papel)}
 section.lamina{padding:40px 0 48px}
-.foto-lamina img{max-height:260px}
+.foto-lamina img,.foto-lamina img-auto-parallax{max-height:260px}
 .pliegue{border-top:1px solid var(--syn-tinta)}
 .pliegue summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;min-height:48px;padding:10px 0;font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase}
 .pliegue summary::-webkit-details-marker{display:none}
@@ -145,3 +145,14 @@ section.lamina{padding:40px 0 48px}
 .acordeon{border-bottom:1px solid var(--syn-tinta)}
 h3.sub{font-family:var(--syn-serif);font-size:1.375rem;font-weight:500;text-transform:uppercase;margin:32px 0 12px}
 .pliegue ol.syn{margin:0 0 12px;padding-left:1.4em;max-width:68ch}.pliegue ol.syn li{margin:4px 0}.pliegue .cola{color:var(--syn-ruta);font-size:.9375rem}
+
+/* efectos (admin 2026-12-01, js/efectos.js): títulos letra por letra, fila continua, profundidad en fotos */
+.te-palabra,.te-letra{display:inline-block}.te-letra{opacity:0}.te-on .te-letra{animation:te .3s linear forwards;animation-delay:calc(var(--i)*30ms)}@keyframes te{to{opacity:1}}
+.te-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.riel{display:flex;overflow-x:auto;scrollbar-width:none;margin:8px 0 20px;padding:12px 0;border-top:1px solid var(--syn-tinta);border-bottom:1px solid var(--syn-tinta)}
+.riel::-webkit-scrollbar{display:none}
+.riel ul{display:flex;flex:none;gap:40px;list-style:none;margin:0;padding:0 40px 0 0;white-space:nowrap;font:400 var(--syn-t-cota)/1.4 var(--syn-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--syn-ruta)}
+.riel.riel-on{overflow:hidden;mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.riel.riel-on ul{animation:riel 60s linear infinite}.riel:hover ul,.riel:focus-within ul{animation-play-state:paused}
+@keyframes riel{to{transform:translateX(-100%)}}
+img-auto-parallax{display:block;max-width:100%;height:auto}

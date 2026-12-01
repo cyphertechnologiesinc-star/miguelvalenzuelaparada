@@ -86,8 +86,8 @@ footer a{color:var(--cua-boli)}
 .frase{max-width:30ch}
 
 /* recortes pegados en el cuaderno */
-.recorte{grid-column:1;margin:8px 0 32px;max-width:68ch}.recorte img{display:block;width:100%;height:auto;border:1px solid color-mix(in srgb,var(--cua-tinta) 30%,transparent);transform:rotate(-.6deg)}.recorte:nth-of-type(even) img{transform:rotate(.6deg)}.recorte figcaption{font:400 var(--cua-t-nota)/1.5 var(--cua-mono);color:var(--cua-lapiz);margin-top:10px}
-@media(max-width:600px){.recorte img{transform:none}}
+.recorte{grid-column:1;margin:8px 0 32px;max-width:68ch}.recorte img,.recorte img-auto-parallax{display:block;width:100%;height:auto;border:1px solid color-mix(in srgb,var(--cua-tinta) 30%,transparent);transform:rotate(-.6deg)}.recorte:nth-of-type(even) img,.recorte:nth-of-type(even) img-auto-parallax{transform:rotate(.6deg)}.recorte figcaption{font:400 var(--cua-t-nota)/1.5 var(--cua-mono);color:var(--cua-lapiz);margin-top:10px}
+@media(max-width:600px){.recorte img,.recorte img-auto-parallax{transform:none}}
 
 /* landing compacta (admin 2026-12-01): menú fijo, recortes más chicos, tecnologías plegadas */
 nav{position:sticky;top:0;z-index:6;background:var(--cua-papel);padding:14px 0 10px}
@@ -98,3 +98,14 @@ nav{position:sticky;top:0;z-index:6;background:var(--cua-papel);padding:14px 0 1
 .pliegue summary::after{content:"+";margin-left:auto;font-size:1.125rem}
 .pliegue[open] summary::after{content:"−"}
 @media(max-width:899px){nav{position:static}}
+
+/* efectos (admin 2026-12-01, js/efectos.js): títulos letra por letra, fila continua, profundidad en fotos */
+.te-palabra,.te-letra{display:inline-block}.te-letra{opacity:0}.te-on .te-letra{animation:te .3s linear forwards;animation-delay:calc(var(--i)*30ms)}@keyframes te{to{opacity:1}}
+.te-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.riel{display:flex;overflow-x:auto;scrollbar-width:none;margin:8px 0 20px;padding:12px 0;border-top:1px solid var(--cua-cuadricula);border-bottom:1px solid var(--cua-cuadricula)}
+.riel::-webkit-scrollbar{display:none}
+.riel ul{display:flex;flex:none;gap:40px;list-style:none;margin:0;padding:0 40px 0 0;white-space:nowrap;font:400 var(--cua-t-nota)/1.4 var(--cua-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--cua-lapiz)}
+.riel.riel-on{overflow:hidden;mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.riel.riel-on ul{animation:riel 60s linear infinite}.riel:hover ul,.riel:focus-within ul{animation-play-state:paused}
+@keyframes riel{to{transform:translateX(-100%)}}
+img-auto-parallax{display:block;max-width:100%;height:auto}

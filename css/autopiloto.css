@@ -140,3 +140,15 @@ section.sec{padding:44px 0}
 @media(max-width:600px){.pasos-op .pliegue summary{flex-wrap:wrap;gap:2px 12px}.pasos-op .pliegue summary .mono{min-width:0;width:100%}}
 section.oscuro .pliegue summary{color:var(--aut-crema);border-top:1px solid #2E3E62}section.oscuro .pliegue summary::after{color:#AEB8CC}
 @media(max-width:899px){.estados{top:60px}}
+
+/* efectos (admin 2026-12-01, js/efectos.js): títulos letra por letra, fila continua, profundidad en fotos */
+.te-palabra,.te-letra{display:inline-block}.te-letra{opacity:0}.te-on .te-letra{animation:te .3s linear forwards;animation-delay:calc(var(--i)*30ms)}@keyframes te{to{opacity:1}}
+.te-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.riel{display:flex;overflow-x:auto;scrollbar-width:none;margin:8px 0 20px;padding:12px 0;border-top:1px solid currentColor;border-bottom:1px solid currentColor}
+.riel::-webkit-scrollbar{display:none}
+.riel ul{display:flex;flex:none;gap:40px;list-style:none;margin:0;padding:0 40px 0 0;white-space:nowrap;font:400 .8125rem/1.4 var(--aut-mono);letter-spacing:.06em;text-transform:uppercase;color:inherit}
+.riel.riel-on{overflow:hidden;mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.riel.riel-on ul{animation:riel 60s linear infinite}.riel:hover ul,.riel:focus-within ul{animation-play-state:paused}
+@keyframes riel{to{transform:translateX(-100%)}}
+img-auto-parallax{display:block;max-width:100%;height:auto}
+.foto{margin:32px 0 0}.foto img,.foto img-auto-parallax{display:block;width:100%;height:auto;max-height:440px;object-fit:cover;border:1px solid var(--aut-marco)}.foto figcaption{font:400 .8125rem/1.4 var(--aut-mono);color:var(--aut-pendiente);margin-top:8px}

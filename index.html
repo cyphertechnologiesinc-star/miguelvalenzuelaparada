@@ -10,7 +10,7 @@
 <meta property="og:title" content="Miguel Valenzuela · Cuaderno de ingeniería: sistemas que conversan entre sí"><meta property="og:description" content="Ingeniero de software y analista de datos en Santiago. Proyectos documentados: hub en Go, bot de ventas por WhatsApp, tienda que cobra sola, gerencia en vivo en Odoo. Decisiones, dificultades y qué haría distinto."><meta property="og:url" content="https://miguelvalenzuelaparada.cl/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Miguel Valenzuela · Cuaderno de ingeniería: sistemas que conversan entre sí"><meta name="twitter:description" content="Ingeniero de software y analista de datos en Santiago. Proyectos documentados: hub en Go, bot de ventas por WhatsApp, tienda que cobra sola, gerencia en vivo en Odoo. Decisiones, dificultades y qué haría distinto.">
 <meta property="og:type" content="article">
 <link rel="preload" href="/assets/fuentes/newsreader-normal-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/cuaderno.css?v=10">
+<link rel="stylesheet" href="/css/cuaderno.css?v=11">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -46,7 +46,7 @@
     <li><time datetime="2026-12">dic 2026</time><a href="#laboratorio">Rediseñar tres sitios con tres identidades (este cuaderno)</a><span class="tags">html · css · dirección de arte</span></li>
    </ol>
   </section>
- </div><figure class="recorte"><picture><source srcset="/assets/fotos-cc/generador-1907.webp" type="image/webp"><img src="/assets/fotos-cc/generador-1907.jpg" width="1200" height="799" alt="Generador Westinghouse de 1907 en el Museo de Ciencia e Industria de Birmingham" loading="lazy" decoding="async"></picture><figcaption>Recorte · Un generador de 1907. Los equipos que hoy se vigilan por WhatsApp descienden de esto. Foto de Gillett's Crossing, CC BY 2.0.</figcaption></figure>
+ </div><figure class="recorte"><picture><source srcset="/assets/fotos-cc/generador-1907.webp" type="image/webp"><img data-profundidad="/assets/fotos-cc/generador-1907-prof.png" src="/assets/fotos-cc/generador-1907.jpg" width="1200" height="799" alt="Generador Westinghouse de 1907 en el Museo de Ciencia e Industria de Birmingham" loading="lazy" decoding="async"></picture><figcaption>Recorte · Un generador de 1907. Los equipos que hoy se vigilan por WhatsApp descienden de esto. Foto de Gillett's Crossing, CC BY 2.0.</figcaption></figure>
 
   <section class="seccion" id="sobre-mi">
    <p class="eti">Sobre mí</p>
@@ -73,11 +73,12 @@
     <li><span class="k">sep 2026</span><a href="/blog/reporteria-automatica.html">Deja de armar el mismo Excel todos los lunes</a></li>
    </ul>
    <aside class="nota">Las notas conservan por ahora el diseño anterior del sitio. Las paso al cuaderno cuando reescriba los textos con fecha y fuente.</aside>
-  </section><figure class="recorte"><picture><source srcset="/assets/fotos-cc/circuito.webp" type="image/webp"><img src="/assets/fotos-cc/circuito.jpg" width="1200" height="793" alt="Placa de circuito impreso vista de cerca, con resistencias y un chip" loading="lazy" decoding="async"></picture><figcaption>Recorte · Lo que hay dentro de casi todo lo que conecto. Foto CC0, rawpixel.</figcaption></figure>
+  </section><figure class="recorte"><picture><source srcset="/assets/fotos-cc/circuito.webp" type="image/webp"><img data-profundidad="/assets/fotos-cc/circuito-prof.png" src="/assets/fotos-cc/circuito.jpg" width="1200" height="793" alt="Placa de circuito impreso vista de cerca, con resistencias y un chip" loading="lazy" decoding="async"></picture><figcaption>Recorte · Lo que hay dentro de casi todo lo que conecto. Foto CC0, rawpixel.</figcaption></figure>
 
   <section class="seccion" id="tecnologias">
    <p class="eti">Arquitectura y tecnologías</p>
    <h2>Con qué trabajo de verdad.</h2>
+   <div class="riel" data-riel aria-label="Tecnologías"><ul><li>Odoo 18</li><li>Odoo.sh</li><li>Python</li><li>Go</li><li>launchd</li><li>WhatsApp Business</li><li>Telegram</li><li>Gmail</li><li>Webpay Plus</li><li>Transbank</li><li>SII</li><li>PostgreSQL</li><li>SQL</li><li>Power BI</li><li>Claude</li><li>Claude Code</li><li>MCP</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>QWeb</li><li>Bootstrap</li><li>Cloudflare Workers</li></ul></div>
    <details class="pliegue"><summary>ERP, hub, canales, pagos, datos, IA y web</summary><dl class="tecno">
     <dt>ERP</dt><dd>Odoo 18 Enterprise en Odoo.sh, módulos propios en Python; antes, Odoo 17 y Community en servidor propio.</dd>
     <dt>Hub y automatizaciones</dt><dd>Go (servicio HTTP, política de alcance, aprobaciones), Python para herramientas y reportes, launchd para lo programado.</dd>
@@ -101,5 +102,6 @@
 const secs=[...document.querySelectorAll('main section[id]')],links=[...document.querySelectorAll('nav a[href^="#"]')];
 const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{a.getAttribute('href')==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})}),{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>io2.observe(s))})();
 </script>
+<script src="/js/efectos.js?v=1" defer></script>
 </body>
 </html>

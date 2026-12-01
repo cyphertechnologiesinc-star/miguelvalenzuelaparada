@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <link rel="preload" href="/assets/fuentes/satoshi-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fuentes/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/autopiloto.css?v=4">
+<link rel="stylesheet" href="/css/autopiloto.css?v=5">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Autopiloto","url":"https://autopiloto.cl/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Automatización de ventas por WhatsApp integrada a Odoo con confirmación humana.","author":{"@type":"Person","name":"Miguel Valenzuela","url":"https://miguelvalenzuelaparada.cl/"}}</script>
 </head>
 <body>
@@ -55,6 +55,7 @@
    <div><p class="lead">Y el trabajo recién empieza: alguien lee el mensaje, busca el número de parte, abre el ERP para ver stock y precio, arma la cotización, la manda, persigue el pago y vuelve a digitar la venta. Diez minutos por pedido, muchas veces al día, y cada paso con un error posible.</p>
    <p>Autopiloto hace ese recorrido completo y se detiene exactamente donde una persona debe decidir. No reemplaza al vendedor: le entrega el caso resuelto o, si no tiene respuesta clara, ya ordenado.</p></div>
   </div>
+  <figure class="foto"><picture><source srcset="/assets/fotos-cc/bodega.webp" type="image/webp"><img data-profundidad="/assets/fotos-cc/bodega-prof.png" src="/assets/fotos-cc/bodega.jpg" width="1200" height="898" alt="Bodega con estanterías de cajas y un pasillo hacia la zona de despacho" loading="lazy" decoding="async"></picture><figcaption>Donde termina cada pedido: la bodega que prepara el despacho. Foto CC0, allureconsulting.</figcaption></figure>
  </section>
 
  <section class="sec" id="opera">
@@ -111,6 +112,7 @@
  <section class="sec" id="integraciones">
   <p class="eti">Integraciones</p>
   <h2>Se instala sobre lo que ya tienes.</h2>
+  <div class="riel" data-riel aria-label="Integraciones"><ul><li>WhatsApp Business</li><li>Meta Cloud API</li><li>Telegram</li><li>Odoo 17 · 18 · 19</li><li>SII</li><li>Webpay Plus</li><li>Transbank</li><li>Mercado Pago</li><li>Claude Code</li><li>MCP</li><li>Gmail</li><li>Google Workspace</li><li>ChatGPT</li><li>Gemini</li><li>NotebookLM</li></ul></div>
   <dl class="integra">
    <div><dt>Canal</dt><dd>WhatsApp Business (Meta Cloud API)</dd><dd>Tu número de siempre</dd><dd>Telegram para el equipo</dd></div>
    <div><dt>ERP</dt><dd>Odoo 17, 18 y 19</dd><dd>Ventas, stock, compras, contactos</dd><dd>Boleta y factura electrónica (SII)</dd></div>
@@ -166,7 +168,7 @@
   </div>
  </section>
 
- <footer><span>© 2026 Autopiloto · una marca de Miguel Ignacio Valenzuela Parada · Chile</span><span><a href="https://miguelvalenzuelaparada.cl/">Autor</a> · <a href="https://sincroniza.cl/">Sincroniza</a></span></footer>
+ <footer><span>Foto: bodega, allureconsulting, CC0.</span><span>© 2026 Autopiloto · una marca de Miguel Ignacio Valenzuela Parada · Chile</span><span><a href="https://miguelvalenzuelaparada.cl/">Autor</a> · <a href="https://sincroniza.cl/">Sincroniza</a></span></footer>
 </div>
 <script>
 (()=>{
@@ -192,5 +194,6 @@ const secs=[...document.querySelectorAll('main section[id],main div.hero')],link
 const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{a.getAttribute('href')==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})}),{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>io2.observe(s));
 const d=document.querySelector('nav details');if(d)d.addEventListener('click',e=>{if(e.target.closest('a'))d.removeAttribute('open')})})();
 </script>
+<script src="/js/efectos.js?v=1" defer></script>
 </body>
 </html>

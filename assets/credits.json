@@ -66,28 +66,6 @@
   "saved": "2026-12-01T14:24:05.716Z"
  },
  {
-  "file": "assets/warehousing-environment-storing-picking-and-packaging-toweri.jpg",
-  "media": "image",
-  "ref": "openverse:a77ceca5-d5d3-4e1e-9914-23081edea6eb",
-  "title": "Warehousing environment storing, picking and packaging. Towering shelves on the left, brick wall on the right. Lots of industrial desk space.",
-  "creator": "allureconsulting",
-  "creatorUrl": "http://stevenl120.sg-host.com/",
-  "date": null,
-  "license": "CC0",
-  "licenseCode": "cc0",
-  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "creditRequired": false,
-  "page": "https://wordpress.org/photos/photo/2246439c68/",
-  "via": "WordPress Photo Directory",
-  "image": "https://pd.w.org/2023/04/2246439c6841511a0.45580518-1536x2048.jpg",
-  "width": 1536,
-  "height": 2048,
-  "bytes": 618499,
-  "credit": "\"Warehousing environment storing, picking and packaging. Towering shelves on the left, bri…\" by allureconsulting, CC0, via WordPress Photo Directory",
-  "notes": [],
-  "saved": "2026-12-01T14:24:08.188Z"
- },
- {
   "file": "assets/westinghouse-dc-generator-1907-driven-by-ruston.jpg",
   "media": "image",
   "ref": "openverse:694a92f9-b38d-4985-9ebb-201cc91dc8e8",
@@ -108,5 +86,27 @@
   "credit": "\"Westinghouse DC generator (1907) driven by Ruston Proctor engine, Museum of Science & Ind…\" by Gillett's Crossing from Bristol, United Kingdom, CC BY 2.0, via Wikimedia Commons",
   "notes": [],
   "saved": "2026-12-01T14:24:10.211Z"
+ },
+ {
+  "file": "assets/fotos-cc/bodega.jpg",
+  "media": "image",
+  "ref": "openverse:a77ceca5-d5d3-4e1e-9914-23081edea6eb",
+  "title": "Warehousing environment storing, picking and packaging. Towering shelves on the left, brick wall on the right. Lots of industrial desk space.",
+  "creator": "allureconsulting",
+  "creatorUrl": "http://stevenl120.sg-host.com/",
+  "date": null,
+  "license": "CC0",
+  "licenseCode": "cc0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "creditRequired": false,
+  "page": "https://wordpress.org/photos/photo/2246439c68/",
+  "via": "WordPress Photo Directory",
+  "image": "https://pd.w.org/2023/04/2246439c6841511a0.45580518-1536x2048.jpg",
+  "width": 1536,
+  "height": 2048,
+  "bytes": 618499,
+  "credit": "\"Warehousing environment storing, picking and packaging. Towering shelves on the left, bri…\" by allureconsulting, CC0, via WordPress Photo Directory",
+  "notes": [],
+  "saved": "2026-12-01T18:45:55.083Z"
  }
 ]

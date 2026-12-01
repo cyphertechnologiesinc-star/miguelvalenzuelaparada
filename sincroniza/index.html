@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <link rel="preload" href="/assets/fuentes/erode-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fuentes/geist-normal-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/sincroniza.css?v=8">
+<link rel="stylesheet" href="/css/sincroniza.css?v=9">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Sincroniza","url":"https://sincroniza.cl/","description":"Integración de sistemas: Odoo ERP, WhatsApp, Gmail, Telegram, couriers y pagos.","areaServed":"CL","founder":{"@type":"Person","name":"Miguel Valenzuela","url":"https://miguelvalenzuelaparada.cl/"}}</script>
 </head>
 <body>
@@ -71,7 +71,7 @@
    <p>Cada copia a mano es una demora, un error posible y un dato que ya no coincide con el de al lado. La integración no agrega un sistema más: decide qué sistema es dueño de cada dato y por dónde viaja.</p>
   </div>
   <div class="figura" style="grid-column:6/-1">
-   <figure class="foto-lamina"><picture><source srcset="/assets/fotos-cc/sala-servidores.webp" type="image/webp"><img src="/assets/fotos-cc/sala-servidores.jpg" width="903" height="1200" alt="Rack de red con decenas de cables de parche sin ordenar" loading="lazy" decoding="async"></picture><figcaption><dl class="cotas" style="margin-top:8px"><dt>Fig.</dt><dd>Así se ven los sistemas antes del plano: cada cable llega a alguna parte y nadie sabe a cuál.</dd></dl></figcaption></figure>
+   <figure class="foto-lamina"><picture><source srcset="/assets/fotos-cc/sala-servidores.webp" type="image/webp"><img data-profundidad="/assets/fotos-cc/sala-servidores-prof.png" src="/assets/fotos-cc/sala-servidores.jpg" width="903" height="1200" alt="Rack de red con decenas de cables de parche sin ordenar" loading="lazy" decoding="async"></picture><figcaption><dl class="cotas" style="margin-top:8px"><dt>Fig.</dt><dd>Así se ven los sistemas antes del plano: cada cable llega a alguna parte y nadie sabe a cuál.</dd></dl></figcaption></figure>
    <dl class="islas">
     <div><dt>Entrada</dt><dd>WhatsApp y correo: el cliente pide, el proveedor cotiza. Hoy se copia a mano al ERP.</dd></div>
     <div><dt>Centro</dt><dd>Odoo: venta, stock, compra, factura y despacho. Es el dueño del dato, si el dato llega.</dd></div>
@@ -173,6 +173,7 @@
    <h2 class="titulo">Lo que ya se ha conectado.</h2>
   </div>
   <div class="figura" style="grid-column:1/-1">
+   <div class="riel" data-riel aria-label="Sistemas conectados"><ul><li>Odoo 17 · 18 · 19</li><li>PostgreSQL</li><li>Python</li><li>Go</li><li>Power BI</li><li>WhatsApp Business</li><li>Gmail</li><li>Google Workspace</li><li>Telegram</li><li>Claude Code</li><li>Webpay Plus</li><li>Transbank</li><li>Mercado Pago</li><li>SII</li><li>Odoo eCommerce</li><li>Shopify</li><li>Meta Ads</li><li>Google Ads</li><li>DHL Express</li><li>FedEx</li><li>Enviame</li><li>Chilexpress</li><li>Starken</li><li>Bluexpress</li><li>Correos de Chile</li></ul></div>
    <details class="pliegue"><summary>Lista completa: ERP, canales, pagos, tienda y despacho</summary>
    <dl class="sistemas">
     <div><dt>ERP y datos</dt><dd>Odoo 17, 18 y 19 · Enterprise y Community</dd><dd>Odoo.sh y servidor propio</dd><dd>PostgreSQL · Python · Go</dd><dd>Power BI</dd></div>
@@ -204,5 +205,6 @@ const secs=[...document.querySelectorAll('main [id]')].filter(s=>s.matches('sect
 const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{a.getAttribute('href')==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})}),{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>io2.observe(s));
 const d=document.querySelector('nav details');if(d)d.addEventListener('click',e=>{if(e.target.closest('a'))d.removeAttribute('open')})})();
 </script>
+<script src="/js/efectos.js?v=1" defer></script>
 </body>
 </html>
