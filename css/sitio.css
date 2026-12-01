@@ -36,7 +36,7 @@ header .wrap{display:flex;align-items:center;gap:24px;min-height:72px}
 .marca .m{width:36px;height:36px;border-radius:10px;background:var(--signal);color:#fff;display:grid;place-items:center;font:800 16px var(--sans)}
 .marca .m .sym{width:20px;height:20px;display:block}
 .marca span{white-space:nowrap}.marca span b{font-weight:500;color:var(--ink-3)}
-@media(max-width:1400px){.marca span b,.marca span i{display:none}}
+@media(max-width:1600px){.marca span b,.marca span i{display:none}}
 nav{margin-left:auto;display:flex;gap:2px;align-items:center;min-width:0}
 nav a{display:flex;gap:8px;align-items:baseline;padding:10px 14px;font-size:15px;font-weight:500;color:var(--ink-2);border-radius:var(--pill);white-space:nowrap}
 nav a .idx{display:none}
@@ -301,3 +301,6 @@ nav a{font-size:.9375rem}
 
 /* Logos definitivos (admin 2026-12-01): la cabecera de cada marca muestra su logo completo; colores de marca: Autopiloto zafiro, Sincroniza grafito/acero. */
 .marca .logo{height:34px;width:auto;display:block}
+/* Sincroniza: el grafito no se ve sobre fondos oscuros; ahí el botón principal va en acero. */
+body[data-marca="sincroniza"] .foto .btn.p,body[data-marca="sincroniza"] .contacto .btn.p{background:#8fa3b8;border-color:#8fa3b8;color:#12171d}
+body[data-marca="sincroniza"] .foto .btn.p:hover,body[data-marca="sincroniza"] .contacto .btn.p:hover{background:#a9b9ca;border-color:#a9b9ca}
