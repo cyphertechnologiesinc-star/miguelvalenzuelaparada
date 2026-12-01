@@ -19,12 +19,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/css/sitio.css?v=6">
+<link rel="stylesheet" href="/css/sitio.css?v=7">
 </head>
 <body data-marca="sincroniza">
 <header>
   <div class="wrap">
-    <a class="marca" href="/"><span class="m">S</span><span>Sincroniza<i> · </i><b>Conexiones entre tus sistemas</b></span></a>
+    <a class="marca" href="/"><span class="m"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h5a5 5 0 0 1 0 10H9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/><path d="M16 20h-5a5 5 0 0 1 0-10h4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg></span><span>Sincroniza<i> · </i><b>Conexiones entre tus sistemas</b></span></a>
     <input type="checkbox" id="menu" aria-label="Abrir menú">
     <label class="hamb" for="menu">Menú</label>
     <nav aria-label="Secciones">
@@ -35,14 +35,27 @@
 </header>
 
 <main>
-<div class="marca-hero wrap">
-  <div class="nombre">Sincroniza · sincroniza.cl</div>
-  <h1>Conexiones entre <em>tus sistemas.</em></h1>
-  <p class="sub">Tus sistemas dejan de ser islas: el dato se escribe una vez y llega a donde tiene que llegar. Odoo ERP, correo de Google y Telegram conectados a tu operación.</p>
-  <div class="acciones">
-    <a class="btn p" href="https://wa.me/56971536310?text=Hola%2C%20vi%20sincroniza.cl%20y%20quiero%20conectar%20mis%20sistemas" target="_blank" rel="noopener">Conversemos por WhatsApp <span class="arr">↗</span></a>
-    <a class="btn" href="#que-hace">Ver qué hace</a>
+<div class="marca-hero wrap hero-grid">
+  <div>
+    <div class="nombre">Sincroniza · sincroniza.cl</div>
+    <h1>Tus sistemas dejan de ser <em>islas.</em></h1>
+    <p class="sub">El dato se escribe una vez y llega a donde tiene que llegar. Odoo ERP implementado y extendido, correo de Google y Telegram conectados a tu operación, con reglas por escrito y registro de cada cambio.</p>
+    <div class="acciones">
+      <a class="btn p" href="https://wa.me/56971536310?text=Hola%2C%20vi%20sincroniza.cl%20y%20quiero%20conectar%20mis%20sistemas" target="_blank" rel="noopener">Conversemos por WhatsApp <span class="arr">↗</span></a>
+      <a class="btn" href="#que-hace">Ver qué conecta</a>
+    </div>
   </div>
+  <aside class="esquema" aria-label="Esquema de conexiones">
+    <div class="cab mono">topología · ejemplo</div>
+    <ul>
+      <li><span class="mono">ENTRADA</span><b>WhatsApp</b><span>cliente pide un repuesto</span></li>
+      <li><span class="mono">ENTRADA</span><b>Correo de Google</b><span>proveedor responde precio y plazo</span></li>
+      <li class="centro"><span class="mono">CENTRO</span><b>Odoo ERP</b><span>venta, stock, compra y factura en un solo registro</span></li>
+      <li><span class="mono">SALIDA</span><b>Telegram</b><span>el equipo aprueba y recibe alertas</span></li>
+      <li><span class="mono">SALIDA</span><b>Reportería</b><span>gerencia lee cada mañana sin armar nada</span></li>
+    </ul>
+    <div class="pie mono"><i class="dot"></i>5 sistemas · 1 dato · 0 digitación doble</div>
+  </aside>
 </div>
 
 <section id="que-hace"><div class="wrap">
