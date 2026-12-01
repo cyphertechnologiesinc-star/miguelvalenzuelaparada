@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot de ventas por WhatsApp: de la pregunta al pago · Miguel Valenzuela</title>
+<meta name="description" content="Caso de estudio: un bot de WhatsApp que entiende el pedido, consulta stock y precios en Odoo, cotiza, cobra con Webpay y registra la venta, con confirmación humana.">
+<link rel="canonical" href="https://miguelvalenzuelaparada.cl/proyectos/bot-ventas-whatsapp/">
+<link rel="icon" href="/assets/logo.png" type="image/png">
+<meta property="og:title" content="Bot de ventas por WhatsApp: de la pregunta al pago · Miguel Valenzuela"><meta property="og:description" content="Caso de estudio: un bot de WhatsApp que entiende el pedido, consulta stock y precios en Odoo, cotiza, cobra con Webpay y registra la venta, con confirmación humana."><meta property="og:url" content="https://miguelvalenzuelaparada.cl/proyectos/bot-ventas-whatsapp/"><meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/css/cuaderno.css?v=2">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="hoja">
+ <nav aria-label="Principal"><a class="yo" href="/">Miguel Valenzuela</a>
+  <ul><li><a href="#proyectos">Proyectos</a></li><li><a href="/blog/">Notas</a></li><li><a href="#laboratorio">Laboratorio</a></li><li><a href="#contacto">Contacto</a></li></ul>
+ </nav>
+
+ <main id="contenido" class="entrada caso">
+  <p class="meta"><a class="volver" href="/#proyectos">← Entradas</a><time datetime="2026-10">junio a noviembre de 2026</time><span>whatsapp · webpay · odoo</span></p>
+  <h1>Bot de ventas por WhatsApp: de la pregunta al pago</h1>
+  <div class="cuerpo">
+<p><strong>Contexto.</strong> Los clientes de un distribuidor de repuestos escriben por WhatsApp con un número de parte o una foto de la placa. Un vendedor leía, buscaba, cotizaba y perseguía el pago. El número de WhatsApp es el de siempre.</p>
+<h2>Problema</h2><p>Diez minutos por pedido y muchos pedidos al día; fuera de horario, nadie. Y el stock que se prometía no siempre era el libre.</p>
+<h2>Objetivo</h2><p>Que el bot resuelva solo lo que tiene respuesta clara (producto identificado, stock libre, precio de lista) y entregue ordenado lo demás, sin inventar y sin tocar lo que no nació en su canal.</p>
+<h2>Decisiones</h2><ul>
+<li><strong>Stock físico libre, no stock prometido.</strong> El bot consulta el ERP en el momento y revalida al pagar.</li>
+<li><strong>Cobrar con tarjeta dentro de la conversación.</strong> Webpay Plus con el SDK oficial; la boleta o factura se emite al SII al pagar y va en un solo correo.</li>
+<li><strong>Una persona valida antes de enviar un precio.</strong> La cotización queda en borrador; el equipo la confirma desde Telegram o desde Odoo.</li>
+<li><strong>Seis agentes virtuales con roles</strong> (vendedor, cotizador, comprador, investigador, vigilante, orquestador) en lugar de un solo asistente que hace todo; cada ruta firmada por su agente.</li>
+<li><strong>Descartado:</strong> responder con stock aproximado para «no perder la venta». Perder una venta cuesta menos que prometer lo que no hay.</li></ul>
+<h2>Construcción</h2><p>Primero en Python con Claude y Odoo (junio): multiempresa, prompt editable desde Odoo, encendido por número, clasificador de importancia, avisos a Telegram. Luego la lógica de negocio fue pasando al hub en Go, comparando pieza por pieza sobre las mismas conversaciones reales (36 de 36 leads con el mismo puntaje antes de cambiar el scoring). En octubre, ventas por WhatsApp como canal de e-commerce en Odoo: API controlada, boleta o factura, cobro con Webpay, página pública de seguimiento.</p>
+<h2>Dificultades</h2><p>El caching del prompt bajó los turnos de 20–76 segundos a 2–6. Las fotos de placas con mala luz obligaron a un OCR con reintentos y a pedir el número de parte cuando no se lee. Y hubo que decidir qué hace el bot cuando el cliente escribe fuera de horario: cotiza, pero el precio espera la validación de la mañana.</p>
+<h2>Resultados</h2><p>Hasta el 1 de diciembre de 2026: 11 ventas con origen WhatsApp confirmadas en el ERP, 1.128 leads registrados desde el canal, 66 cambios en el repositorio del bot y el canal en producción desde octubre. <span class="fuente">Fuente: lectura de Odoo producción y del historial del repositorio, 2026-12-01. El cliente se nombra solo con su autorización.</span></p>
+<h2>Aprendizajes</h2><p>El bot no vende más por hablar mejor; vende más por no equivocarse en stock y por cobrar en el mismo hilo.</p>
+<p class="distinto">Qué haría distinto: medir desde el primer día cuántas conversaciones termina el bot solo y cuántas deriva, en vez de reconstruirlo después desde los registros.</p>
+  </div>
+ </main>
+ <footer><span>Miguel Ignacio Valenzuela Parada · Santiago de Chile · <a href="https://github.com/cyphertechnologiesinc-star">GitHub</a> · <a href="https://www.linkedin.com/in/miguelvalenzuelaparada/">LinkedIn</a> · <a href="https://wa.me/56971536310">WhatsApp</a></span><span class="mono">© 2026 · <a href="https://sincroniza.cl/">Sincroniza</a> · <a href="https://autopiloto.cl/">Autopiloto</a></span></footer>
+</div>
+<script>
+(()=>{const m=document.querySelector('main');new IntersectionObserver((es,io)=>es.forEach(e=>{if(e.isIntersecting){m.classList.add('vivo');io.disconnect()}}),{threshold:.1}).observe(m)})();
+</script>
+</body>
+</html>

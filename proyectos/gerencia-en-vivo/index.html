@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gerencia en vivo dentro del ERP · Miguel Valenzuela</title>
+<meta name="description" content="Caso de estudio: panel ejecutivo dentro de Odoo con ventas, metas, backlog, flujo de caja y alarmas, más un reporte diario que llega solo por Telegram.">
+<link rel="canonical" href="https://miguelvalenzuelaparada.cl/proyectos/gerencia-en-vivo/">
+<link rel="icon" href="/assets/logo.png" type="image/png">
+<meta property="og:title" content="Gerencia en vivo dentro del ERP · Miguel Valenzuela"><meta property="og:description" content="Caso de estudio: panel ejecutivo dentro de Odoo con ventas, metas, backlog, flujo de caja y alarmas, más un reporte diario que llega solo por Telegram."><meta property="og:url" content="https://miguelvalenzuelaparada.cl/proyectos/gerencia-en-vivo/"><meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/css/cuaderno.css?v=2">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="hoja">
+ <nav aria-label="Principal"><a class="yo" href="/">Miguel Valenzuela</a>
+  <ul><li><a href="#proyectos">Proyectos</a></li><li><a href="/blog/">Notas</a></li><li><a href="#laboratorio">Laboratorio</a></li><li><a href="#contacto">Contacto</a></li></ul>
+ </nav>
+
+ <main id="contenido" class="entrada caso">
+  <p class="meta"><a class="volver" href="/#proyectos">← Entradas</a><time datetime="2026-09">septiembre a noviembre de 2026</time><span>odoo · owl · reportería</span></p>
+  <h1>Gerencia en vivo dentro del ERP</h1>
+  <div class="cuerpo">
+<p><strong>Contexto.</strong> La gerencia de un distribuidor industrial recibía cada mañana un Excel armado a mano con ventas, metas y pendientes. Cuando la persona que lo armaba no estaba, no había reporte.</p>
+<h2>Problema</h2><p>Los números llegaban tarde, no coincidían con el ERP y nadie podía preguntar «¿y por sede?» sin pedir otro Excel.</p>
+<h2>Objetivo</h2><p>Un panel dentro de Odoo que lea los mismos datos que usa la operación, con meses cerrados congelados y el mes en curso en vivo; y un reporte diario que llegue solo.</p>
+<h2>Decisiones</h2><ul>
+<li><strong>Dentro de Odoo, no en una herramienta aparte.</strong> Misma sesión, mismos permisos, instalable como app en el teléfono.</li>
+<li><strong>Meses cerrados se congelan;</strong> el mes en curso se recalcula. Así el reporte de enero no cambia en marzo.</li>
+<li><strong>Backlog = ventas confirmadas sin facturar;</strong> meta de facturación como 80 % de la meta de venta. Definiciones escritas antes de dibujar.</li>
+<li><strong>El reporte diario sale por Telegram como PDF</strong>, programado con launchd, solo lectura sobre el ERP, con copia a quien administra.</li>
+<li><strong>Descartado:</strong> Power BI para esto. El cliente no lo usaba y habría sido otra fuente de verdad.</li></ul>
+<h2>Construcción</h2><p>Módulo propio con vistas OWL embebidas: día a día, metas y ranking por vendedor, embudo, torre de control de alarmas, P&amp;L, capital de trabajo, flujo de caja a trece semanas, matriz de decisión. Más tarde: backlog por estado de servicio, status diario por vendedor, limpieza de correo del gerente comercial con reglas estrictas.</p>
+<h2>Dificultades</h2><p>Las definiciones cambiaron tres veces en noviembre (qué cuenta como proyección, qué es cierre). Cada cambio fue un commit con su regla escrita, para que el número de ayer siguiera siendo explicable.</p>
+<h2>Resultados</h2><p>El reporte comercial sale cada día hábil a las 08:45 desde septiembre de 2026, con consolidado, sedes y vendedores, y una segunda hoja de backlog por sucursal y línea de negocio. <span class="fuente">Fuente: tareas programadas y historial del repositorio, 2026-12-01.</span></p>
+<h2>Aprendizajes</h2><p>Un panel de gerencia es un diccionario de definiciones con gráficos encima. Lo primero que se discute es la definición.</p>
+<p class="distinto">Qué haría distinto: congelar las definiciones por escrito con la gerencia antes de la primera pantalla, no después de la tercera versión.</p>
+  </div>
+ </main>
+ <footer><span>Miguel Ignacio Valenzuela Parada · Santiago de Chile · <a href="https://github.com/cyphertechnologiesinc-star">GitHub</a> · <a href="https://www.linkedin.com/in/miguelvalenzuelaparada/">LinkedIn</a> · <a href="https://wa.me/56971536310">WhatsApp</a></span><span class="mono">© 2026 · <a href="https://sincroniza.cl/">Sincroniza</a> · <a href="https://autopiloto.cl/">Autopiloto</a></span></footer>
+</div>
+<script>
+(()=>{const m=document.querySelector('main');new IntersectionObserver((es,io)=>es.forEach(e=>{if(e.isIntersecting){m.classList.add('vivo');io.disconnect()}}),{threshold:.1}).observe(m)})();
+</script>
+</body>
+</html>

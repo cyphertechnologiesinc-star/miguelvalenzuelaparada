@@ -41,3 +41,34 @@ aside.nota s{color:var(--cua-rojo);text-decoration-color:var(--cua-rojo)}
 .indice time,.indice .tags{font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz)}
 .indice a{color:inherit;text-decoration:none}.indice a:hover{text-decoration:underline;text-decoration-color:var(--cua-boli)}
 @media(max-width:600px){.indice li{grid-template-columns:1fr;gap:4px}}
+
+/* ===== Página completa y casos de estudio (paso 23) ===== */
+.entrada{padding:48px 0 40px}
+.seccion{display:grid;grid-template-columns:minmax(0,68ch) 240px;column-gap:48px;padding:40px 0;border-top:1px solid color-mix(in srgb,var(--cua-tinta) 20%,transparent)}
+@media(max-width:1099px){.seccion{grid-template-columns:minmax(0,68ch)}}
+.seccion>*{grid-column:1}
+.seccion h2{font:500 var(--cua-t-titulo)/1.2 var(--cua-serif);margin:0 0 16px}
+.seccion .eti{font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz);margin-bottom:8px}
+.seccion p{margin-bottom:1em}
+.seccion aside.nota{grid-column:2;grid-row:2;margin-top:0}
+@media(max-width:1099px){.seccion aside.nota{grid-column:1;grid-row:auto}}
+.lista{list-style:none;padding:0}
+.lista li{padding:10px 0;border-bottom:1px solid var(--cua-cuadricula);display:grid;grid-template-columns:7rem 1fr;gap:16px;align-items:baseline}
+.lista .k{font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz)}
+@media(max-width:600px){.lista li{grid-template-columns:1fr;gap:2px}}
+.tecno dt{font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz);margin-top:12px}
+.tecno dd{margin:2px 0 0}
+pre{margin:16px 0;padding:12px 16px;border-left:2px solid var(--cua-boli);background:color-mix(in srgb,var(--cua-papel) 60%,#fff);overflow-x:auto;font:400 .875rem/1.5 var(--cua-mono);color:var(--cua-tinta)}
+pre .k{color:var(--cua-boli)}
+pre + .pie{font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz);margin:-8px 0 16px}
+.caso .meta{margin-bottom:8px}
+.caso h1{font:500 clamp(1.75rem,1.6vw + 1.125rem,2.5rem)/1.2 var(--cua-serif);margin:8px 0 24px;max-width:26ch}
+.caso h2{font:500 1.375rem/1.25 var(--cua-serif);margin:32px 0 8px}
+.caso .cuerpo p{margin-bottom:1em}
+.caso .cuerpo ul{margin:0 0 1em 1.2em}
+.caso .fuente{font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz)}
+.caso .distinto{font-style:italic;border-top:1px solid var(--cua-cuadricula);padding-top:12px}
+.volver{font-family:var(--cua-mono);font-size:var(--cua-t-nota);text-decoration:none}
+footer{padding:32px 0 48px;border-top:1px solid color-mix(in srgb,var(--cua-tinta) 20%,transparent);font-size:1rem;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+footer .mono{font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz)}
+footer a{color:var(--cua-boli)}

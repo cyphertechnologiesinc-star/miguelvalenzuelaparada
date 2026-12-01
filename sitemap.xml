@@ -30,4 +30,8 @@
         <changefreq>yearly</changefreq>
         <priority>0.6</priority>
     </url>
+  <url><loc>https://miguelvalenzuelaparada.cl/proyectos/hub-en-go/</loc></url>
+  <url><loc>https://miguelvalenzuelaparada.cl/proyectos/bot-ventas-whatsapp/</loc></url>
+  <url><loc>https://miguelvalenzuelaparada.cl/proyectos/tienda-cobra-sola/</loc></url>
+  <url><loc>https://miguelvalenzuelaparada.cl/proyectos/gerencia-en-vivo/</loc></url>
 </urlset>
