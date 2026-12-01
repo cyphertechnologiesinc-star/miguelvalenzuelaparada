@@ -1,0 +1,51 @@
+/* SINCRONIZA · sistema "Plano de red" · tokens --syn-* · fuente: docs/identidad-3-marcas/paso-11 */
+:root{--syn-papel:#EEF1F4;--syn-tinta:#1F2933;--syn-trazo:#1F2933;--syn-ruta:#5C6B7A;--syn-acero:#8FA3B8;--syn-plano:#1F2933;--syn-nodo:#fff;
+--syn-sans:"Geist",system-ui,sans-serif;--syn-serif:"Erode",Georgia,serif;--syn-mono:"Geist Mono",ui-monospace,monospace;
+--syn-t-cota:.8125rem;--syn-t-texto:1.0625rem;--syn-t-lead:1.25rem;--syn-t-titulo:clamp(2rem,2vw + 1.25rem,2.75rem);--syn-t-display:clamp(2.5rem,3.4vw + 1rem,4rem);
+--m:24px;--linea:color-mix(in srgb,var(--syn-acero) 45%,transparent)}
+@media(min-width:900px){:root{--m:48px}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--syn-papel);color:var(--syn-tinta);font:400 var(--syn-t-texto)/1.55 var(--syn-sans);-webkit-font-smoothing:antialiased}
+.skip{position:absolute;left:-999px}.skip:focus{left:var(--m);top:8px;background:var(--syn-tinta);color:#fff;padding:8px 12px;z-index:9}
+a{color:var(--syn-trazo)}:focus-visible{outline:2px solid var(--syn-trazo);outline-offset:2px}
+.marco{max-width:1440px;margin:0 auto;padding:0 var(--m);position:relative}
+/* retícula dibujada */
+.reticula{position:absolute;inset:0 var(--m);pointer-events:none;background:repeating-linear-gradient(90deg,var(--linea) 0 1px,transparent 1px calc((100% - 11*24px)/12 + 24px));background-size:calc(100% + 24px) 100%}
+@media(max-width:899px){.reticula{display:none}}
+nav{height:56px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--syn-tinta);font-size:var(--syn-t-cota);font-family:var(--syn-mono);letter-spacing:.04em;text-transform:uppercase}
+nav .marca{font-family:var(--syn-sans);font-weight:500;letter-spacing:.08em;color:inherit;text-decoration:none}
+nav ul{display:flex;gap:24px;list-style:none;padding:0}nav li a{color:inherit;text-decoration:none;padding:16px 0;display:inline-block}
+nav li a[aria-current]{border-bottom:2px solid var(--syn-trazo)}
+@media(max-width:899px){nav ul{display:none}}
+.lamina{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:24px 0 48px}
+.cartela{grid-column:1/-1;font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 24px;border-top:1px solid var(--syn-tinta);padding-top:8px}
+.texto{grid-column:1/6}.figura{grid-column:6/-1;align-self:center}
+@media(max-width:899px){.texto,.figura{grid-column:1/-1}.lamina{padding:24px 0 40px;min-height:0}.figura{margin-top:8px}}
+h1{font-family:var(--syn-serif);font-size:var(--syn-t-display);font-weight:500;letter-spacing:0;line-height:1.02;text-transform:uppercase;max-width:14ch;margin:32px 0 24px}
+.lead{font-size:var(--syn-t-lead);max-width:36rem;color:var(--syn-tinta)}
+.acciones{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid var(--syn-tinta);color:var(--syn-tinta);text-decoration:none;font-weight:500;font-size:var(--syn-t-texto)}
+.btn.p{background:var(--syn-trazo);border-color:var(--syn-trazo);color:#fff}
+.cotas{margin-top:48px;font-family:var(--syn-mono);font-size:.875rem;color:var(--syn-ruta);display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
+.cotas dt{text-transform:uppercase;letter-spacing:.06em}.cotas dd{color:var(--syn-tinta)}
+/* mapa */
+svg.mapa{width:100%;height:auto;display:block;font-family:var(--syn-mono);font-size:12px;letter-spacing:.06em}
+.mapa .ruta{fill:none;stroke:var(--syn-trazo);stroke-width:1.5;stroke-dasharray:1000;stroke-dashoffset:1000}
+.mapa .ruta.sec{stroke:var(--syn-acero);stroke-dasharray:4 3}
+.mapa .nodo rect{fill:var(--syn-nodo);stroke:var(--syn-tinta);stroke-width:1}
+.mapa .nodo text{fill:var(--syn-tinta)}
+.mapa .hub rect{fill:url(#g-hub)}.mapa .hub text{fill:#fff}
+.mapa .nodo{opacity:0;transform:scale(.96);transform-box:fill-box;transform-origin:center}
+.mapa .dato{fill:var(--syn-trazo);opacity:0}
+.mapa .leyenda text{fill:var(--syn-tinta)}.mapa .leyenda line{stroke-width:1.5}
+.mapa .cartela-svg text{fill:var(--syn-ruta)}
+@media(prefers-reduced-motion:no-preference){
+ .mapa.vivo .nodo{animation:nodo .25s ease-out forwards}
+ .mapa.vivo .ruta{animation:trazar .9s cubic-bezier(.2,.7,.2,1) forwards}
+ .mapa.vivo .ruta:nth-of-type(2){animation-delay:.08s}.mapa.vivo .ruta:nth-of-type(3){animation-delay:.16s}.mapa.vivo .ruta:nth-of-type(4){animation-delay:.24s}.mapa.vivo .ruta:nth-of-type(5){animation-delay:.32s}.mapa.vivo .ruta:nth-of-type(6){animation-delay:.40s}
+ .mapa.vivo .dato{animation:viaje 8s linear 1.2s infinite;offset-path:path("M 300 190 L 300 60");offset-rotate:0deg}
+}
+@media(prefers-reduced-motion:reduce){.mapa .nodo{opacity:1;transform:none}.mapa .ruta{stroke-dashoffset:0}}
+@keyframes nodo{to{opacity:1;transform:none}}@keyframes trazar{to{stroke-dashoffset:0}}
+@keyframes viaje{0%{opacity:0;offset-distance:0}5%{opacity:1}30%{opacity:1;offset-distance:100%}32%{opacity:0}100%{opacity:0}}
+svg.mapa.apilado{display:none}@media(max-width:899px){svg.mapa.apilado{display:block}svg.mapa.ancho{display:none}}
