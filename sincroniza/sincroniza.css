@@ -49,3 +49,71 @@ svg.mapa{width:100%;height:auto;display:block;font-family:var(--syn-mono);font-s
 @keyframes nodo{to{opacity:1;transform:none}}@keyframes trazar{to{stroke-dashoffset:0}}
 @keyframes viaje{0%{opacity:0;offset-distance:0}5%{opacity:1}30%{opacity:1;offset-distance:100%}32%{opacity:0}100%{opacity:0}}
 svg.mapa.apilado{display:none}@media(max-width:899px){svg.mapa.apilado{display:block}svg.mapa.ancho{display:none}}
+
+/* ===== Página completa (paso 21): láminas 02–08, pie ===== */
+.lamina{min-height:0}
+section.lamina{padding:64px 0 72px;border-top:1px solid var(--syn-acero)}
+section.lamina .cartela{border-top:0;padding-top:0}
+h2.titulo{font-family:var(--syn-serif);font-size:var(--syn-t-titulo);font-weight:500;text-transform:uppercase;line-height:1.05;letter-spacing:0;max-width:18ch;margin:24px 0 16px}
+.lamina .texto p+p{margin-top:12px}
+.lamina .texto .lead{margin-bottom:0}
+/* menú móvil */
+nav details{display:none}
+@media(max-width:899px){nav details{display:block;position:relative}nav summary{list-style:none;cursor:pointer;padding:16px 0;letter-spacing:.06em}nav summary::-webkit-details-marker{display:none}
+ nav details ul{display:flex;flex-direction:column;gap:0;position:absolute;right:0;top:48px;background:var(--syn-papel);border:1px solid var(--syn-tinta);min-width:220px;z-index:5}nav details li a{display:block;padding:14px 16px;min-height:48px}}
+/* islas (lámina 02) */
+.islas{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--syn-tinta)}
+.islas div{padding:20px;border-right:1px solid var(--syn-tinta)}.islas div:last-child{border-right:0}
+.islas dt{font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase;color:var(--syn-ruta);margin-bottom:8px}
+.islas dd{margin:0}
+@media(max-width:600px){.islas{grid-template-columns:1fr}.islas div{border-right:0;border-bottom:1px solid var(--syn-tinta)}.islas div:last-child{border-bottom:0}}
+/* capas (lámina 03) */
+.capas{list-style:none;padding:0;border-top:1px solid var(--syn-tinta)}
+.capas li{display:grid;grid-template-columns:7rem 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--syn-acero)}
+.capas .n{font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase;color:var(--syn-ruta);padding-top:4px}
+.capas strong{display:block;font-weight:500;margin-bottom:4px}
+@media(max-width:600px){.capas li{grid-template-columns:1fr;gap:4px}}
+/* necesidades (lámina 04) */
+.necesidades{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-top:1px solid var(--syn-tinta)}
+.necesidades li{padding:20px 0;border-bottom:1px solid var(--syn-acero)}
+.necesidades .q{font-family:var(--syn-serif);font-size:var(--syn-t-sub);line-height:1.2;margin-bottom:8px}
+.necesidades .r{color:var(--syn-tinta)}
+.necesidades .s{display:block;margin-top:8px;font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase;color:var(--syn-ruta)}
+@media(max-width:899px){.necesidades{grid-template-columns:1fr}}
+/* caso real (lámina 05) */
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--syn-tinta);margin:0 0 32px}
+.cifras div{padding:20px;border-right:1px solid var(--syn-tinta)}.cifras div:last-child{border-right:0}
+.cifras b{display:block;font-family:var(--syn-serif);font-size:var(--syn-t-display);font-weight:500;line-height:1}
+.cifras span{font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase;color:var(--syn-ruta)}
+@media(max-width:600px){.cifras{grid-template-columns:1fr}.cifras div{border-right:0;border-bottom:1px solid var(--syn-tinta)}.cifras div:last-child{border-bottom:0}}
+.hitos{list-style:none;padding:0;position:relative;border-left:1.5px solid var(--syn-tinta);margin-left:6px}
+.hitos li{position:relative;padding:0 0 24px 28px}
+.hitos li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:var(--syn-nodo);border:1.5px solid var(--syn-tinta)}
+.hitos li.hoy::before{background:var(--syn-tinta)}
+.hitos .m{font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase;color:var(--syn-ruta)}
+.hitos strong{display:block;font-weight:500;margin:2px 0 4px}
+/* metodología (lámina 06) */
+.pasos{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--syn-tinta)}
+.pasos li{padding:20px;border-right:1px solid var(--syn-tinta)}.pasos li:last-child{border-right:0}
+.pasos .n{font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;color:var(--syn-ruta)}
+.pasos h3{font-family:var(--syn-serif);font-size:var(--syn-t-sub);font-weight:500;line-height:1.15;margin:8px 0}
+@media(max-width:899px){.pasos{grid-template-columns:1fr 1fr}.pasos li:nth-child(2){border-right:0}.pasos li:nth-child(-n+2){border-bottom:1px solid var(--syn-tinta)}}
+@media(max-width:600px){.pasos{grid-template-columns:1fr}.pasos li{border-right:0;border-bottom:1px solid var(--syn-tinta)}.pasos li:last-child{border-bottom:0}}
+/* sistemas compatibles (lámina 07) */
+.sistemas{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.sistemas dt{font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase;color:var(--syn-ruta);border-bottom:1px solid var(--syn-tinta);padding-bottom:6px;margin-bottom:8px}
+.sistemas dd{margin:0;padding:3px 0}
+@media(max-width:899px){.sistemas{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.sistemas{grid-template-columns:1fr}}
+/* conversación (lámina 08) */
+.conversacion{background:var(--syn-plano);color:#fff;padding:64px var(--m);margin:0 calc(-1*var(--m))}
+.conversacion .titulo{color:#fff;max-width:20ch}
+.conversacion p{max-width:36rem;color:#dbe2ea}
+.conversacion .btn{border-color:#fff;color:#fff}.conversacion .btn.p{background:#fff;color:var(--syn-plano)}
+.conversacion .cotas dt{color:var(--syn-acero)}.conversacion .cotas dd{color:#fff}
+.conversacion a:not(.btn){color:#fff}
+footer{padding:24px 0 40px;font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.04em;color:var(--syn-ruta);display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+footer a{color:var(--syn-tinta);text-decoration:none}footer a:hover{text-decoration:underline}
+@media(max-width:899px){nav details[open] ul{display:flex}}
+@media(min-width:900px){nav details{display:none}}
+.lamina .texto,.lamina .figura{min-width:0}
