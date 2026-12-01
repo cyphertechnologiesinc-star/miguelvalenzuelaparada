@@ -82,3 +82,5 @@ footer a{color:var(--cua-boli)}
 /* paso 29: la hoja se centra sobre el ancho real del contenido (columna + margen de notas) */
 .hoja{max-width:calc(68ch + 48px + 240px + 2*var(--m))}
 @media(max-width:1099px){.hoja{max-width:calc(68ch + 2*var(--m))}}
+
+.frase{max-width:30ch}
