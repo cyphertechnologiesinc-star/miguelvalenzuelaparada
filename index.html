@@ -10,13 +10,13 @@
 <meta property="og:title" content="Miguel Valenzuela · Cuaderno de ingeniería: sistemas que conversan entre sí"><meta property="og:description" content="Ingeniero de software y analista de datos en Santiago. Proyectos documentados: hub en Go, bot de ventas por WhatsApp, tienda que cobra sola, gerencia en vivo en Odoo. Decisiones, dificultades y qué haría distinto."><meta property="og:url" content="https://miguelvalenzuelaparada.cl/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Miguel Valenzuela · Cuaderno de ingeniería: sistemas que conversan entre sí"><meta name="twitter:description" content="Ingeniero de software y analista de datos en Santiago. Proyectos documentados: hub en Go, bot de ventas por WhatsApp, tienda que cobra sola, gerencia en vivo en Odoo. Decisiones, dificultades y qué haría distinto.">
 <meta property="og:type" content="article">
 <link rel="preload" href="/assets/fuentes/newsreader-normal-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/cuaderno.css?v=9">
+<link rel="stylesheet" href="/css/cuaderno.css?v=10">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <div class="hoja">
  <nav aria-label="Principal"><a class="yo" href="/">Miguel Valenzuela</a>
-  <ul><li><a href="#proyectos">Proyectos</a></li><li><a href="/blog/">Notas</a></li><li><a href="#laboratorio">Laboratorio</a></li><li><a href="#contacto">Contacto</a></li></ul>
+  <ul><li><a href="#proyectos">Proyectos</a></li><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#laboratorio">Laboratorio</a></li><li><a href="#notas">Notas</a></li><li><a href="#tecnologias">Tecnologías</a></li><li><a href="#contacto">Contacto</a></li></ul>
  </nav>
 <main id="contenido"><div class="entrada">
   <p class="meta"><span>Entrada 1</span><time datetime="2026-12-01">1 de diciembre de 2026</time><span>Santiago</span></p>
@@ -78,7 +78,7 @@
   <section class="seccion" id="tecnologias">
    <p class="eti">Arquitectura y tecnologías</p>
    <h2>Con qué trabajo de verdad.</h2>
-   <dl class="tecno">
+   <details class="pliegue"><summary>ERP, hub, canales, pagos, datos, IA y web</summary><dl class="tecno">
     <dt>ERP</dt><dd>Odoo 18 Enterprise en Odoo.sh, módulos propios en Python; antes, Odoo 17 y Community en servidor propio.</dd>
     <dt>Hub y automatizaciones</dt><dd>Go (servicio HTTP, política de alcance, aprobaciones), Python para herramientas y reportes, launchd para lo programado.</dd>
     <dt>Canales</dt><dd>WhatsApp Business (Meta Cloud API), Telegram, Gmail y Google Workspace por sus API oficiales.</dd>
@@ -86,12 +86,7 @@
     <dt>Datos</dt><dd>PostgreSQL, consultas SQL de gerencia, Power BI cuando el cliente ya lo usa.</dd>
     <dt>IA</dt><dd>Claude y Claude Code con reglas escritas y confirmación humana; MCP para dar herramientas acotadas a los agentes.</dd>
     <dt>Web</dt><dd>HTML, CSS y JavaScript sin frameworks; QWeb y Bootstrap dentro de Odoo; Cloudflare Workers para servir.</dd>
-   </dl>
-  </section>
-  <section class="seccion" id="marcas">
-   <p class="eti">Sincroniza y Autopiloto</p>
-   <h2>Dos marcas, un mismo trabajo.</h2>
-   <p><a href="https://sincroniza.cl/">Sincroniza</a> es la parte de conectar: Odoo con WhatsApp, correo, Telegram, couriers y pagos, dibujado como un plano. <a href="https://autopiloto.cl/">Autopiloto</a> es la parte que corre sola sobre esas conexiones: el bot que cotiza y cobra, las reglas en código, los agentes que operan. Este cuaderno es donde cuento cómo se construyó lo uno y lo otro.</p>
+   </dl></details>
   </section>
   <section class="seccion" id="contacto">
    <p class="eti">Contacto</p>
@@ -102,7 +97,9 @@
  <footer><span>Miguel Ignacio Valenzuela Parada · Santiago de Chile · <a href="https://github.com/cyphertechnologiesinc-star">GitHub</a> · <a href="https://www.linkedin.com/in/miguelvalenzuelaparada/">LinkedIn</a> · <a href="https://wa.me/56971536310">WhatsApp</a></span><span class="mono">Fotos: Gillett's Crossing (CC BY 2.0), rawpixel (CC0) · © 2026 · <a href="https://sincroniza.cl/">Sincroniza</a> · <a href="https://autopiloto.cl/">Autopiloto</a></span></footer>
 </div>
 <script>
-(()=>{const m=document.querySelector('main');new IntersectionObserver((es,io)=>es.forEach(e=>{if(e.isIntersecting){m.classList.add('vivo');io.disconnect()}}),{threshold:.1}).observe(m)})();
+(()=>{const m=document.querySelector('main');new IntersectionObserver((es,io)=>es.forEach(e=>{if(e.isIntersecting){m.classList.add('vivo');io.disconnect()}}),{threshold:.1}).observe(m);
+const secs=[...document.querySelectorAll('main section[id]')],links=[...document.querySelectorAll('nav a[href^="#"]')];
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{a.getAttribute('href')==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})}),{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>io2.observe(s))})();
 </script>
 </body>
 </html>

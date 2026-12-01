@@ -119,3 +119,22 @@ footer a{color:var(--aut-tinta);text-decoration:none}footer a:hover{text-decorat
 
 /* paso 29 */
 a{color:var(--aut-zafiro);text-underline-offset:3px}section.oscuro a{color:#AEB8CC}
+
+/* landing compacta (admin 2026-12-01): menú fijo, pliegues nativos, pasos del recorrido como menú */
+nav{position:sticky;top:0;z-index:6;background:var(--aut-crema);border-bottom:1px solid var(--aut-marco)}
+section.sec{padding:44px 0}
+.pliegue summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;min-height:48px;padding:8px 0;font-weight:500}
+.pliegue summary::-webkit-details-marker{display:none}
+.pliegue summary::after{content:"+";margin-left:auto;font-family:var(--aut-mono);font-size:1.25rem;line-height:1;color:var(--aut-pendiente)}
+.pliegue[open] summary::after{content:"−"}
+.niveles .pliegue{border-top:1px solid var(--aut-marco);margin-top:12px}
+.niveles .pliegue summary{font-family:var(--aut-mono);font-size:var(--aut-t-estado);letter-spacing:.04em;text-transform:uppercase;color:var(--aut-pendiente)}
+.niveles .pliegue ol{margin-top:4px}
+.pasos-op li{padding:0}
+.pasos-op .pliegue summary{padding:14px 0}
+.pasos-op .pliegue summary .mono{margin:0;min-width:11rem}
+.pasos-op .pliegue summary .t{font-size:1.125rem}
+.pasos-op .pliegue>p{padding-bottom:4px}
+.pasos-op .pliegue .pantalla{margin:8px 0 20px}
+.estados li{cursor:pointer}.estados li:hover{color:var(--aut-tinta)}
+@media(max-width:600px){.pasos-op .pliegue summary{flex-wrap:wrap;gap:2px 12px}.pasos-op .pliegue summary .mono{min-width:0;width:100%}}

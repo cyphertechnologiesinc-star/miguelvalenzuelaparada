@@ -14,15 +14,15 @@
 <meta property="og:type" content="website">
 <link rel="preload" href="/assets/fuentes/satoshi-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fuentes/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/autopiloto.css?v=3">
+<link rel="stylesheet" href="/css/autopiloto.css?v=4">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Autopiloto","url":"https://autopiloto.cl/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Automatización de ventas por WhatsApp integrada a Odoo con confirmación humana.","author":{"@type":"Person","name":"Miguel Valenzuela","url":"https://miguelvalenzuelaparada.cl/"}}</script>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <div class="marco">
  <nav aria-label="Principal"><a class="marca" href="/"><img src="/assets/marca/logo-autopiloto.svg" alt="Autopiloto" width="135" height="45" style="display:block;height:36px;width:auto"></a>
-  <ul class="escritorio"><li><a href="#demo">Demo</a></li><li><a href="#opera">Cómo opera</a></li><li><a href="#productos">Productos</a></li><li><a href="#capacidades">Capacidades</a></li><li><a href="#control">Control</a></li><li><a href="#contacto">Contacto</a></li></ul>
-  <details><summary aria-label="Menú">Menú</summary><ul><li><a href="#demo">Demo</a></li><li><a href="#problema">Problema</a></li><li><a href="#opera">Cómo opera</a></li><li><a href="#capacidades">Capacidades</a></li><li><a href="#ia">IA</a></li><li><a href="#control">Control</a></li><li><a href="#contacto">Contacto</a></li></ul></details>
+  <ul class="escritorio"><li><a href="#demo">Demo</a></li><li><a href="#opera">Cómo opera</a></li><li><a href="#productos">Productos</a></li><li><a href="#control">Control</a></li><li><a href="#contacto">Contacto</a></li></ul>
+  <details><summary aria-label="Menú">Menú</summary><ul><li><a href="#demo">Demo</a></li><li><a href="#problema">Problema</a></li><li><a href="#opera">Cómo opera</a></li><li><a href="#ia">IA</a></li><li><a href="#control">Control</a></li><li><a href="#contacto">Contacto</a></li></ul></details>
   <a class="btn" href="#opera" style="min-height:40px">Cómo opera</a>
  </nav>
  <main id="contenido"><div class="hero">
@@ -60,20 +60,20 @@
  <section class="sec" id="opera">
   <p class="eti">Recorrido de una operación real</p>
   <h2>Así corre una venta, de principio a fin.</h2>
-  <p class="lead">Una venta real, anonimizada, tal como la registró el sistema. La columna de la izquierda marca en qué paso vas.</p>
+  <p class="lead">Una venta real, anonimizada, tal como la registró el sistema. Elige un paso en el menú para ver qué pasó.</p>
   <div class="recorrido">
    <ol class="estados" aria-label="Estados de la operación">
     <li data-p="p1" class="activo">Recibido</li><li data-p="p2">Interpretado</li><li data-p="p3">Consultado</li><li data-p="p4">Cotizado</li><li data-p="p5" class="humano">Validado por una persona</li><li data-p="p6">Enviado</li><li data-p="p7">Cobrado</li><li data-p="p8">Registrado</li>
    </ol>
    <ol class="pasos-op">
-    <li id="p1"><p class="mono">09:14:02 · WhatsApp</p><h3>Recibido</h3><p>El cliente escribe a tu número de siempre. El mensaje entra por la API oficial de WhatsApp y queda asociado a su contacto en Odoo.</p><div class="pantalla"><b>cliente ›</b> Necesito dos válvulas de retención de 2" para la planta</div></li>
-    <li id="p2"><p class="mono">09:14:05 · Autopiloto</p><h3>Interpretado</h3><p>Entiende qué pide: producto, cantidad, uso. Si falta el número de parte o los datos del equipo, los pregunta antes de cotizar.</p><div class="pantalla"><b>pedido ›</b> 2 × válvula de retención 2" · uso industrial · despacho a [comuna]</div></li>
-    <li id="p3"><p class="mono">09:14:07 · Odoo</p><h3>Consultado</h3><p>Revisa stock físico libre por bodega, costo y lista de precios en el ERP en ese momento. Sin stock, deriva a compras con el caso resumido.</p><div class="pantalla"><b>odoo ›</b> stock libre: [n] u · lista de precios: [lista] · plazo: inmediato</div></li>
-    <li id="p4"><p class="mono">09:14:09 · Odoo</p><h3>Cotizado</h3><p>Crea la cotización en borrador en Odoo con origen WhatsApp, boleta o factura según el RUT, y la deja lista para revisar.</p><div class="pantalla"><b>venta ›</b> S0[nnnn] en borrador · 2 unidades · [monto] · origen: WhatsApp</div></li>
-    <li id="p5"><p class="mono">09:14:10 · Persona</p><h3>Validado por una persona</h3><p>Lo que mueve dinero o le llega a un cliente espera el visto bueno de quien corresponde. Precio y plazo se revisan en segundos desde Telegram o desde Odoo.</p><div class="pantalla"><b>telegram ›</b> Cotización S0[nnnn] lista. Responde CONFIRMAR para enviarla.</div></li>
-    <li id="p6"><p class="mono">09:21:41 · WhatsApp y correo</p><h3>Enviado</h3><p>El cliente recibe la cotización en PDF y el enlace de pago con tarjeta por WhatsApp y por correo, con tu marca.</p><div class="pantalla"><b>autopiloto ›</b> Le envío la cotización y el enlace para pagar con tarjeta.</div></li>
-    <li id="p7"><p class="mono">09:35:12 · Webpay</p><h3>Cobrado</h3><p>Pago con Webpay Plus. Al aprobarse, la venta se confirma en Odoo, se emite la boleta o factura electrónica al SII y se envía en un solo correo.</p><div class="pantalla"><b>webpay ›</b> pago aprobado · venta confirmada · DTE emitido y enviado</div></li>
-    <li id="p8"><p class="mono">09:35:13 · Telegram y Odoo</p><h3>Registrado</h3><p>El equipo recibe el aviso, la guía de despacho queda creada y toda la conversación queda guardada como oportunidad.</p><div class="pantalla"><b>equipo ›</b> Venta S0[nnnn] cobrada · despacho a [comuna] · guía creada</div></li>
+    <li id="p1"><details class="pliegue"><summary><span class="mono">09:14:02 · WhatsApp</span><span class="t">Recibido</span></summary><p>El cliente escribe a tu número de siempre. El mensaje entra por la API oficial de WhatsApp y queda asociado a su contacto en Odoo.</p><div class="pantalla"><b>cliente ›</b> Necesito dos válvulas de retención de 2" para la planta</div></details></li>
+    <li id="p2"><details class="pliegue"><summary><span class="mono">09:14:05 · Autopiloto</span><span class="t">Interpretado</span></summary><p>Entiende qué pide: producto, cantidad, uso. Si falta el número de parte o los datos del equipo, los pregunta antes de cotizar.</p><div class="pantalla"><b>pedido ›</b> 2 × válvula de retención 2" · uso industrial · despacho a [comuna]</div></details></li>
+    <li id="p3"><details class="pliegue"><summary><span class="mono">09:14:07 · Odoo</span><span class="t">Consultado</span></summary><p>Revisa stock físico libre por bodega, costo y lista de precios en el ERP en ese momento. Sin stock, deriva a compras con el caso resumido.</p><div class="pantalla"><b>odoo ›</b> stock libre: [n] u · lista de precios: [lista] · plazo: inmediato</div></details></li>
+    <li id="p4"><details class="pliegue"><summary><span class="mono">09:14:09 · Odoo</span><span class="t">Cotizado</span></summary><p>Crea la cotización en borrador en Odoo con origen WhatsApp, boleta o factura según el RUT, y la deja lista para revisar.</p><div class="pantalla"><b>venta ›</b> S0[nnnn] en borrador · 2 unidades · [monto] · origen: WhatsApp</div></details></li>
+    <li id="p5"><details class="pliegue"><summary><span class="mono">09:14:10 · Persona</span><span class="t">Validado por una persona</span></summary><p>Lo que mueve dinero o le llega a un cliente espera el visto bueno de quien corresponde. Precio y plazo se revisan en segundos desde Telegram o desde Odoo.</p><div class="pantalla"><b>telegram ›</b> Cotización S0[nnnn] lista. Responde CONFIRMAR para enviarla.</div></details></li>
+    <li id="p6"><details class="pliegue"><summary><span class="mono">09:21:41 · WhatsApp y correo</span><span class="t">Enviado</span></summary><p>El cliente recibe la cotización en PDF y el enlace de pago con tarjeta por WhatsApp y por correo, con tu marca.</p><div class="pantalla"><b>autopiloto ›</b> Le envío la cotización y el enlace para pagar con tarjeta.</div></details></li>
+    <li id="p7"><details class="pliegue"><summary><span class="mono">09:35:12 · Webpay</span><span class="t">Cobrado</span></summary><p>Pago con Webpay Plus. Al aprobarse, la venta se confirma en Odoo, se emite la boleta o factura electrónica al SII y se envía en un solo correo.</p><div class="pantalla"><b>webpay ›</b> pago aprobado · venta confirmada · DTE emitido y enviado</div></details></li>
+    <li id="p8"><details class="pliegue"><summary><span class="mono">09:35:13 · Telegram y Odoo</span><span class="t">Registrado</span></summary><p>El equipo recibe el aviso, la guía de despacho queda creada y toda la conversación queda guardada como oportunidad.</p><div class="pantalla"><b>equipo ›</b> Venta S0[nnnn] cobrada · despacho a [comuna] · guía creada</div></details></li>
    </ol>
   </div>
  </section>
@@ -84,27 +84,14 @@
   <p class="lead">Los dos se instalan sobre lo que ya tienes (tu número, tu Odoo, tus precios) y se operan con reglas escritas y aprobación humana.</p>
   <div class="niveles">
    <article><p class="eti">AUT 01 · Bot de WhatsApp</p><h3>Para ventas y servicio técnico</h3><p>Tu WhatsApp cotiza, cobra y registra la venta mientras duermes. Para empresas que venden por WhatsApp y usan Odoo.</p>
-    <ol><li><strong>Entiende el pedido:</strong> pide el número de parte o los datos del equipo antes de cotizar.</li><li><strong>Consulta tu ERP:</strong> stock físico libre y lista de precios en Odoo, en el momento.</li><li><strong>Cotiza y cobra:</strong> con stock, crea la venta y envía PDF, QR y enlace de pago con tarjeta.</li><li><strong>Deriva lo difícil:</strong> sin stock o con dudas, lo pasa a compras o al vendedor con el caso resumido.</li><li><strong>Avisa y registra:</strong> informa el estado del pedido y guarda cada conversación como oportunidad.</li></ol>
-    <p>No reemplaza al vendedor: resuelve solo lo que tiene respuesta clara y le entrega al equipo lo demás, ya ordenado.</p>
+    <details class="pliegue"><summary>Qué hace, paso a paso</summary><ol><li><strong>Entiende el pedido:</strong> pide el número de parte o los datos del equipo antes de cotizar.</li><li><strong>Consulta tu ERP:</strong> stock físico libre y lista de precios en Odoo, en el momento.</li><li><strong>Cotiza y cobra:</strong> con stock, crea la venta y envía PDF, QR y enlace de pago con tarjeta.</li><li><strong>Deriva lo difícil:</strong> sin stock o con dudas, lo pasa a compras o al vendedor con el caso resumido.</li><li><strong>Avisa y registra:</strong> informa el estado del pedido y guarda cada conversación como oportunidad.</li></ol>
+    <p>No reemplaza al vendedor: resuelve solo lo que tiene respuesta clara y le entrega al equipo lo demás, ya ordenado.</p></details>
     <p class="sis">WhatsApp · Odoo · Webpay · Claude</p></article>
    <article><p class="eti">AUT 02 · Claude Code</p><h3>Procesos operados con agentes</h3><p>Agentes que programan, operan y revisan tus procesos bajo reglas escritas y con aprobación humana. Un equipo de trabajo que no duerme, con límites claros.</p>
-    <ol><li><strong>Una consola por área:</strong> programación, ventas y tecnología trabajan en paralelo, cada una con sus permisos y su responsable.</li><li><strong>Reglas duras por escrito:</strong> qué puede tocar cada agente y qué no; producción solo lectura, nada se envía ni se publica sin orden.</li><li><strong>Memoria del negocio:</strong> decisiones, clientes y pendientes en una base de conocimiento que los agentes leen antes de actuar.</li><li><strong>Pruebas y vuelta atrás:</strong> cada cambio lleva prueba automática, respaldo y una línea para deshacerlo.</li><li><strong>Órdenes por voz o chat:</strong> pides el trabajo por Telegram o hablando y recibes el resumen para aprobar el siguiente paso.</li></ol>
-    <p>Así se construyen y se operan a diario el bot de WhatsApp, la administración del correo y los módulos de Odoo que ofrece Autopiloto.</p>
+    <details class="pliegue"><summary>Cómo se opera, paso a paso</summary><ol><li><strong>Una consola por área:</strong> programación, ventas y tecnología trabajan en paralelo, cada una con sus permisos y su responsable.</li><li><strong>Reglas duras por escrito:</strong> qué puede tocar cada agente y qué no; producción solo lectura, nada se envía ni se publica sin orden.</li><li><strong>Memoria del negocio:</strong> decisiones, clientes y pendientes en una base de conocimiento que los agentes leen antes de actuar.</li><li><strong>Pruebas y vuelta atrás:</strong> cada cambio lleva prueba automática, respaldo y una línea para deshacerlo.</li><li><strong>Órdenes por voz o chat:</strong> pides el trabajo por Telegram o hablando y recibes el resumen para aprobar el siguiente paso.</li></ol>
+    <p>Así se construyen y se operan a diario el bot de WhatsApp, la administración del correo y los módulos de Odoo que ofrece Autopiloto.</p></details>
     <p class="sis">Claude Code · agentes y subagentes · MCP · Git · Python · Go · TypeScript</p></article>
   </div>
- </section>
-
- <section class="sec" id="capacidades">
-  <p class="eti">Capacidades</p>
-  <h2>Lo que hace solo y lo que entrega ordenado.</h2>
-  <ul class="capacidades">
-   <li><span class="mono">Entiende</span><h3>Pide lo que falta antes de cotizar</h3><p>Número de parte, datos del equipo, cantidad, boleta o factura. No adivina.</p></li>
-   <li><span class="mono">Consulta</span><h3>Stock y precios reales del ERP</h3><p>Stock físico libre por sede y lista de precios vigente, en el momento. Nunca stock prometido.</p></li>
-   <li><span class="mono">Cotiza y cobra</span><h3>PDF, enlace de pago y DTE</h3><p>Cotización en Odoo, Webpay Plus, boleta o factura al SII al pagar, un solo correo con todo.</p></li>
-   <li><span class="mono">Deriva</span><h3>Lo difícil pasa a una persona</h3><p>Sin stock, con dudas o con reclamo: al vendedor o a compras, con el caso resumido.</p></li>
-   <li><span class="mono">Avisa</span><h3>Estados y alertas por Telegram</h3><p>Pago recibido, plazo vencido, cliente sin respuesta, correo caído. Antes de que el cliente pregunte.</p></li>
-   <li><span class="mono">Registra</span><h3>Cada conversación como oportunidad</h3><p>Todo queda en el ERP con su origen, su historial y su resultado. Nada en planillas.</p></li>
-  </ul>
  </section>
 
  <section class="sec" id="ia">
@@ -113,10 +100,10 @@
   <p class="lead">Automatizo con Claude Code lo que corre por dentro de tus sistemas, y acompaño a tu equipo a trabajar con ChatGPT o Gemini en su día a día. Las dos cosas con reglas escritas: qué hace la máquina sola, qué revisa una persona y qué datos nunca salen.</p>
   <div class="niveles">
    <article><p class="eti">Nivel 01 · Software</p><h3>Automatizaciones con Claude Code</h3><p>Agentes que programan, operan y revisan tus procesos dentro de Odoo, WhatsApp, correo y Telegram. Cada automatización queda en código, con pruebas y vuelta atrás.</p>
-    <ol><li><strong>Procesos que corren solos:</strong> cotizar, cobrar, avisar, conciliar y reportar sin que nadie lo dispare a mano.</li><li><strong>Reglas duras por escrito:</strong> qué puede tocar cada agente y qué no. Lo que mueve plata espera aprobación.</li><li><strong>Memoria del negocio:</strong> decisiones, clientes y pendientes en una base que los agentes leen antes de actuar.</li><li><strong>Todo registrado:</strong> qué leyó, qué hizo, cuánto costó. Respaldo y una línea para deshacer.</li></ol>
+    <details class="pliegue"><summary>Qué incluye</summary><ol><li><strong>Procesos que corren solos:</strong> cotizar, cobrar, avisar, conciliar y reportar sin que nadie lo dispare a mano.</li><li><strong>Reglas duras por escrito:</strong> qué puede tocar cada agente y qué no. Lo que mueve plata espera aprobación.</li><li><strong>Memoria del negocio:</strong> decisiones, clientes y pendientes en una base que los agentes leen antes de actuar.</li><li><strong>Todo registrado:</strong> qué leyó, qué hizo, cuánto costó. Respaldo y una línea para deshacer.</li></ol></details>
     <p class="sis">Claude Code · agentes y subagentes · MCP · Odoo · WhatsApp · Telegram · Python · Go</p></article>
    <article><p class="eti">Nivel 02 · Personas</p><h3>Tu equipo trabajando con ChatGPT o Gemini</h3><p>No todo es código. Acompaño a vendedores, administración y gerencia a usar ChatGPT o Gemini en su trabajo real: con los datos de tu empresa, tus plantillas y límites claros sobre qué se puede compartir.</p>
-    <ol><li><strong>Diagnóstico por puesto:</strong> qué tareas se aceleran con IA y cuáles no; se parte por las que más horas se llevan.</li><li><strong>Prompts y plantillas de la empresa:</strong> cotizaciones, correos, informes y análisis con tu tono y tus datos.</li><li><strong>Sesiones de trabajo, no cursos:</strong> casos reales en la pantalla de cada uno; Gemini en Google Workspace o ChatGPT, según lo que ya usan.</li><li><strong>Reglas de uso:</strong> qué datos nunca salen, cómo se revisa lo que la IA propone y quién aprueba antes de enviar.</li></ol>
+    <details class="pliegue"><summary>Qué incluye</summary><ol><li><strong>Diagnóstico por puesto:</strong> qué tareas se aceleran con IA y cuáles no; se parte por las que más horas se llevan.</li><li><strong>Prompts y plantillas de la empresa:</strong> cotizaciones, correos, informes y análisis con tu tono y tus datos.</li><li><strong>Sesiones de trabajo, no cursos:</strong> casos reales en la pantalla de cada uno; Gemini en Google Workspace o ChatGPT, según lo que ya usan.</li><li><strong>Reglas de uso:</strong> qué datos nunca salen, cómo se revisa lo que la IA propone y quién aprueba antes de enviar.</li></ol></details>
     <p class="sis">ChatGPT · Gemini · Google Workspace · Microsoft 365 · NotebookLM · Claude</p></article>
   </div>
  </section>
@@ -200,6 +187,9 @@ new IntersectionObserver(es=>es.forEach(e=>{visible=e.isIntersecting;if(visible&
 <script>
 (()=>{const est=[...document.querySelectorAll('.estados li')],pasos=[...document.querySelectorAll('.pasos-op li')];if(!est.length)return;
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){est.forEach(l=>l.classList.toggle('activo',l.dataset.p===e.target.id))}})},{rootMargin:'-40% 0px -50% 0px'});pasos.forEach(p=>io.observe(p));
+est.forEach(l=>{l.tabIndex=0;l.setAttribute('role','button');const ir=()=>{const p=document.getElementById(l.dataset.p);p.querySelector('details').open=true;p.scrollIntoView({behavior:'smooth',block:'center'})};l.addEventListener('click',ir);l.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();ir()}})});
+const secs=[...document.querySelectorAll('main section[id],main div.hero')],links=[...document.querySelectorAll('nav a[href^="#"]')];
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{a.getAttribute('href')==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})}),{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>io2.observe(s));
 const d=document.querySelector('nav details');if(d)d.addEventListener('click',e=>{if(e.target.closest('a'))d.removeAttribute('open')})})();
 </script>
 </body>

@@ -129,3 +129,18 @@ section.lamina.conversacion{padding:64px var(--m)}
 
 /* foto en lámina: tal cual, sin filter */
 .foto-lamina{margin:0 0 24px}.foto-lamina img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;object-position:center 30%;border:1px solid var(--syn-tinta)}
+
+/* landing compacta (admin 2026-12-01 "tiene que ser una landing page"): menú fijo, pliegues nativos */
+nav{position:sticky;top:0;z-index:6;background:var(--syn-papel)}
+section.lamina{padding:40px 0 48px}
+.foto-lamina img{max-height:260px}
+.pliegue{border-top:1px solid var(--syn-tinta)}
+.pliegue summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;min-height:48px;padding:10px 0;font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase}
+.pliegue summary::-webkit-details-marker{display:none}
+.pliegue summary::after{content:"+";margin-left:auto;font-size:1.25rem;line-height:1}
+.pliegue[open] summary::after{content:"−"}
+.pliegue summary .n{color:var(--syn-ruta);min-width:4.5rem}
+.pliegue>:not(summary){padding:0 0 20px}
+.pliegue>p{max-width:68ch}
+.acordeon{border-bottom:1px solid var(--syn-tinta)}
+h3.sub{font-family:var(--syn-serif);font-size:1.375rem;font-weight:500;text-transform:uppercase;margin:32px 0 12px}

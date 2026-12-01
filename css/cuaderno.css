@@ -88,3 +88,12 @@ footer a{color:var(--cua-boli)}
 /* recortes pegados en el cuaderno */
 .recorte{grid-column:1;margin:8px 0 32px;max-width:68ch}.recorte img{display:block;width:100%;height:auto;border:1px solid color-mix(in srgb,var(--cua-tinta) 30%,transparent);transform:rotate(-.6deg)}.recorte:nth-of-type(even) img{transform:rotate(.6deg)}.recorte figcaption{font:400 var(--cua-t-nota)/1.5 var(--cua-mono);color:var(--cua-lapiz);margin-top:10px}
 @media(max-width:600px){.recorte img{transform:none}}
+
+/* landing compacta (admin 2026-12-01): menú fijo, recortes más chicos, tecnologías plegadas */
+nav{position:sticky;top:0;z-index:6;background:var(--cua-papel);padding:14px 0 10px}
+.seccion{padding:28px 0}
+.recorte{max-width:440px;margin:4px 0 20px}
+.pliegue summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;min-height:44px;font:400 var(--cua-t-nota)/1.5 var(--cua-mono);color:var(--cua-lapiz);border-bottom:1px solid var(--cua-cuadricula)}
+.pliegue summary::-webkit-details-marker{display:none}
+.pliegue summary::after{content:"+";margin-left:auto;font-size:1.125rem}
+.pliegue[open] summary::after{content:"−"}
