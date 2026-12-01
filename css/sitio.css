@@ -234,9 +234,33 @@ body[data-marca="sincroniza"] .esquema li.centro{border-left-color:#a78bfa}
 .log .yo::before,.log .eq::before,.log .bot::before{content:"CLIENTE";display:block;font-family:var(--mono);font-size:9px;letter-spacing:.1em;opacity:.65;margin-bottom:2px;color:inherit}
 .log .eq::before{content:"EQUIPO"}.log .bot::before{content:"BOT"}
 .pasos li .idx{white-space:nowrap}
-.dos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);align-items:start}
-.dos article{background:var(--bg);border:1px solid var(--line-2);border-radius:var(--r-lg);padding:clamp(22px,2.5vw,36px)}
-.dos h3{font-size:clamp(24px,2.2vw,32px);line-height:1.1;letter-spacing:-.03em;margin:10px 0 12px;font-weight:800}
-.dos .lead{color:var(--ink-2);font-size:17px;margin:0 0 20px;line-height:1.5}
-.dos .pasos li{background:var(--bg-2);border-color:transparent}
-@media(max-width:900px){.dos{grid-template-columns:1fr}}
+.niveles{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);align-items:start}
+.niveles article{background:var(--bg);border:1px solid var(--line-2);border-radius:var(--r-lg);padding:clamp(22px,2.5vw,36px)}
+.niveles h3{font-size:clamp(24px,2.2vw,32px);line-height:1.1;letter-spacing:-.03em;margin:10px 0 12px;font-weight:800}
+.niveles .lead{color:var(--ink-2);font-size:17px;margin:0 0 20px;line-height:1.5}
+.niveles .pasos li{background:var(--bg-2);border-color:transparent}
+@media(max-width:900px){.niveles{grid-template-columns:1fr}}
+/* Fotografía corporativa (orden admin 2026-12-01, referencia gráfica ironside.cl): bloques oscuros a sangre con foto en blanco y negro */
+.foto{position:relative;isolation:isolate;background:var(--dark)!important;color:#fff;--acc:#4ad295}
+body[data-marca="autopiloto"] .foto{--acc:#5ab8ff}body[data-marca="sincroniza"] .foto{--acc:#a78bfa}
+.foto::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--img) center/cover no-repeat;filter:grayscale(1) contrast(1.08) brightness(.6)}
+.foto::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,10,10,.82) 0%,rgba(10,10,10,.45) 55%,rgba(10,10,10,.2) 100%),linear-gradient(0deg,rgba(26,26,26,.9),transparent 35%)}
+.foto .idx,.foto h1 em,.foto .nombre,.foto h2 em{color:var(--acc)}
+.foto h1,.foto h2,.foto .nombre{color:#fff}.foto .sub,.foto .cab-sec p{color:#d6d6d6}
+.foto .nombre::before{background:var(--acc)}
+.foto .btn{color:#fff;border-color:rgba(255,255,255,.45)}.foto .btn:hover{background:rgba(255,255,255,.1)}
+.foto .btn.p{background:#fff;color:var(--dark);border-color:#fff}.foto .btn.p:hover{background:#ececec}
+.foto .log,.foto .esquema{border:1px solid var(--line-inv);box-shadow:0 24px 48px -24px rgba(0,0,0,.8)}
+.hero.foto,.marca-hero.foto{padding-left:0;padding-right:0;min-height:min(78vh,760px);display:flex;align-items:center}
+.hero.foto>.wrap,.marca-hero.foto>.wrap{width:100%}
+.hero.foto .kicker .mono{background:rgba(255,255,255,.12);color:#fff}
+.foto .cifras div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(6px)}
+.foto .cifras span{color:#d6d6d6}
+.banda.foto::after{background:linear-gradient(90deg,rgba(10,10,10,.85),rgba(10,10,10,.55))}
+.dos>a,.lista.fotos li{overflow:hidden}
+.dos>a .img{display:block;aspect-ratio:16/7;margin:calc(-1*clamp(24px,3vw,40px)) calc(-1*clamp(24px,3vw,40px)) 22px;background:var(--img) center/cover no-repeat;filter:grayscale(1) contrast(1.05);transition:filter .35s}
+.dos>a:hover .img{filter:none}
+.lista.fotos .img{display:block;aspect-ratio:16/9;margin:-26px -26px 18px;background:var(--img) center/cover no-repeat;filter:grayscale(1) contrast(1.05);transition:filter .35s}
+.lista.fotos li:hover .img{filter:none}
+@media(max-width:900px){.hero.foto,.marca-hero.foto{min-height:0}.foto::after{background:linear-gradient(0deg,rgba(10,10,10,.92),rgba(10,10,10,.6))}}
+.foto .btn:not(.p){background:transparent}

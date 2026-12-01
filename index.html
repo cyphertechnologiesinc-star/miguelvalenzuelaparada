@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="./css/sitio.css?v=11">
+<link rel="stylesheet" href="./css/sitio.css?v=12">
 </head>
 <body>
 
@@ -41,18 +41,13 @@
 </header>
 
 <main>
-<div class="hero wrap">
+<div class="hero foto" style="--img:url(/assets/fotos/hero-home.jpg)"><div class="wrap">
   <div class="kicker"><span class="mono">Servicios de tecnología / Chile</span><span class="mono"><i class="dot"></i>Sistemas operativos · 2026</span></div>
   <h1>Sistemas que conversan.<br>Procesos que <em>corren solos.</em></h1>
   <p class="sub">Automatizo operaciones, implemento y extiendo Odoo ERP, conecto WhatsApp, correo y Telegram con tu sistema, y construyo la reportería que gerencia lee cada mañana sin que nadie la arme.</p>
   <div class="acciones">
     <a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">Cotiza tu proyecto <span class="arr">↗</span></a>
     <a class="btn" href="#servicios">Ver servicios</a>
-  </div>
-  <div class="cifras">
-    <div><b>−90 %</b><span>tiempo en procesos automatizados</span></div>
-    <div><b>4+</b><span>años integrando sistemas empresariales</span></div>
-    <div><b>24/7</b><span>reportería y alertas sin intervención manual</span></div>
   </div>
   <div class="log" style="margin-top:40px" aria-label="Ejemplo de ejecución">
     <div class="cab"><span>automatizacion · tu-empresa</span><span>registro de ejecución</span></div>
@@ -64,7 +59,7 @@
     <p class="ok">17 alertas operativas monitoreando</p>
     <p class="fin">Completado en 3.2 s — 0 errores, 0 planillas</p>
   </div>
-</div>
+</div></div>
 
 <section id="marcas">
   <div class="wrap">
@@ -73,7 +68,7 @@
       <p>Autopiloto y Sincroniza son marcas hermanas, hechas por Miguel Valenzuela Parada. Una automatiza tu trabajo; la otra conecta tus sistemas. Cada una tiene su propio sitio.</p>
     </div>
     <div class="dos">
-      <a href="https://autopiloto.cl/" data-marca="autopiloto">
+      <a href="https://autopiloto.cl/" data-marca="autopiloto"><span class="img" style="--img:url(/assets/fotos/marca-autopiloto.jpg)"></span>
         <span class="idx">01 / AUTOPILOTO · autopiloto.cl</span>
         <h3>Autopiloto</h3>
         <p class="que">Automatizaciones que trabajan solas</p>
@@ -81,7 +76,7 @@
         <ul><li>Bot de WhatsApp que cotiza, cobra y registra</li><li>Procesos operados con Claude Code</li></ul>
         <span class="ir">Ir a autopiloto.cl</span>
       </a>
-      <a href="https://sincroniza.cl/" data-marca="sincroniza">
+      <a href="https://sincroniza.cl/" data-marca="sincroniza"><span class="img" style="--img:url(/assets/fotos/marca-sincroniza.jpg)"></span>
         <span class="idx">02 / SINCRONIZA · sincroniza.cl</span>
         <h3>Sincroniza</h3>
         <p class="que">Conexiones entre tus sistemas</p>
@@ -101,14 +96,27 @@
       <div><span class="idx">02 / SERVICIOS</span><h2>Servicios a medida</h2></div>
       <p>¿No calzas en Autopiloto ni en Sincroniza? También hago servicios de tecnología a la medida de tu operación.</p>
     </div>
-    <ul class="lista">
-      <li><span class="idx">01</span><h3>Odoo ERP</h3><p>Implementación, soporte y módulos a medida: ventas, compras, inventario, contabilidad, sitio web y ecommerce. Migraciones y saneamiento de datos incluidos.</p></li>
-      <li><span class="idx">02</span><h3>Automatización de procesos</h3><p>Elimino tareas manuales repetitivas: cargas masivas de productos y precios, generación de documentos, alertas operativas y flujos de aprobación. Menos horas de planilla, menos errores.</p></li>
-      <li><span class="idx">03</span><h3>Integraciones de sistemas</h3><p>Conecto sistemas que no conversan entre sí: ERP con ecommerce, APIs de proveedores, bancos, servicios estatales y planillas. REST, GraphQL, SOAP y sincronizaciones programadas.</p></li>
-      <li><span class="idx">04</span><h3>Business Intelligence</h3><p>Reportería automática que llega sola: dashboards en Power BI, informes diarios por correo, control de stock, ventas y rentabilidad. Los datos que necesitas, cuando los necesitas.</p></li>
-      <li><span class="idx">05</span><h3>Canales de atención automatizados</h3><p>Bots de WhatsApp y Telegram conectados a tu operación: consultas de stock, estado de pedidos, informes de servicio técnico y notificaciones a clientes, directo desde tu ERP.</p></li>
-      <li><span class="idx">06</span><h3>Ecommerce</h3><p>Tiendas sobre Odoo Website y Shopify: catálogo, fichas técnicas, medios de pago y sincronización de stock y precios con tu sistema de gestión.</p></li>
+    <ul class="lista fotos">
+      <li><span class="img" style="--img:url(/assets/fotos/serv-odoo.jpg)"></span><span class="idx">01</span><h3>Odoo ERP</h3><p>Implementación, soporte y módulos a medida: ventas, compras, inventario, contabilidad, sitio web y ecommerce. Migraciones y saneamiento de datos incluidos.</p></li>
+      <li><span class="img" style="--img:url(/assets/fotos/serv-automatizacion.jpg)"></span><span class="idx">02</span><h3>Automatización de procesos</h3><p>Elimino tareas manuales repetitivas: cargas masivas de productos y precios, generación de documentos, alertas operativas y flujos de aprobación. Menos horas de planilla, menos errores.</p></li>
+      <li><span class="img" style="--img:url(/assets/fotos/serv-integraciones.jpg)"></span><span class="idx">03</span><h3>Integraciones de sistemas</h3><p>Conecto sistemas que no conversan entre sí: ERP con ecommerce, APIs de proveedores, bancos, servicios estatales y planillas. REST, GraphQL, SOAP y sincronizaciones programadas.</p></li>
+      <li><span class="img" style="--img:url(/assets/fotos/serv-bi.jpg)"></span><span class="idx">04</span><h3>Business Intelligence</h3><p>Reportería automática que llega sola: dashboards en Power BI, informes diarios por correo, control de stock, ventas y rentabilidad. Los datos que necesitas, cuando los necesitas.</p></li>
+      <li><span class="img" style="--img:url(/assets/fotos/serv-canales.jpg)"></span><span class="idx">05</span><h3>Canales de atención automatizados</h3><p>Bots de WhatsApp y Telegram conectados a tu operación: consultas de stock, estado de pedidos, informes de servicio técnico y notificaciones a clientes, directo desde tu ERP.</p></li>
+      <li><span class="img" style="--img:url(/assets/fotos/serv-ecommerce.jpg)"></span><span class="idx">06</span><h3>Ecommerce</h3><p>Tiendas sobre Odoo Website y Shopify: catálogo, fichas técnicas, medios de pago y sincronización de stock y precios con tu sistema de gestión.</p></li>
     </ul>
+  </div>
+</section>
+
+<section class="banda foto" style="--img:url(/assets/fotos/banda.jpg)">
+  <div class="wrap">
+    <div class="cab-sec">
+      <div><span class="idx">EN NÚMEROS</span><h2>Resultados<br>que se miden</h2></div>
+      <p>Cada automatización entra con una medición antes y otra después. Lo que no se puede medir no se cobra como resultado.</p>
+    </div>
+    <div class="cifras" style="margin-top:0">
+    <div><b>−90 %</b><span>tiempo en procesos automatizados</span></div>
+    <div><b>4+</b><span>años integrando sistemas empresariales</span></div>
+    <div><b>24/7</b><span>reportería y alertas sin intervención manual</span></div>
   </div>
 </section>
 
@@ -164,7 +172,7 @@
   </div>
 </section>
 
-<section id="contacto" class="contacto">
+<section id="contacto" class="contacto foto" style="--img:url(/assets/fotos/contacto.jpg)">
   <div class="wrap">
     <span class="idx">06 / CONTACTO</span>
     <h2 style="margin-top:12px">¿Cuál es tu proceso <em>más lento?</em></h2>
@@ -187,6 +195,7 @@
     </div>
     <span class="mono"><i class="dot"></i>Sistemas · operativos</span>
   </div>
+  <p class="wrap mono" style="margin:14px auto 0;font-size:11px;letter-spacing:.02em;text-transform:none">Fotografías de dominio público (CC0): rawpixel, StockSnap, Wikimedia Commons.</p>
 </footer>
 
 <script>
