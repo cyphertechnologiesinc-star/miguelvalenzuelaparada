@@ -32,8 +32,8 @@ header .wrap{display:flex;align-items:center;gap:24px;min-height:64px}
 .marca{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 .marca .m{width:28px;height:28px;border:1.5px solid var(--ink);display:grid;place-items:center;font:700 13px var(--sans);letter-spacing:0}
 .marca span{white-space:nowrap}.marca span b{color:var(--ink);font-weight:500}
-@media(max-width:1240px){.marca span b,.marca span i{display:none}}
-nav{margin-left:auto;display:flex;gap:4px;align-items:center}
+@media(max-width:1400px){.marca span b,.marca span i{display:none}}
+nav{margin-left:auto;display:flex;gap:0;align-items:center;min-width:0}
 nav a{display:flex;gap:8px;align-items:baseline;padding:10px 12px;font-size:14px;color:var(--ink-2);border-left:2px solid transparent;white-space:nowrap}
 nav a .idx{font-size:10px}
 nav a:hover{color:var(--ink)}
