@@ -11,8 +11,8 @@
   --max:1240px;--gutter:clamp(16px,5vw,64px);--r:16px;--r-lg:24px;--pill:999px;
   --sombra:0 1px 2px rgba(26,26,26,.06),0 12px 32px -16px rgba(26,26,26,.18);
 }
-body[data-marca="autopiloto"]{--signal:#1a8fd6;--signal-h:#157ab8}
-body[data-marca="sincroniza"]{--signal:#6d4ddb;--signal-h:#5a3fc0}
+body[data-marca="autopiloto"]{--signal:#2f5fd0;--signal-h:#24499f}
+body[data-marca="sincroniza"]{--signal:#1f2933;--signal-h:#323f4b}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);font-weight:400}
@@ -84,7 +84,7 @@ body[data-marca] nav a.cta{background:var(--signal)}body[data-marca] nav a.cta:h
 .log .ok::before{content:"✓ ";color:#4ad295}
 .log .pz::before{content:"⏸ ";color:#f2c94c}
 .log .cmd{color:#fff}.log .cmd::before{content:"$ ";color:var(--signal)}
-body[data-marca="autopiloto"] .log .cmd::before{color:#5ab8ff}body[data-marca="sincroniza"] .log .cmd::before{color:#a78bfa}
+body[data-marca="autopiloto"] .log .cmd::before{color:#7ea2ff}body[data-marca="sincroniza"] .log .cmd::before{color:#8fa3b8}
 .log .fin{color:#8a8a8a;margin-top:10px}
 .log .yo{color:#8a8a8a}.log .yo::before{content:"CLIENTE  ";font-size:10px;letter-spacing:.08em}
 .log .bot::before{content:"BOT      ";font-size:10px;letter-spacing:.08em;color:#4ad295}
@@ -129,8 +129,8 @@ section:nth-of-type(even) .tags li{background:#fff}
 .dos li{padding:8px 0;border-top:1px solid var(--line-2);font-size:15px;color:var(--ink-2)}
 .dos .ir{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--ink);padding:10px 16px;border-radius:var(--pill);border:1.5px solid var(--line)}
 .dos .ir::after{content:"→"}
-.dos>a[data-marca="autopiloto"] .idx,.dos>a[data-marca="autopiloto"]:hover h3{color:#1a8fd6}
-.dos>a[data-marca="sincroniza"] .idx,.dos>a[data-marca="sincroniza"]:hover h3{color:#6d4ddb}
+.dos>a[data-marca="autopiloto"] .idx,.dos>a[data-marca="autopiloto"]:hover h3{color:#2f5fd0}
+.dos>a[data-marca="sincroniza"] .idx,.dos>a[data-marca="sincroniza"]:hover h3{color:#1f2933}
 @media(max-width:760px){.dos{grid-template-columns:1fr}}
 
 /* listas (servicios, proceso, precio) → rejilla de tarjetas */
@@ -168,10 +168,10 @@ section:nth-of-type(odd) .posts li a{background:var(--bg-2);border-color:transpa
 
 /* contacto: bloque oscuro final */
 .contacto{background:var(--dark)!important;color:#fff}
-.contacto .idx{color:#4ad295}body[data-marca="autopiloto"] .contacto .idx{color:#5ab8ff}body[data-marca="sincroniza"] .contacto .idx{color:#a78bfa}
+.contacto .idx{color:#4ad295}body[data-marca="autopiloto"] .contacto .idx{color:#7ea2ff}body[data-marca="sincroniza"] .contacto .idx{color:#8fa3b8}
 .contacto h2{font-size:clamp(36px,6vw,84px);line-height:1;letter-spacing:-.04em;font-weight:800;margin:0 0 24px;max-width:14ch}
 .contacto h2 em{font-style:normal;color:var(--signal)}
-body[data-marca="autopiloto"] .contacto h2 em{color:#5ab8ff}body[data-marca="sincroniza"] .contacto h2 em{color:#a78bfa}
+body[data-marca="autopiloto"] .contacto h2 em{color:#7ea2ff}body[data-marca="sincroniza"] .contacto h2 em{color:#8fa3b8}
 .contacto p{font-size:clamp(17px,1.5vw,21px);color:var(--ink-inv-2);max-width:48ch;margin:0 0 32px}
 .contacto .btn.p{background:#fff;border-color:#fff;color:var(--dark)}.contacto .btn.p:hover{background:#f0f0f0}
 .contacto .alt{color:#8a8a8a;font-size:14px}.contacto .alt a{color:#fff;border-bottom:1px solid var(--line-inv)}
@@ -220,8 +220,8 @@ footer .links a{font:500 14px var(--sans);color:#c9c9c9}footer .links a:hover{co
 .esquema li b{font-size:15px;font-weight:700;color:#fff}
 .esquema li>span:last-child{grid-column:2;color:#8a8a8a;font-size:13px}
 .esquema li.centro{border-left:3px solid var(--signal);padding-left:12px;margin:4px 0;border-radius:2px}
-body[data-marca="sincroniza"] .esquema li.centro{border-left-color:#a78bfa}
-.esquema li.centro b{color:#a78bfa}
+body[data-marca="sincroniza"] .esquema li.centro{border-left-color:#8fa3b8}
+.esquema li.centro b{color:#8fa3b8}
 .esquema .pie{display:block;padding-top:12px;color:#c9c9c9}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-grid h1{max-width:16ch}}
 /* Bloques "en vivo" (js/vivo.js): se reproducen como un video y las conversaciones van en burbujas de chat */
@@ -242,7 +242,7 @@ body[data-marca="sincroniza"] .esquema li.centro{border-left-color:#a78bfa}
 @media(max-width:900px){.niveles{grid-template-columns:1fr}}
 /* Fotografía corporativa (orden admin 2026-12-01, referencia gráfica ironside.cl): bloques oscuros a sangre con foto en blanco y negro */
 .foto{position:relative;isolation:isolate;background:var(--dark)!important;color:#fff;--acc:#4ad295}
-body[data-marca="autopiloto"] .foto{--acc:#5ab8ff}body[data-marca="sincroniza"] .foto{--acc:#a78bfa}
+body[data-marca="autopiloto"] .foto{--acc:#7ea2ff}body[data-marca="sincroniza"] .foto{--acc:#8fa3b8}
 .foto::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--img) center/cover no-repeat;filter:grayscale(1) contrast(1.08) brightness(.6)}
 .foto::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,10,10,.82) 0%,rgba(10,10,10,.45) 55%,rgba(10,10,10,.2) 100%),linear-gradient(0deg,rgba(26,26,26,.9),transparent 35%)}
 .foto .idx,.foto h1 em,.foto .nombre,.foto h2 em{color:var(--acc)}
@@ -298,3 +298,6 @@ nav a{font-size:.9375rem}
 .hero-grid h1{font-size:clamp(2.5rem,1rem + 4.6vw,5rem);max-width:16ch}
 .cab-sec h2{font-size:clamp(2rem,1.2rem + 2.9vw,3.625rem)}
 :root{--t-display:clamp(2.75rem,1rem + 5.2vw,5.5rem)}
+
+/* Logos definitivos (admin 2026-12-01): la cabecera de cada marca muestra su logo completo; colores de marca: Autopiloto zafiro, Sincroniza grafito/acero. */
+.marca .logo{height:34px;width:auto;display:block}
