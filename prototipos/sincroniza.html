@@ -11,7 +11,7 @@
 :root{--syn-papel:#EEF1F4;--syn-tinta:#101418;--syn-trazo:#1F3FD6;--syn-ruta:#6B7480;--syn-plano:#0B2A5B;--syn-nodo:#fff;
 --syn-sans:"Geist",system-ui,sans-serif;--syn-mono:"Geist Mono",ui-monospace,monospace;
 --syn-t-cota:.8125rem;--syn-t-texto:1.0625rem;--syn-t-lead:1.25rem;--syn-t-titulo:clamp(2rem,2vw + 1.25rem,2.75rem);--syn-t-display:clamp(2.5rem,3.4vw + 1rem,4rem);
---m:24px;--linea:color-mix(in srgb,var(--syn-tinta) 14%,transparent)}
+--m:24px;--linea:color-mix(in srgb,var(--syn-tinta) 8%,transparent)}
 @media(min-width:900px){:root{--m:48px}}
 *{box-sizing:border-box;margin:0}
 body{background:var(--syn-papel);color:var(--syn-tinta);font:400 var(--syn-t-texto)/1.55 var(--syn-sans);-webkit-font-smoothing:antialiased}
@@ -26,7 +26,7 @@ nav .marca{font-family:var(--syn-sans);font-weight:500;letter-spacing:.08em;colo
 nav ul{display:flex;gap:24px;list-style:none;padding:0}nav li a{color:inherit;text-decoration:none;padding:16px 0;display:inline-block}
 nav li a[aria-current]{border-bottom:2px solid var(--syn-trazo)}
 @media(max-width:899px){nav ul{display:none}}
-.lamina{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:24px 0 48px;min-height:calc(100vh - 56px);align-content:center}
+.lamina{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:24px 0 48px}
 .cartela{grid-column:1/-1;font-family:var(--syn-mono);font-size:var(--syn-t-cota);letter-spacing:.06em;text-transform:uppercase;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 24px;border-top:1px solid var(--syn-tinta);padding-top:8px}
 .texto{grid-column:1/6}.figura{grid-column:6/-1;align-self:center}
 @media(max-width:899px){.texto,.figura{grid-column:1/-1}.lamina{padding:24px 0 40px;min-height:0}.figura{margin-top:8px}}
@@ -35,7 +35,7 @@ h1{font-size:var(--syn-t-display);font-weight:500;letter-spacing:-.01em;line-hei
 .acciones{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid var(--syn-tinta);color:var(--syn-tinta);text-decoration:none;font-weight:500;font-size:var(--syn-t-texto)}
 .btn.p{background:var(--syn-trazo);border-color:var(--syn-trazo);color:#fff}
-.cotas{margin-top:48px;font-family:var(--syn-mono);font-size:var(--syn-t-cota);color:var(--syn-ruta);display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
+.cotas{margin-top:48px;font-family:var(--syn-mono);font-size:.875rem;color:var(--syn-ruta);display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
 .cotas dt{text-transform:uppercase;letter-spacing:.06em}.cotas dd{color:var(--syn-tinta)}
 /* mapa */
 svg.mapa{width:100%;height:auto;display:block;font-family:var(--syn-mono);font-size:12px;letter-spacing:.06em}
@@ -46,7 +46,7 @@ svg.mapa{width:100%;height:auto;display:block;font-family:var(--syn-mono);font-s
 .mapa .hub rect{fill:var(--syn-plano)}.mapa .hub text{fill:#fff}
 .mapa .nodo{opacity:0;transform:scale(.96);transform-box:fill-box;transform-origin:center}
 .mapa .dato{fill:var(--syn-trazo);opacity:0}
-.mapa .leyenda text{fill:var(--syn-ruta)}.mapa .leyenda line{stroke-width:1.5}
+.mapa .leyenda text{fill:var(--syn-tinta)}.mapa .leyenda line{stroke-width:1.5}
 .mapa .cartela-svg text{fill:var(--syn-ruta)}
 @media(prefers-reduced-motion:no-preference){
  .mapa.vivo .nodo{animation:nodo .25s ease-out forwards}
@@ -74,31 +74,31 @@ svg.mapa.apilado{display:none}@media(max-width:899px){svg.mapa.apilado{display:b
    <h1>Tus sistemas, un solo plano.</h1>
    <p class="lead">Sincroniza conecta Odoo, WhatsApp, Gmail, Telegram, couriers y pagos para que un dato escrito una vez llegue a todas partes.</p>
    <div class="acciones"><a class="btn p" href="#contacto">Pide el mapa de tus sistemas</a><a class="btn" href="#caso">Ver el caso real</a></div>
-   <dl class="cotas"><dt>Escala</dt><dd>1 dato = 1 ruta</dd><dt>Fuente</dt><dd>Integración operando desde mayo de 2026</dd><dt>Nodos</dt><dd>7 · Rutas 6</dd></dl>
+   <dl class="cotas"><dt>Desde</dt><dd>Mayo de 2026, en producción</dd><dt>Conecta</dt><dd>Odoo, WhatsApp, Gmail, Telegram y Webpay; couriers en integración</dd><dt>Caso</dt><dd>Un distribuidor industrial de Santiago, siete meses documentados</dd></dl>
   </section>
   <figure class="figura">
    <svg class="mapa ancho" viewBox="0 0 600 420" role="img" aria-labelledby="t1 d1"><title id="t1">Plano de la integración</title><desc id="d1">Un hub central conectado por rutas con Odoo, WhatsApp, Gmail, Telegram, DHL y Webpay.</desc>
-    <path class="ruta" d="M300 190 L300 60"/><path class="ruta" d="M300 190 L120 110"/><path class="ruta" d="M300 190 L480 110"/><path class="ruta" d="M300 190 L120 290"/><path class="ruta" d="M300 190 L480 290"/><path class="ruta" d="M300 190 L300 330"/>
-    <path class="ruta sec" d="M120 110 L120 290"/><path class="ruta sec" d="M480 110 L480 290"/>
+    <path class="ruta" d="M300 190 L300 60"/><path class="ruta" d="M300 190 L120 110"/><path class="ruta" d="M300 190 L480 110"/><path class="ruta" d="M300 190 L120 290"/><path class="ruta sec" d="M300 190 L480 290"/><path class="ruta" d="M300 190 L300 330"/>
+    
     <g class="nodo hub"><rect x="245" y="170" width="110" height="40"/><text x="300" y="195" text-anchor="middle">SINCRONIZA</text></g>
     <g class="nodo"><rect x="255" y="40" width="90" height="36"/><text x="300" y="63" text-anchor="middle">ODOO</text></g>
     <g class="nodo"><rect x="60" y="92" width="120" height="36"/><text x="120" y="115" text-anchor="middle">WHATSAPP</text></g>
     <g class="nodo"><rect x="420" y="92" width="120" height="36"/><text x="480" y="115" text-anchor="middle">GMAIL</text></g>
     <g class="nodo"><rect x="60" y="272" width="120" height="36"/><text x="120" y="295" text-anchor="middle">TELEGRAM</text></g>
-    <g class="nodo"><rect x="415" y="272" width="130" height="36"/><text x="480" y="295" text-anchor="middle">DHL · FEDEX</text></g>
+    <g class="nodo"><rect x="415" y="272" width="130" height="36"/><text x="480" y="295" text-anchor="middle">COURIERS</text></g>
     <g class="nodo"><rect x="245" y="312" width="110" height="36"/><text x="300" y="335" text-anchor="middle">WEBPAY</text></g>
     <circle class="dato" r="4" cx="0" cy="0"/>
-    <g class="leyenda"><line x1="20" y1="392" x2="44" y2="392" stroke="#1F3FD6"/><text x="52" y="396">DATO EN TIEMPO REAL</text><line x1="220" y1="392" x2="244" y2="392" stroke="#6B7480" stroke-dasharray="4 3"/><text x="252" y="396">AVISO</text></g>
+    <g class="leyenda"><line x1="20" y1="392" x2="44" y2="392" stroke="#1F3FD6"/><text x="52" y="396">EN PRODUCCIÓN</text><line x1="190" y1="392" x2="214" y2="392" stroke="#6B7480" stroke-dasharray="4 3"/><text x="222" y="396">EN INTEGRACIÓN</text></g>
     <g class="cartela-svg"><text x="580" y="396" text-anchor="end">LÁM. 01 · 1:1</text></g>
    </svg>
    <svg class="mapa apilado" viewBox="0 0 360 520" role="img" aria-labelledby="t2 d2"><title id="t2">Plano de la integración (apilado)</title><desc id="d2">El hub arriba, los seis sistemas en columna debajo.</desc>
-    <path class="ruta" d="M180 60 L180 110"/><path class="ruta" d="M180 60 L60 190"/><path class="ruta" d="M180 60 L300 190"/><path class="ruta" d="M180 60 L60 330"/><path class="ruta" d="M180 60 L300 330"/><path class="ruta" d="M180 60 L180 440"/>
+    <path class="ruta" d="M180 60 L180 110"/><path class="ruta" d="M180 60 L60 190"/><path class="ruta" d="M180 60 L300 190"/><path class="ruta" d="M180 60 L60 330"/><path class="ruta sec" d="M180 60 L300 330"/><path class="ruta" d="M180 60 L180 440"/>
     <g class="nodo hub"><rect x="125" y="20" width="110" height="40"/><text x="180" y="45" text-anchor="middle">SINCRONIZA</text></g>
     <g class="nodo"><rect x="135" y="110" width="90" height="36"/><text x="180" y="133" text-anchor="middle">ODOO</text></g>
     <g class="nodo"><rect x="10" y="190" width="110" height="36"/><text x="65" y="213" text-anchor="middle">WHATSAPP</text></g>
     <g class="nodo"><rect x="240" y="190" width="110" height="36"/><text x="295" y="213" text-anchor="middle">GMAIL</text></g>
     <g class="nodo"><rect x="10" y="330" width="110" height="36"/><text x="65" y="353" text-anchor="middle">TELEGRAM</text></g>
-    <g class="nodo"><rect x="240" y="330" width="110" height="36"/><text x="295" y="353" text-anchor="middle">DHL · FEDEX</text></g>
+    <g class="nodo"><rect x="240" y="330" width="110" height="36"/><text x="295" y="353" text-anchor="middle">COURIERS</text></g>
     <g class="nodo"><rect x="125" y="440" width="110" height="36"/><text x="180" y="463" text-anchor="middle">WEBPAY</text></g>
     <g class="cartela-svg"><text x="350" y="510" text-anchor="end">LÁM. 01 · APILADA</text></g>
    </svg>

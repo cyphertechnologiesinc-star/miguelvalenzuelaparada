@@ -10,7 +10,7 @@
 <style>
 :root{--cua-papel:#FBF8F1;--cua-cuadricula:#E6E1D6;--cua-tinta:#1C1B18;--cua-boli:#2B4C9B;--cua-rojo:#B3261E;--cua-lapiz:#7A756B;
 --cua-serif:"Newsreader",Georgia,serif;--cua-mono:"IBM Plex Mono",ui-monospace,monospace;
---cua-t-nota:.8125rem;--cua-t-texto:1.125rem;--cua-t-lead:1.3125rem;--cua-t-titulo:1.75rem;--cua-t-frase:clamp(1.75rem,1.4vw + 1.25rem,2.5rem);--m:24px}
+--cua-t-nota:.875rem;--cua-t-texto:1.125rem;--cua-t-lead:1.3125rem;--cua-t-titulo:1.75rem;--cua-t-frase:clamp(2rem,2vw + 1.25rem,3.25rem);--m:24px}
 @media(min-width:900px){:root{--m:64px}}
 *{box-sizing:border-box;margin:0}
 body{background:var(--cua-papel) linear-gradient(var(--cua-cuadricula) 1px,transparent 1px) 0 0/100% 24px,linear-gradient(90deg,var(--cua-cuadricula) 1px,transparent 1px) 0 0/24px 100%;background-color:var(--cua-papel);color:var(--cua-tinta);font:400 var(--cua-t-texto)/1.6 var(--cua-serif)}
@@ -25,7 +25,7 @@ nav li a[aria-current]{text-decoration:underline;text-decoration-color:var(--cua
 .entrada{display:grid;grid-template-columns:minmax(0,68ch) 240px;column-gap:48px;padding:56px 0 64px}
 @media(max-width:1099px){.entrada{grid-template-columns:minmax(0,68ch)}}
 .meta{grid-column:1;font-family:var(--cua-mono);font-size:var(--cua-t-nota);color:var(--cua-lapiz);display:flex;flex-wrap:wrap;gap:4px 16px;white-space:nowrap;border-top:1px solid color-mix(in srgb,var(--cua-tinta) 20%,transparent);padding-top:10px}
-.meta time{color:var(--cua-boli)}
+.meta time{color:inherit}
 .frase{grid-column:1;font-size:var(--cua-t-frase);line-height:1.2;font-weight:400;letter-spacing:-.005em;margin:24px 0 24px;max-width:26ch}
 .frase em{font-style:italic}
 .cuerpo{grid-column:1}
@@ -36,7 +36,7 @@ aside.nota svg{position:absolute;left:-44px;top:14px;width:40px;height:14px;stro
 aside.nota s{color:var(--cua-rojo);text-decoration-color:var(--cua-rojo)}
 @media(max-width:1099px){aside.nota{grid-column:1;grid-row:auto;border-left:2px solid var(--cua-boli);padding:4px 0 4px 16px;margin:8px 0 24px}aside.nota svg{display:none}}
 .diagrama{grid-column:1;margin:16px 0 8px}
-.diagrama svg{width:100%;max-width:620px;height:auto;display:block;font:12px var(--cua-mono);stroke:var(--cua-boli);fill:none;stroke-width:1.5;stroke-linecap:round}
+.diagrama svg{width:100%;max-width:620px;height:auto;display:block;font:14px var(--cua-mono);stroke:var(--cua-boli);fill:none;stroke-width:1.5;stroke-linecap:round}
 .diagrama text{fill:var(--cua-tinta);stroke:none}
 .diagrama path,.diagrama rect{stroke-dasharray:600;stroke-dashoffset:600}
 .diagrama figcaption{font:400 var(--cua-t-nota)/1.5 var(--cua-mono);color:var(--cua-lapiz);margin-top:6px}
@@ -75,7 +75,7 @@ aside.nota s{color:var(--cua-rojo);text-decoration-color:var(--cua-rojo)}
     <figcaption>Fig. 1 · Lo que hay detrás de casi todas las entradas. Dibujado para esta página, diciembre de 2026.</figcaption>
    </figure>
   </div>
-  <aside class="nota"><svg viewBox="0 0 40 14" aria-hidden="true"><path d="M38 7 L4 7 M10 2 L4 7 L10 12"/></svg>Este sitio también es una entrada: lo rediseñé en diciembre de 2026 junto con Sincroniza y Autopiloto, tres identidades distintas desde un solo repositorio. <s>Empecé por el CSS</s>. Qué haría distinto: empezar por el contenido.</aside>
+  <aside class="nota"><svg viewBox="0 0 40 14" aria-hidden="true"><path d="M38 7 L4 7 M10 2 L4 7 L10 12"/></svg>Este sitio también es una entrada: lo rediseñé en diciembre de 2026. <s>Empecé por el CSS</s>. Qué haría distinto: empezar por el contenido, que es lo que tarda.</aside>
   <section class="indice" id="proyectos">
    <h2>Entradas</h2>
    <ol>

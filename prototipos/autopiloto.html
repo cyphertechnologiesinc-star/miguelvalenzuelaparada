@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-:root{--aut-crema:#F4F0E8;--aut-tinta:#1A1A1A;--aut-persona:#C2410C;--aut-listo:#166534;--aut-pendiente:#78716C;--aut-marco:#D6CFC4;
+:root{--aut-crema:#F4F0E8;--aut-tinta:#1A1A1A;--aut-persona:#C2410C;--aut-listo:#166534;--aut-pendiente:#5F5953;--aut-marco:#D6CFC4;
 --aut-sans:"General Sans",system-ui,sans-serif;--aut-mono:"JetBrains Mono",ui-monospace,monospace;
 --aut-t-estado:.8125rem;--aut-t-texto:1.0625rem;--aut-t-lead:1.25rem;--aut-t-display:clamp(2.5rem,4vw + .75rem,4rem);--m:20px}
 @media(min-width:900px){:root{--m:40px}}
@@ -37,15 +37,14 @@ h1{font-size:var(--aut-t-display);font-weight:600;letter-spacing:-.03em;line-hei
 .registro ol{list-style:none;padding:0}
 .registro li{display:grid;grid-template-columns:7.5rem 1fr 11rem;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--aut-marco);min-height:52px}
 .registro time,.registro .estado{font-family:var(--aut-mono);font-size:var(--aut-t-estado);letter-spacing:.04em;text-transform:uppercase}
-.registro .evento{position:relative;overflow:hidden}
-.registro .evento::after{content:"";position:absolute;inset:0;background:var(--aut-marco);transform-origin:left;transition:transform .42s cubic-bezier(.2,.8,.2,1)}
-.registro li.listo .evento::after,.registro li.persona .evento::after,.registro li.curso .evento::after{transform:translateX(101%)}
-.registro .estado{color:var(--aut-pendiente)}
+.registro .evento{position:relative}
+.registro li:not(.curso):not(.persona):not(.listo) .evento{color:var(--aut-pendiente)}
+.registro .estado{color:#5F5953}
 .registro .estado::before{content:"○ ";}
 .registro li.curso .estado{color:var(--aut-tinta)}.registro li.curso .estado::before{content:"● ";animation:parpadeo 1s steps(1) infinite}
 .registro li.persona .estado{color:var(--aut-persona)}.registro li.persona .estado::before{content:"✋ "}
 .registro li.listo .estado{color:var(--aut-listo)}.registro li.listo .estado::before{content:"✓ "}
-.registro li{opacity:.45}.registro li.curso,.registro li.persona,.registro li.listo{opacity:1}
+
 .registro .confirmar{display:none;min-height:44px;padding:0 14px;border:1px solid var(--aut-persona);border-radius:2px;background:#fff;color:var(--aut-persona);font:500 var(--aut-t-estado) var(--aut-mono);letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
 .registro li.persona .confirmar{display:inline-flex;align-items:center}
 .registro li.persona .estado-txt{display:none}
@@ -53,7 +52,7 @@ h1{font-size:var(--aut-t-display);font-weight:600;letter-spacing:-.03em;line-hei
 .pie button{min-height:44px;padding:0 12px;border:1px solid var(--aut-marco);border-radius:2px;background:transparent;color:var(--aut-tinta);font:inherit;cursor:pointer}
 @keyframes parpadeo{50%{opacity:0}}
 @media(max-width:600px){.registro .cab{display:none}.registro li{grid-template-columns:1fr auto;grid-template-areas:"hora estado" "evento evento";row-gap:6px}.registro time{grid-area:hora}.registro .estado{grid-area:estado;justify-self:end}.registro .evento{grid-area:evento}}
-@media(prefers-reduced-motion:reduce){.registro .evento::after{transition:none;transform:translateX(101%)}.registro li{opacity:1}.registro li.curso .estado::before{animation:none}}
+@media(prefers-reduced-motion:reduce){.registro li.curso .estado::before{animation:none}}
 </style>
 </head>
 <body>
@@ -61,14 +60,14 @@ h1{font-size:var(--aut-t-display);font-weight:600;letter-spacing:-.03em;line-hei
 <div class="marco">
  <nav aria-label="Principal"><a class="marca" href="/">autopiloto</a>
   <ul><li><a href="#demo" aria-current="page">Demo</a></li><li><a href="#opera">Cómo opera</a></li><li><a href="#capacidades">Capacidades</a></li><li><a href="#control">Control</a></li><li><a href="#contacto">Contacto</a></li></ul>
-  <a class="btn" href="#contacto" style="min-height:40px">Pedir una demo</a>
+  <a class="btn" href="#opera" style="min-height:40px">Cómo opera</a>
  </nav>
  <main id="contenido" class="hero">
   <section class="texto">
    <h1>Trabajo que corre solo.</h1>
    <p class="lead">Autopiloto recibe el pedido por WhatsApp, cotiza con los datos del ERP, pide la confirmación a una persona y lo deja registrado en Odoo.</p>
    <div class="acciones"><a class="btn p" href="#contacto">Pedir una demo con mi caso</a><a class="btn" href="#opera">Ver el recorrido</a></div>
-   <p class="nota">Registro de una venta real, anonimizada. Operando en producción desde 2026.</p>
+   <p class="nota">Registro de una venta real, anonimizada. En producción desde mayo de 2026.</p>
   </section>
   <section class="registro" id="demo" aria-label="Registro de una operación">
    <div class="cab" aria-hidden="true"><span>Hora</span><span>Evento</span><span>Estado</span></div>
