@@ -1,210 +1,108 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-CL">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Miguel Valenzuela — Servicios de Tecnología | Automatización, Odoo y Datos</title>
-<meta name="description" content="Servicios de tecnología para empresas en Chile: automatización de procesos (Autopiloto), conexión de sistemas con Odoo ERP, correo y Telegram (Sincroniza), integraciones y reportería automática.">
+<title>Miguel Valenzuela · Cuaderno de ingeniería: sistemas que conversan entre sí</title>
+<meta name="description" content="Ingeniero de software y analista de datos en Santiago. Proyectos documentados: hub en Go, bot de ventas por WhatsApp, tienda que cobra sola, gerencia en vivo en Odoo. Decisiones, dificultades y qué haría distinto.">
 <link rel="canonical" href="https://miguelvalenzuelaparada.cl/">
-<link rel="shortcut icon" href="./assets/logo.png" type="image/png">
-<meta property="og:title" content="Miguel Valenzuela — Servicios de Tecnología">
-<meta property="og:description" content="Automatización de procesos, Odoo ERP, integraciones de sistemas y reportería automática para empresas en Chile.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://miguelvalenzuelaparada.cl/">
-<meta property="og:image" content="https://miguelvalenzuelaparada.cl/assets/logo.png">
-<meta property="og:locale" content="es_CL">
-<meta name="theme-color" content="#ffffff">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Miguel Ignacio Valenzuela Parada","jobTitle":"Ingeniero de Software","url":"https://miguelvalenzuelaparada.cl/","email":"mailto:miguel.valenzuela531@gmail.com","sameAs":["https://linkedin.com/in/miguelvalenzuelaparada","https://github.com/cyphertechnologiesinc-star"],"knowsAbout":["Odoo ERP","Automatización de procesos","Integraciones de sistemas","Business Intelligence","Python","PostgreSQL"],"address":{"@type":"PostalAddress","addressCountry":"CL"}}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://api.fontshare.com">
-<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="./css/sitio.css?v=15">
+<link rel="icon" href="/assets/logo.png" type="image/png">
+<meta property="og:title" content="Miguel Valenzuela · Cuaderno de ingeniería: sistemas que conversan entre sí"><meta property="og:description" content="Ingeniero de software y analista de datos en Santiago. Proyectos documentados: hub en Go, bot de ventas por WhatsApp, tienda que cobra sola, gerencia en vivo en Odoo. Decisiones, dificultades y qué haría distinto."><meta property="og:url" content="https://miguelvalenzuelaparada.cl/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Miguel Valenzuela · Cuaderno de ingeniería: sistemas que conversan entre sí"><meta name="twitter:description" content="Ingeniero de software y analista de datos en Santiago. Proyectos documentados: hub en Go, bot de ventas por WhatsApp, tienda que cobra sola, gerencia en vivo en Odoo. Decisiones, dificultades y qué haría distinto.">
+<meta property="og:type" content="article">
+<link rel="preload" href="/assets/fuentes/newsreader-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/cuaderno.css?v=8">
 </head>
 <body>
-
-<header>
-  <div class="wrap">
-    <a class="marca" href="#"><span class="m">M</span><span>Miguel Valenzuela Parada<i> · </i><b>Servicios de tecnología</b></span></a>
-    <input type="checkbox" id="menu" aria-label="Abrir menú">
-    <label class="hamb" for="menu">Menú</label>
-    <nav aria-label="Secciones">
-      <a href="#marcas"><span class="idx">01</span>Marcas</a>
-      <a href="#servicios"><span class="idx">02</span>Servicios</a>
-      <a href="#proceso"><span class="idx">03</span>Proceso</a>
-      <a href="#sobre-mi"><span class="idx">04</span>Sobre mí</a>
-      <a href="./blog/"><span class="idx">05</span>Blog</a>
-      <a class="cta" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20sobre%20un%20proceso" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
-    </nav>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="hoja">
+ <nav aria-label="Principal"><a class="yo" href="/">Miguel Valenzuela</a>
+  <ul><li><a href="#proyectos">Proyectos</a></li><li><a href="/blog/">Notas</a></li><li><a href="#laboratorio">Laboratorio</a></li><li><a href="#contacto">Contacto</a></li></ul>
+ </nav>
+<main id="contenido"><div class="entrada">
+  <p class="meta"><span>Entrada 1</span><time datetime="2026-12-01">1 de diciembre de 2026</time><span>Santiago</span></p>
+  <h1 class="frase">Soy Miguel Valenzuela. Construyo sistemas que <em>conversan entre sí</em>.</h1>
+  <div class="cuerpo">
+   <p>Ingeniero de software y analista de datos; aquí escribo cómo lo hago. Desde mayo de 2026 llevo la plataforma de un distribuidor industrial en Santiago: un ERP Odoo conectado con WhatsApp, Gmail, Telegram, couriers y pagos, y un hub propio escrito en Go que decide qué puede hacer cada automatización y qué debe confirmar una persona.</p>
+   <p>Este cuaderno guarda los proyectos como los viví: el problema, las decisiones, lo que se rompió y lo que haría distinto. Las cifras son las que se pueden contar en el repositorio o en el sistema; no hay porcentajes de folleto.</p>
+   <figure class="diagrama">
+    <svg viewBox="0 0 620 150" role="img" aria-labelledby="dt dd"><title id="dt">Esquema del hub</title><desc id="dd">Un hub en Go entre Odoo y los canales: WhatsApp, Gmail, Telegram, DHL y Webpay. Una persona confirma los cambios.</desc>
+     <rect x="200" y="50" width="120" height="44" rx="2"/><text x="260" y="77" text-anchor="middle">hub (Go)</text>
+     <rect x="20" y="50" width="100" height="44" rx="2"/><text x="70" y="77" text-anchor="middle">Odoo</text>
+     <path d="M120 72 C150 70 170 74 200 72"/><path d="M320 60 C360 30 400 28 440 32"/><path d="M320 72 C360 72 400 72 440 72"/><path d="M320 84 C360 112 400 116 440 112"/>
+     <text x="446" y="36">WhatsApp · Telegram</text><text x="446" y="76">Gmail · correo</text><text x="446" y="116">DHL · Webpay</text>
+     <path d="M260 94 C258 112 262 124 260 138"/><text x="268" y="142">una persona confirma</text>
+    </svg>
+    <figcaption>Fig. 1 · Lo que hay detrás de casi todas las entradas. Dibujado para esta página, diciembre de 2026.</figcaption>
+   </figure>
   </div>
-</header>
+  <aside class="nota"><svg viewBox="0 0 40 14" aria-hidden="true"><path d="M38 7 L4 7 M10 2 L4 7 L10 12"/></svg>Este sitio también es una entrada: lo rediseñé en diciembre de 2026. <s>Empecé por el CSS</s>. Qué haría distinto: empezar por el contenido, que es lo que tarda.</aside>
+  <section class="indice" id="proyectos">
+   <h2>Entradas · proyectos</h2>
+   <ol>
+    <li><time datetime="2026-11">nov 2026</time><a href="/proyectos/hub-en-go/">Un hub en Go que decide qué automatizar y qué confirmar</a><span class="tags">go · odoo · política de alcance</span></li>
+    <li><time datetime="2026-10">oct 2026</time><a href="/proyectos/bot-ventas-whatsapp/">Bot de ventas por WhatsApp: de la pregunta al pago</a><span class="tags">whatsapp · webpay · odoo</span></li>
+    <li><time datetime="2026-10">oct 2026</time><a href="/proyectos/tienda-cobra-sola/">La tienda que cobra sola: Webpay, SII y conciliación</a><span class="tags">odoo ecommerce · transbank · sii</span></li>
+    <li><time datetime="2026-09">sep 2026</time><a href="/proyectos/gerencia-en-vivo/">Gerencia en vivo dentro del ERP</a><span class="tags">odoo · owl · reportería</span></li>
+    <li><time datetime="2026-12">dic 2026</time><a href="#laboratorio">Rediseñar tres sitios con tres identidades (este cuaderno)</a><span class="tags">html · css · dirección de arte</span></li>
+   </ol>
+  </section>
+ </div><figure class="recorte"><picture><source srcset="/assets/fotos-cc/generador-1907.webp" type="image/webp"><img src="/assets/fotos-cc/generador-1907.jpg" width="1200" height="799" alt="Generador Westinghouse de 1907 en el Museo de Ciencia e Industria de Birmingham" loading="lazy" decoding="async"></picture><figcaption>Recorte · Un generador de 1907. Los equipos que hoy se vigilan por WhatsApp descienden de esto. Foto de Gillett's Crossing, CC BY 2.0.</figcaption></figure>
 
-<main>
-<div class="hero foto" style="--img:url(/assets/fotos/hero-home.jpg)"><div class="wrap">
-  <div class="kicker"><span class="mono">Servicios de tecnología / Chile</span><span class="mono"><i class="dot"></i>Sistemas operativos · 2026</span></div>
-  <h1>Sistemas que conversan.<br>Procesos que <em>corren solos.</em></h1>
-  <p class="sub">Automatizo operaciones, implemento y extiendo Odoo ERP, conecto WhatsApp, correo y Telegram con tu sistema, y construyo la reportería que gerencia lee cada mañana sin que nadie la arme.</p>
-  <div class="acciones">
-    <a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">Cotiza tu proyecto <span class="arr">↗</span></a>
-    <a class="btn" href="#servicios">Ver servicios</a>
-  </div>
-  <div class="log" style="margin-top:40px" aria-label="Ejemplo de ejecución">
-    <div class="cab"><span>automatizacion · tu-empresa</span><span>registro de ejecución</span></div>
-    <p class="cmd">python automatizar.py --empresa tu-empresa</p>
-    <p class="ok">1.240 productos actualizados en Odoo</p>
-    <p class="ok">Precios sincronizados con ecommerce</p>
-    <p class="ok">Stock consolidado: 3 bodegas</p>
-    <p class="ok">Reporte diario enviado a gerencia 08:00</p>
-    <p class="ok">17 alertas operativas monitoreando</p>
-    <p class="fin">Completado en 3.2 s — 0 errores, 0 planillas</p>
-  </div>
-</div></div>
+  <section class="seccion" id="sobre-mi">
+   <p class="eti">Sobre mí</p>
+   <h2>Dónde he trabajado y en qué ayudo.</h2>
+   <p>Ingeniero de software y analista de datos, con experiencia en banca, telecomunicaciones, sector público e industria. Vivo en Santiago y trabajo remoto en todo Chile. Implemento y extiendo Odoo ERP, conecto correo, WhatsApp, Telegram, bancos y proveedores con el sistema de gestión, y construyo la reportería que gerencia lee cada mañana sin que nadie la arme.</p>
+   <p>Trabajo directo, sin intermediarios: la persona que cotiza es la misma que escribe el código y la que responde cuando algo falla. Los servicios comerciales viven en las dos marcas: <a href="https://sincroniza.cl/">Sincroniza</a> para conectar sistemas y <a href="https://autopiloto.cl/">Autopiloto</a> para lo que corre solo. Cómo trabajo: diagnóstico del proceso, propuesta con alcance y precio por escrito, implementación por etapas con ensayo antes de producción, y soporte con cuota fija.</p>
+  </section>
+  <section class="seccion" id="laboratorio">
+   <p class="eti">Laboratorio · experimentos que siguen abiertos</p>
+   <h2>Cosas que probé y todavía no cierro.</h2>
+   <ul class="lista">
+    <li><span class="k">dic 2026</span><span>Tres identidades desde un repositorio: este cuaderno, un plano de red para Sincroniza y un libro de operaciones para Autopiloto. Prototipos en HTML antes que en Figma; un jurado ciego para criticar.</span></li>
+    <li><span class="k">nov 2026</span><span>Etiquetas QR por equipo: el cliente escanea y el bot de WhatsApp sabe de qué máquina habla; quien no es contacto del cliente solo puede pedir servicio.</span></li>
+    <li><span class="k">oct 2026</span><span>Recorrido en video del home de una tienda, manejado por el scroll: 309 cuadros empaquetados en un archivo propio, 12 por segundo, sin librerías.</span></li>
+    <li><span class="k">jun 2026</span><span>Informe de servicio técnico dictado por WhatsApp: foto del equipo, OCR de la placa, serie validada contra el ERP, checklist sin modelo de lenguaje.</span></li>
+   </ul>
+  </section>
+  <section class="seccion" id="notas">
+   <p class="eti">Notas</p>
+   <h2>Textos cortos.</h2>
+   <ul class="lista">
+    <li><span class="k">sep 2026</span><a href="/blog/senales-para-automatizar.html">5 señales de que tu empresa necesita automatizar</a></li>
+    <li><span class="k">sep 2026</span><a href="/blog/odoo-para-pymes.html">Odoo ERP: por qué tantas pymes chilenas lo están adoptando</a></li>
+    <li><span class="k">sep 2026</span><a href="/blog/reporteria-automatica.html">Deja de armar el mismo Excel todos los lunes</a></li>
+   </ul>
+   <aside class="nota">Las notas conservan por ahora el diseño anterior del sitio. Las paso al cuaderno cuando reescriba los textos con fecha y fuente.</aside>
+  </section><figure class="recorte"><picture><source srcset="/assets/fotos-cc/circuito.webp" type="image/webp"><img src="/assets/fotos-cc/circuito.jpg" width="1200" height="793" alt="Placa de circuito impreso vista de cerca, con resistencias y un chip" loading="lazy" decoding="async"></picture><figcaption>Recorte · Lo que hay dentro de casi todo lo que conecto. Foto CC0, rawpixel.</figcaption></figure>
 
-<section id="marcas">
-  <div class="wrap">
-    <div class="cab-sec">
-      <div><span class="idx">01 / MARCAS</span><h2>Dos marcas,<br>un mismo autor</h2></div>
-      <p>Autopiloto y Sincroniza son marcas hermanas, hechas por Miguel Valenzuela Parada. Una automatiza tu trabajo; la otra conecta tus sistemas. Cada una tiene su propio sitio.</p>
-    </div>
-    <div class="dos">
-      <a href="https://autopiloto.cl/" data-marca="autopiloto"><span class="img" style="--img:url(/assets/fotos/marca-autopiloto.jpg)"></span>
-        <span class="idx">01 / AUTOPILOTO · autopiloto.cl</span>
-        <h3>Autopiloto</h3>
-        <p class="que">Automatizaciones que trabajan solas</p>
-        <p>Lo que hoy hace una persona a mano, repetido todos los días, lo hace un sistema con tus reglas.</p>
-        <ul><li>Bot de WhatsApp que cotiza, cobra y registra</li><li>Procesos operados con Claude Code</li></ul>
-        <span class="ir">Ir a autopiloto.cl</span>
-      </a>
-      <a href="https://sincroniza.cl/" data-marca="sincroniza"><span class="img" style="--img:url(/assets/fotos/marca-sincroniza.jpg)"></span>
-        <span class="idx">02 / SINCRONIZA · sincroniza.cl</span>
-        <h3>Sincroniza</h3>
-        <p class="que">Conexiones entre tus sistemas</p>
-        <p>Tus sistemas dejan de ser islas: el dato se escribe una vez y llega a donde tiene que llegar.</p>
-        <ul><li>Odoo ERP implementado y extendido</li><li>Correo de Google conectado a tu operación</li><li>Bot de Telegram para tu equipo</li></ul>
-        <span class="ir">Ir a sincroniza.cl</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-
-
-<section id="servicios">
-  <div class="wrap">
-    <div class="cab-sec">
-      <div><span class="idx">02 / SERVICIOS</span><h2>Servicios a medida</h2></div>
-      <p>¿No calzas en Autopiloto ni en Sincroniza? También hago servicios de tecnología a la medida de tu operación.</p>
-    </div>
-    <ul class="lista fotos">
-      <li><span class="img" style="--img:url(/assets/fotos/serv-odoo.jpg)"></span><span class="idx">01</span><h3>Odoo ERP</h3><p>Implementación, soporte y módulos a medida: ventas, compras, inventario, contabilidad, sitio web y ecommerce. Migraciones y saneamiento de datos incluidos.</p></li>
-      <li><span class="img" style="--img:url(/assets/fotos/serv-automatizacion.jpg)"></span><span class="idx">02</span><h3>Automatización de procesos</h3><p>Elimino tareas manuales repetitivas: cargas masivas de productos y precios, generación de documentos, alertas operativas y flujos de aprobación. Menos horas de planilla, menos errores.</p></li>
-      <li><span class="img" style="--img:url(/assets/fotos/serv-integraciones.jpg)"></span><span class="idx">03</span><h3>Integraciones de sistemas</h3><p>Conecto sistemas que no conversan entre sí: ERP con ecommerce, APIs de proveedores, bancos, servicios estatales y planillas. REST, GraphQL, SOAP y sincronizaciones programadas.</p></li>
-      <li><span class="img" style="--img:url(/assets/fotos/serv-bi.jpg)"></span><span class="idx">04</span><h3>Business Intelligence</h3><p>Reportería automática que llega sola: dashboards en Power BI, informes diarios por correo, control de stock, ventas y rentabilidad. Los datos que necesitas, cuando los necesitas.</p></li>
-      <li><span class="img" style="--img:url(/assets/fotos/serv-canales.jpg)"></span><span class="idx">05</span><h3>Canales de atención automatizados</h3><p>Bots de WhatsApp y Telegram conectados a tu operación: consultas de stock, estado de pedidos, informes de servicio técnico y notificaciones a clientes, directo desde tu ERP.</p></li>
-      <li><span class="img" style="--img:url(/assets/fotos/serv-ecommerce.jpg)"></span><span class="idx">06</span><h3>Ecommerce</h3><p>Tiendas sobre Odoo Website y Shopify: catálogo, fichas técnicas, medios de pago y sincronización de stock y precios con tu sistema de gestión.</p></li>
-    </ul>
-  </div>
-</section>
-
-<section class="banda foto" style="--img:url(/assets/fotos/banda.jpg)">
-  <div class="wrap">
-    <div class="cab-sec">
-      <div><span class="idx">EN NÚMEROS</span><h2>Resultados<br>que se miden</h2></div>
-      <p>Cada automatización entra con una medición antes y otra después. Lo que no se puede medir no se cobra como resultado.</p>
-    </div>
-    <div class="cifras" style="margin-top:0">
-    <div><b>−90 %</b><span>tiempo en procesos automatizados</span></div>
-    <div><b>4+</b><span>años integrando sistemas empresariales</span></div>
-    <div><b>24/7</b><span>reportería y alertas sin intervención manual</span></div>
-  </div>
-</section>
-
-<section id="proceso">
-  <div class="wrap">
-    <div class="cab-sec">
-      <div><span class="idx">03 / PROCESO</span><h2>Cómo trabajo</h2></div>
-      <p>Un proceso simple, con entregas rápidas y medibles.</p>
-    </div>
-    <ul class="lista">
-      <li><span class="idx">01</span><h3>Diagnóstico</h3><p>Conversamos sobre tu proceso más lento y detecto dónde se pierde el tiempo y la plata.</p></li>
-      <li><span class="idx">02</span><h3>Propuesta</h3><p>Te entrego una propuesta concreta con alcance, plazos y precio cerrado. Sin sorpresas.</p></li>
-      <li><span class="idx">03</span><h3>Implementación</h3><p>Desarrollo por etapas con entregas semanales que puedes probar desde el primer día.</p></li>
-      <li><span class="idx">04</span><h3>Soporte</h3><p>Acompañamiento post-entrega, monitoreo y mejoras continuas sobre lo construido.</p></li>
-    </ul>
-  </div>
-</section>
-
-<section id="sobre-mi">
-  <div class="wrap">
-    <div class="cab-sec">
-      <div><span class="idx">04 / SOBRE MÍ</span><h2>Miguel Valenzuela</h2></div>
-      <p>Ingeniero de software y analista de datos. Chile. La persona que te cotiza es la misma que escribe el código y la que responde cuando algo falla.</p>
-    </div>
-    <div class="sobre">
-      <dl class="ficha">
-        <dt>Rol</dt><dd>Ingeniero de Software · Analista de datos</dd>
-        <dt>Sectores</dt><dd>Banca · Telecomunicaciones · Sector público · Industria y comercio</dd>
-        <dt>Base</dt><dd>Santiago, Chile</dd>
-        <dt>Enlaces</dt><dd><a href="https://github.com/cyphertechnologiesinc-star" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/miguelvalenzuelaparada" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:miguel.valenzuela531@gmail.com">Correo</a></dd>
-      </dl>
-      <div class="texto">
-        <p>Los últimos años he construido tecnología en mundos bien distintos: banca de inversión, telecomunicaciones, sector público e industria.</p>
-        <p>Ese recorrido me dejó una convicción: la mayoría de las empresas no necesita más gente digitando. Necesita <strong>sistemas que conversen entre sí</strong> y <strong>procesos que corran solos</strong>. Hoy me dedico exactamente a eso: automatizo operaciones, implemento y extiendo Odoo ERP, integro sistemas y construyo la reportería que los gerentes leen cada mañana sin que nadie la arme.</p>
-        <p>Trabajo directo, sin intermediarios. Si te compartieron esta página, probablemente hay un proceso que duele. <a href="#contacto" style="border-bottom:1px solid var(--line);color:var(--ink)">Escríbeme y lo miramos.</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="blog">
-  <div class="wrap">
-    <div class="cab-sec">
-      <div><span class="idx">05 / BLOG</span><h2>Ideas prácticas</h2></div>
-      <p>Sobre automatización, Odoo y datos. Sin humo.</p>
-    </div>
-    <ul class="posts">
-      <li><a href="./blog/senales-para-automatizar.html"><span class="mono">19 sept 2026 · Automatización</span><div><h3>5 señales de que tu empresa necesita automatizar (ya)</h3><p>Si tu equipo pasa las mañanas copiando datos entre planillas, este artículo es para ti.</p></div><span class="arr">↗</span></a></li>
-      <li><a href="./blog/odoo-para-pymes.html"><span class="mono">19 sept 2026 · Odoo ERP</span><div><h3>Odoo ERP: por qué tantas pymes chilenas lo están adoptando</h3><p>Qué es, qué resuelve y qué mirar antes de implementarlo en tu empresa.</p></div><span class="arr">↗</span></a></li>
-      <li><a href="./blog/reporteria-automatica.html"><span class="mono">19 sept 2026 · Datos</span><div><h3>Deja de armar el mismo Excel todos los lunes</h3><p>Cómo funciona la reportería automática y cuánto tiempo real le devuelve a tu equipo.</p></div><span class="arr">↗</span></a></li>
-    </ul>
-    <p style="margin:20px 0 0"><a class="btn" href="./blog/">Ver todos los artículos</a></p>
-  </div>
-</section>
-
-<section id="contacto" class="contacto foto" style="--img:url(/assets/fotos/contacto.jpg)">
-  <div class="wrap">
-    <span class="idx">06 / CONTACTO</span>
-    <h2 style="margin-top:12px">¿Cuál es tu proceso <em>más lento?</em></h2>
-    <p>Cuéntamelo y te propongo cómo automatizarlo. La primera conversación no cuesta nada.</p>
-    <div class="acciones">
-      <a class="btn p" href="https://wa.me/56971536310?text=Hola%20Miguel%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20sobre%20un%20proceso" target="_blank" rel="noopener">Escríbeme por WhatsApp <span class="arr">↗</span></a>
-      <span class="alt">o por correo: <a href="mailto:miguel.valenzuela531@gmail.com">miguel.valenzuela531@gmail.com</a></span>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span class="mono">© 2026 · Miguel Ignacio Valenzuela Parada · Chile</span>
-    <div class="links">
-      <a href="https://github.com/cyphertechnologiesinc-star" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://linkedin.com/in/miguelvalenzuelaparada" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="mailto:miguel.valenzuela531@gmail.com">Correo</a>
-    </div>
-    <span class="mono"><i class="dot"></i>Sistemas · operativos</span>
-  </div>
-  <p class="wrap mono" style="margin:14px auto 0;font-size:11px;letter-spacing:.02em;text-transform:none">Fotografías de dominio público (CC0): rawpixel, StockSnap, Wikimedia Commons.</p>
-</footer>
-
+  <section class="seccion" id="tecnologias">
+   <p class="eti">Arquitectura y tecnologías</p>
+   <h2>Con qué trabajo de verdad.</h2>
+   <dl class="tecno">
+    <dt>ERP</dt><dd>Odoo 18 Enterprise en Odoo.sh, módulos propios en Python; antes, Odoo 17 y Community en servidor propio.</dd>
+    <dt>Hub y automatizaciones</dt><dd>Go (servicio HTTP, política de alcance, aprobaciones), Python para herramientas y reportes, launchd para lo programado.</dd>
+    <dt>Canales</dt><dd>WhatsApp Business (Meta Cloud API), Telegram, Gmail y Google Workspace por sus API oficiales.</dd>
+    <dt>Pagos y SII</dt><dd>Webpay Plus con el SDK de Transbank, conciliación automática, boleta y factura electrónica.</dd>
+    <dt>Datos</dt><dd>PostgreSQL, consultas SQL de gerencia, Power BI cuando el cliente ya lo usa.</dd>
+    <dt>IA</dt><dd>Claude y Claude Code con reglas escritas y confirmación humana; MCP para dar herramientas acotadas a los agentes.</dd>
+    <dt>Web</dt><dd>HTML, CSS y JavaScript sin frameworks; QWeb y Bootstrap dentro de Odoo; Cloudflare Workers para servir.</dd>
+   </dl>
+  </section>
+  <section class="seccion" id="marcas">
+   <p class="eti">Sincroniza y Autopiloto</p>
+   <h2>Dos marcas, un mismo trabajo.</h2>
+   <p><a href="https://sincroniza.cl/">Sincroniza</a> es la parte de conectar: Odoo con WhatsApp, correo, Telegram, couriers y pagos, dibujado como un plano. <a href="https://autopiloto.cl/">Autopiloto</a> es la parte que corre sola sobre esas conexiones: el bot que cotiza y cobra, las reglas en código, los agentes que operan. Este cuaderno es donde cuento cómo se construyó lo uno y lo otro.</p>
+  </section>
+  <section class="seccion" id="contacto">
+   <p class="eti">Contacto</p>
+   <h2>Escríbeme directo.</h2>
+   <p>Por <a href="https://wa.me/56971536310">WhatsApp</a>. Si vienes por un proyecto, cuéntame qué dato se copia a mano hoy en tu empresa; si vienes por el cuaderno, dime qué entrada te sirvió.</p>
+  </section>
+ </main>
+ <footer><span>Miguel Ignacio Valenzuela Parada · Santiago de Chile · <a href="https://github.com/cyphertechnologiesinc-star">GitHub</a> · <a href="https://www.linkedin.com/in/miguelvalenzuelaparada/">LinkedIn</a> · <a href="https://wa.me/56971536310">WhatsApp</a></span><span class="mono">Fotos: Gillett's Crossing (CC BY 2.0), rawpixel (CC0) · © 2026 · <a href="https://sincroniza.cl/">Sincroniza</a> · <a href="https://autopiloto.cl/">Autopiloto</a></span></footer>
+</div>
 <script>
-// autopiloto.cl y sincroniza.cl abren en su marca; el menú móvil se cierra al elegir.
-(function(){var m=document.getElementById("menu");document.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){m.checked=false;});});})();
+(()=>{const m=document.querySelector('main');new IntersectionObserver((es,io)=>es.forEach(e=>{if(e.isIntersecting){m.classList.add('vivo');io.disconnect()}}),{threshold:.1}).observe(m)})();
 </script>
-<script src="/js/vivo.js?v=1" defer></script>
 </body>
 </html>

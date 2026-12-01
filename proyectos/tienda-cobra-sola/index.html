@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La tienda que cobra sola: Webpay, SII y conciliación · Miguel Valenzuela</title>
+<meta name="description" content="Caso de estudio: tienda en Odoo que cobra con Webpay Plus, emite boleta o factura al SII en el pago, concilia con Transbank y despacha, sin intervención humana.">
+<link rel="canonical" href="https://miguelvalenzuelaparada.cl/proyectos/tienda-cobra-sola/">
+<link rel="icon" href="/assets/logo.png" type="image/png">
+<meta property="og:title" content="La tienda que cobra sola: Webpay, SII y conciliación · Miguel Valenzuela"><meta property="og:description" content="Caso de estudio: tienda en Odoo que cobra con Webpay Plus, emite boleta o factura al SII en el pago, concilia con Transbank y despacha, sin intervención humana."><meta property="og:url" content="https://miguelvalenzuelaparada.cl/proyectos/tienda-cobra-sola/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="La tienda que cobra sola: Webpay, SII y conciliación · Miguel Valenzuela"><meta name="twitter:description" content="Caso de estudio: tienda en Odoo que cobra con Webpay Plus, emite boleta o factura al SII en el pago, concilia con Transbank y despacha, sin intervención humana.">
+<meta property="og:type" content="article">
+<link rel="preload" href="/assets/fuentes/newsreader-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/cuaderno.css?v=8">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="hoja">
+ <nav aria-label="Principal"><a class="yo" href="/">Miguel Valenzuela</a>
+  <ul><li><a href="#proyectos">Proyectos</a></li><li><a href="/blog/">Notas</a></li><li><a href="#laboratorio">Laboratorio</a></li><li><a href="#contacto">Contacto</a></li></ul>
+ </nav>
+
+ <main id="contenido" class="entrada caso">
+  <p class="meta"><a class="volver" href="/#proyectos">← Entradas</a><time datetime="2026-10">agosto a noviembre de 2026</time><span>odoo ecommerce · transbank · sii</span></p>
+  <h1>La tienda que cobra sola: Webpay, SII y conciliación</h1>
+  <div class="cuerpo">
+<p><strong>Contexto.</strong> Dos sitios de un distribuidor industrial sobre Odoo 18, con más de seis mil productos y stock por sede. Hasta agosto, cada pedido web se pagaba por transferencia y alguien lo confirmaba a mano.</p>
+<h2>Problema</h2><p>Un pedido pagado no era un pedido cobrado: faltaba conciliar, emitir el documento tributario, reservar stock en la sede correcta y avisar. Cada paso lo hacía una persona distinta.</p>
+<h2>Objetivo</h2><p>Que el pedido pagado se confirme solo, con el documento al SII emitido en el momento del pago, el stock reservado en una sola sede y el cliente avisado, y que finanzas pueda conciliar sin planillas.</p>
+<h2>Decisiones</h2><ul>
+<li><strong>Transferencia primero (agosto), tarjeta después (octubre).</strong> La transferencia con referencia única, QR y recordatorios enseñó el flujo post-pago antes de meter Webpay.</li>
+<li><strong>Webpay Plus con el SDK oficial de Transbank</strong>, no un conector genérico, para controlar la confirmación y el antifraude.</li>
+<li><strong>El DTE se emite al pagar</strong>, no al despachar, y va en un solo correo con la confirmación.</li>
+<li><strong>Conciliación contra una cuenta puente</strong> «Webpay por liquidar», para que la liquidación de Transbank cuadre sin tocar a mano.</li>
+<li><strong>Checkout chileno completo:</strong> RUT con dígito verificador, razón social para factura, precios con IVA, reglas de despacho por región, retiro en tienda con QR de llegada.</li>
+<li><strong>Descartado:</strong> mostrar stock real en la tienda. Se decidió no exponerlo; la tienda vende lo que hay en la sede que cumple.</li></ul>
+<h2>Construcción</h2><p>Módulos propios para pago, checkout, conciliación, SEO y marketing; carrito anónimo, búsqueda en el header, kits de mantención, reseñas solo de compradores verificados. Octubre fue el mes más intenso: 601 cambios en el repositorio.</p>
+<h2>Dificultades</h2><p>La caché del CDN guarda los estáticos un día y el token no podía purgarla: hubo que versionar cada archivo y verificar en el origen antes de pedir la URL nueva. Y el cumplimiento desde una sola sede obligó a traspasos entre bodegas cuando el stock estaba repartido.</p>
+<h2>Resultados</h2><p>Al 1 de diciembre de 2026: 6.306 productos publicados con ficha, precio con IVA y stock por sede; 129 ventas web; Webpay Plus, transferencia y pago en tienda activos; 15 métodos de despacho; el pedido pagado se confirma, factura y avisa sin intervención. <span class="fuente">Fuente: lectura de Odoo producción y del historial del repositorio, 2026-12-01.</span></p>
+<h2>Aprendizajes</h2><p>Cobrar es fácil; que lo cobrado cuadre con contabilidad sin una persona es el trabajo real. La cuenta puente valió más que cualquier pantalla.</p>
+<p class="distinto">Qué haría distinto: dejar el versionado de estáticos y la verificación de caché como parte del flujo desde el primer deploy, no después del primer susto.</p>
+  </div>
+ </main>
+ <footer><span>Miguel Ignacio Valenzuela Parada · Santiago de Chile · <a href="https://github.com/cyphertechnologiesinc-star">GitHub</a> · <a href="https://www.linkedin.com/in/miguelvalenzuelaparada/">LinkedIn</a> · <a href="https://wa.me/56971536310">WhatsApp</a></span><span class="mono">© 2026 · <a href="https://sincroniza.cl/">Sincroniza</a> · <a href="https://autopiloto.cl/">Autopiloto</a></span></footer>
+</div>
+<script>
+(()=>{const m=document.querySelector('main');new IntersectionObserver((es,io)=>es.forEach(e=>{if(e.isIntersecting){m.classList.add('vivo');io.disconnect()}}),{threshold:.1}).observe(m)})();
+</script>
+</body>
+</html>
