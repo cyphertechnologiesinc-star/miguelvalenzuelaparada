@@ -117,3 +117,4 @@ footer a{color:var(--syn-tinta);text-decoration:none}footer a:hover{text-decorat
 @media(max-width:899px){nav details[open] ul{display:flex}}
 @media(min-width:900px){nav details{display:none}}
 .lamina .texto,.lamina .figura{min-width:0}
+@media(max-width:899px){.lamina .texto,.lamina .figura{grid-column:1/-1!important}.conversacion{padding:48px var(--m)}}
