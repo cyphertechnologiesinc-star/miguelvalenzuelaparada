@@ -14,31 +14,31 @@
 <meta property="og:type" content="website">
 <link rel="preload" href="/assets/fuentes/satoshi-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fuentes/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/autopiloto.css?v=3">
+<link rel="stylesheet" href="/css/autopiloto.css?v=4">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Autopiloto","url":"https://autopiloto.cl/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Automatización de ventas por WhatsApp integrada a Odoo con confirmación humana.","author":{"@type":"Person","name":"Miguel Valenzuela","url":"https://miguelvalenzuelaparada.cl/"}}</script>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <div class="marco">
- <nav aria-label="Principal"><a class="marca" href="/"><img src="/assets/marca/logo-autopiloto.svg" alt="Autopiloto" width="135" height="45" style="display:block;height:36px;width:auto"></a>
+ <nav aria-label="Principal"><a class="marca" href="/"><img src="/assets/marca/logo-autopiloto-blanco.svg" alt="Autopiloto" width="135" height="45" style="display:block;height:36px;width:auto"></a>
   <ul class="escritorio"><li><a href="#demo">Demo</a></li><li><a href="#opera">Cómo opera</a></li><li><a href="#productos">Productos</a></li><li><a href="#capacidades">Capacidades</a></li><li><a href="#control">Control</a></li><li><a href="#contacto">Contacto</a></li></ul>
   <details><summary aria-label="Menú">Menú</summary><ul><li><a href="#demo">Demo</a></li><li><a href="#problema">Problema</a></li><li><a href="#opera">Cómo opera</a></li><li><a href="#capacidades">Capacidades</a></li><li><a href="#ia">IA</a></li><li><a href="#control">Control</a></li><li><a href="#contacto">Contacto</a></li></ul></details>
-  <a class="btn" href="#opera" style="min-height:40px">Cómo opera</a>
+  <a class="btn" href="#contacto" style="min-height:40px">Pedir demo</a>
  </nav>
  <main id="contenido"><div class="hero">
   <section class="texto">
-   <h1>Trabajo que corre solo.</h1>
+   <h1>Tu WhatsApp cotiza y cobra <em>mientras duermes.</em></h1>
    <p class="lead">Autopiloto recibe el pedido por WhatsApp, cotiza con los datos del ERP, pide la confirmación a una persona y lo deja registrado en Odoo.</p>
    <div class="acciones"><a class="btn p" href="#contacto">Pedir una demo con mi caso</a><a class="btn" href="#opera">Ver el recorrido</a></div>
-   <p class="nota">Registro de una venta real, anonimizada. En producción desde mayo de 2026.</p>
+   <p class="nota">Registro de una venta real, anonimizada. En producción desde 2026.</p>
   </section>
   <section class="registro" id="demo" aria-label="Registro de una operación">
    <div class="cab" aria-hidden="true"><span>Hora</span><span>Evento</span><span>Estado</span></div>
    <ol aria-live="polite">
-    <li data-estado="listo"><time datetime="09:14:02">09:14:02</time><span class="evento">Cliente por WhatsApp: «Necesito dos válvulas de retención de 2" para la planta»</span><span class="estado"><span class="estado-txt">recibido</span></span></li>
-    <li data-estado="listo"><time datetime="09:14:05">09:14:05</time><span class="evento">Autopiloto interpreta: 2 × válvula de retención 2", uso industrial</span><span class="estado"><span class="estado-txt">interpretado</span></span></li>
+    <li data-estado="listo"><time datetime="09:14:02">09:14:02</time><span class="evento">Cliente por WhatsApp: «Necesito 20 cajas de guantes de nitrilo talla M»</span><span class="estado"><span class="estado-txt">recibido</span></span></li>
+    <li data-estado="listo"><time datetime="09:14:05">09:14:05</time><span class="evento">Autopiloto interpreta: 20 × caja de guantes de nitrilo, talla M</span><span class="estado"><span class="estado-txt">interpretado</span></span></li>
     <li data-estado="listo"><time datetime="09:14:07">09:14:07</time><span class="evento">Consulta stock, costo y precio de lista en Odoo</span><span class="estado"><span class="estado-txt">consultado</span></span></li>
-    <li data-estado="listo"><time datetime="09:14:09">09:14:09</time><span class="evento">Cotización en borrador: 2 unidades · [monto] · despacho a [comuna]</span><span class="estado"><span class="estado-txt">cotizado</span></span></li>
+    <li data-estado="listo"><time datetime="09:14:09">09:14:09</time><span class="evento">Cotización en borrador: 20 unidades · [monto] · despacho a [comuna]</span><span class="estado"><span class="estado-txt">cotizado</span></span></li>
     <li data-estado="persona"><time datetime="09:14:10">09:14:10</time><span class="evento">Una persona del equipo revisa precio y plazo antes de enviar</span><span class="estado"><span class="estado-txt">validado</span><button class="confirmar" type="button">Confirmar</button></span></li>
     <li data-estado="listo"><time datetime="09:21:41">09:21:41</time><span class="evento">Cotización y enlace de pago Webpay enviados al cliente por WhatsApp y correo</span><span class="estado"><span class="estado-txt">enviado</span></span></li>
     <li data-estado="listo"><time datetime="09:35:12">09:35:12</time><span class="evento">Pago recibido · venta confirmada en Odoo con origen WhatsApp</span><span class="estado"><span class="estado-txt">cobrado</span></span></li>
@@ -66,10 +66,10 @@
     <li data-p="p1" class="activo">Recibido</li><li data-p="p2">Interpretado</li><li data-p="p3">Consultado</li><li data-p="p4">Cotizado</li><li data-p="p5" class="humano">Validado por una persona</li><li data-p="p6">Enviado</li><li data-p="p7">Cobrado</li><li data-p="p8">Registrado</li>
    </ol>
    <ol class="pasos-op">
-    <li id="p1"><p class="mono">09:14:02 · WhatsApp</p><h3>Recibido</h3><p>El cliente escribe a tu número de siempre. El mensaje entra por la API oficial de WhatsApp y queda asociado a su contacto en Odoo.</p><div class="pantalla"><b>cliente ›</b> Necesito dos válvulas de retención de 2" para la planta</div></li>
-    <li id="p2"><p class="mono">09:14:05 · Autopiloto</p><h3>Interpretado</h3><p>Entiende qué pide: producto, cantidad, uso. Si falta el número de parte o los datos del equipo, los pregunta antes de cotizar.</p><div class="pantalla"><b>pedido ›</b> 2 × válvula de retención 2" · uso industrial · despacho a [comuna]</div></li>
+    <li id="p1"><p class="mono">09:14:02 · WhatsApp</p><h3>Recibido</h3><p>El cliente escribe a tu número de siempre. El mensaje entra por la API oficial de WhatsApp y queda asociado a su contacto en Odoo.</p><div class="pantalla"><b>cliente ›</b> Necesito 20 cajas de guantes de nitrilo talla M</div></li>
+    <li id="p2"><p class="mono">09:14:05 · Autopiloto</p><h3>Interpretado</h3><p>Entiende qué pide: producto, cantidad, uso. Si falta el número de parte o los datos del equipo, los pregunta antes de cotizar.</p><div class="pantalla"><b>pedido ›</b> 20 × caja de guantes de nitrilo · talla M · despacho a [comuna]</div></li>
     <li id="p3"><p class="mono">09:14:07 · Odoo</p><h3>Consultado</h3><p>Revisa stock físico libre por bodega, costo y lista de precios en el ERP en ese momento. Sin stock, deriva a compras con el caso resumido.</p><div class="pantalla"><b>odoo ›</b> stock libre: [n] u · lista de precios: [lista] · plazo: inmediato</div></li>
-    <li id="p4"><p class="mono">09:14:09 · Odoo</p><h3>Cotizado</h3><p>Crea la cotización en borrador en Odoo con origen WhatsApp, boleta o factura según el RUT, y la deja lista para revisar.</p><div class="pantalla"><b>venta ›</b> S0[nnnn] en borrador · 2 unidades · [monto] · origen: WhatsApp</div></li>
+    <li id="p4"><p class="mono">09:14:09 · Odoo</p><h3>Cotizado</h3><p>Crea la cotización en borrador en Odoo con origen WhatsApp, boleta o factura según el RUT, y la deja lista para revisar.</p><div class="pantalla"><b>venta ›</b> S0[nnnn] en borrador · 20 unidades · [monto] · origen: WhatsApp</div></li>
     <li id="p5"><p class="mono">09:14:10 · Persona</p><h3>Validado por una persona</h3><p>Lo que mueve dinero o le llega a un cliente espera el visto bueno de quien corresponde. Precio y plazo se revisan en segundos desde Telegram o desde Odoo.</p><div class="pantalla"><b>telegram ›</b> Cotización S0[nnnn] lista. Responde CONFIRMAR para enviarla.</div></li>
     <li id="p6"><p class="mono">09:21:41 · WhatsApp y correo</p><h3>Enviado</h3><p>El cliente recibe la cotización en PDF y el enlace de pago con tarjeta por WhatsApp y por correo, con tu marca.</p><div class="pantalla"><b>autopiloto ›</b> Le envío la cotización y el enlace para pagar con tarjeta.</div></li>
     <li id="p7"><p class="mono">09:35:12 · Webpay</p><h3>Cobrado</h3><p>Pago con Webpay Plus. Al aprobarse, la venta se confirma en Odoo, se emite la boleta o factura electrónica al SII y se envía en un solo correo.</p><div class="pantalla"><b>webpay ›</b> pago aprobado · venta confirmada · DTE emitido y enviado</div></li>
@@ -136,7 +136,7 @@
   <p class="eti">Casos por tipo de negocio</p>
   <h2>Dónde ya funciona y dónde encaja.</h2>
   <ul class="casos">
-   <li><h3>Distribuidor de repuestos e industria</h3><p>En producción desde 2026 en un distribuidor industrial chileno con dos sedes: ventas por WhatsApp cotizadas y cobradas, compras derivadas, servicio técnico con informes dictados desde terreno.</p><p class="flujo">pedido → stock por sede → cotización → persona → Webpay → DTE → despacho</p></li>
+   <li><h3>Venta técnica y repuestos</h3><p>En producción desde 2026 en una empresa chilena con varias sucursales: ventas por WhatsApp cotizadas y cobradas, compras derivadas, servicio técnico con informes dictados desde terreno.</p><p class="flujo">pedido → stock por sede → cotización → persona → Webpay → DTE → despacho</p></li>
    <li><h3>Servicio técnico</h3><p>El técnico dicta el informe por WhatsApp desde el equipo del cliente; sale un PDF con fotos, checklist, QR y firma. El mismo bot responde al cliente sobre el estado de su equipo.</p><p class="flujo">foto y voz → informe → revisión → PDF al cliente</p></li>
    <li><h3>Tienda online con stock real</h3><p>La misma lógica para la web: catálogo desde el ERP, stock por sede, Webpay, boleta o factura al pagar y postventa por WhatsApp y correo. Encaja con Odoo eCommerce o Shopify.</p><p class="flujo">carrito → pago → DTE → retiro o despacho → aviso</p></li>
   </ul>

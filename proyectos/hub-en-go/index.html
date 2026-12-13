@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Un hub en Go que decide qué automatizar y qué confirmar · Miguel Valenzuela</title>
-<meta name="description" content="Caso de estudio: el hub MikeOS en Go que concentra WhatsApp, Telegram, Gmail y Odoo para un distribuidor industrial, con la política de alcance en código y aprobaciones humanas.">
+<meta name="description" content="Caso de estudio: el hub MikeOS en Go que concentra WhatsApp, Telegram, Gmail y Odoo para una empresa chilena, con la política de alcance en código y aprobaciones humanas.">
 <link rel="canonical" href="https://miguelvalenzuelaparada.cl/proyectos/hub-en-go/">
 <link rel="icon" href="/assets/logo.png" type="image/png">
-<meta property="og:title" content="Un hub en Go que decide qué automatizar y qué confirmar · Miguel Valenzuela"><meta property="og:description" content="Caso de estudio: el hub MikeOS en Go que concentra WhatsApp, Telegram, Gmail y Odoo para un distribuidor industrial, con la política de alcance en código y aprobaciones humanas."><meta property="og:url" content="https://miguelvalenzuelaparada.cl/proyectos/hub-en-go/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Un hub en Go que decide qué automatizar y qué confirmar · Miguel Valenzuela"><meta name="twitter:description" content="Caso de estudio: el hub MikeOS en Go que concentra WhatsApp, Telegram, Gmail y Odoo para un distribuidor industrial, con la política de alcance en código y aprobaciones humanas.">
+<meta property="og:title" content="Un hub en Go que decide qué automatizar y qué confirmar · Miguel Valenzuela"><meta property="og:description" content="Caso de estudio: el hub MikeOS en Go que concentra WhatsApp, Telegram, Gmail y Odoo para una empresa chilena, con la política de alcance en código y aprobaciones humanas."><meta property="og:url" content="https://miguelvalenzuelaparada.cl/proyectos/hub-en-go/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Un hub en Go que decide qué automatizar y qué confirmar · Miguel Valenzuela"><meta name="twitter:description" content="Caso de estudio: el hub MikeOS en Go que concentra WhatsApp, Telegram, Gmail y Odoo para una empresa chilena, con la política de alcance en código y aprobaciones humanas.">
 <meta property="og:type" content="article">
 <link rel="preload" href="/assets/fuentes/newsreader-normal-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/cuaderno.css?v=9">
@@ -23,7 +23,7 @@
   <p class="meta"><a class="volver" href="/#proyectos">← Entradas</a><time datetime="2026-11">junio a noviembre de 2026</time><span>go · odoo · política de alcance</span></p>
   <h1>Un hub en Go que decide qué automatizar y qué confirmar</h1>
   <div class="cuerpo">
-<p><strong>Contexto.</strong> Un distribuidor industrial chileno con dos sedes y Odoo 18 Enterprise. En junio de 2026 había un bot de WhatsApp en Python y varias automatizaciones sueltas que hablaban directo con el ERP. Funcionaban, pero cada una tenía su propia idea de qué podía escribir.</p>
+<p><strong>Contexto.</strong> Una empresa chilena con varias sucursales y Odoo 18 Enterprise. En junio de 2026 había un bot de WhatsApp en Python y varias automatizaciones sueltas que hablaban directo con el ERP. Funcionaban, pero cada una tenía su propia idea de qué podía escribir.</p>
 <h2>Problema</h2><p>Lo que más miedo daba no era que algo fallara, sino que algo escribiera donde no debía: una venta hecha a mano modificada por un proceso automático, un lead del CRM pisado por el bot. La regla existía en la cabeza de dos personas y en un documento; no en el código.</p>
 <h2>Objetivo</h2><p>Un solo lugar por donde pase todo lo automático, que decida en código qué puede escribir cada proceso, y que pida confirmación a una persona para lo que mueve dinero o le llega a un cliente.</p>
 <h2>Decisiones</h2><ul>

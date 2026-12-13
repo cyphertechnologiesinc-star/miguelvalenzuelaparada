@@ -129,3 +129,19 @@ section.lamina.conversacion{padding:64px var(--m)}
 
 /* foto en lámina: tal cual, sin filter */
 .foto-lamina{margin:0 0 24px}.foto-lamina img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;object-position:center 30%;border:1px solid var(--syn-tinta)}
+
+/* ===== Color de marca a pantalla completa (2026-12-13) ===== */
+nav,#inicio{background:var(--syn-plano);color:#fff;border-image:conic-gradient(var(--syn-plano) 0 0) fill 0/0/0 100vmax}
+nav{height:68px;border-bottom-color:#ffffff33}
+nav details ul{color:var(--syn-tinta)}
+#inicio{padding:32px 0 88px}
+#inicio .cartela{border-top:0;color:var(--syn-acero)}
+#inicio h1{text-transform:none;font-size:clamp(2.75rem,4.6vw + .5rem,5rem);max-width:12ch}
+#inicio h1 em{color:var(--syn-acero)}
+#inicio .lead{color:#e3e8ee}
+#inicio .btn.p{background:#fff;border-color:#fff;color:var(--syn-plano)}
+#inicio .btn{border-color:#fff6;color:#fff}
+#inicio .texto .cotas{color:var(--syn-acero)}#inicio .texto .cotas dd{color:#e3e8ee}
+#inicio .figura{background:#fff;color:var(--syn-tinta);padding:24px;box-shadow:0 30px 80px #0008}
+@media(min-width:900px){#inicio .texto{grid-column:1/7}#inicio .figura{grid-column:7/-1}}
+nav .marca img{height:50px!important}

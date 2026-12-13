@@ -88,3 +88,27 @@ footer a{color:var(--cua-boli)}
 /* recortes pegados en el cuaderno */
 .recorte{grid-column:1;margin:8px 0 32px;max-width:68ch}.recorte img{display:block;width:100%;height:auto;border:1px solid color-mix(in srgb,var(--cua-tinta) 30%,transparent);transform:rotate(-.6deg)}.recorte:nth-of-type(even) img{transform:rotate(.6deg)}.recorte figcaption{font:400 var(--cua-t-nota)/1.5 var(--cua-mono);color:var(--cua-lapiz);margin-top:10px}
 @media(max-width:600px){.recorte img{transform:none}}
+
+/* ===== Portada clara de venta (2026-12-13) ===== */
+@font-face{font-family:"Geist";src:url(/assets/fuentes/geist-normal-400.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--verde:#008060}
+body{background:#faf9f6}
+nav{align-items:center;font-family:Geist,system-ui,sans-serif}
+nav .yo{display:flex;align-items:center;gap:10px;font-weight:650}
+nav .yo i{font-style:normal;background:var(--verde);color:#fff;width:34px;height:34px;border-radius:9px;display:grid;place-items:center}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:999px;border:2px solid #1c1b1833;color:var(--cua-tinta);text-decoration:none;font:500 1.0625rem Geist,system-ui,sans-serif}
+.btn.p{background:var(--verde);border-color:var(--verde);color:#fff}
+.btn.chico{min-height:40px;padding:0 18px;font-size:.9375rem}
+.portada{text-align:center;padding:72px 0 0;font-family:Geist,system-ui,sans-serif}
+.portada .sello{font:400 .8125rem var(--cua-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cua-lapiz);margin:0 0 20px}
+.portada h1{font-size:clamp(2.25rem,4.4vw + .5rem,4.25rem);font-weight:650;line-height:1;letter-spacing:-.03em;max-width:14em;margin:0 auto}
+.portada h1 em{font-style:normal;color:var(--verde)}
+.portada .lead{font-size:clamp(1.125rem,1vw + .9rem,1.375rem);max-width:36em;margin:24px auto 0;line-height:1.5}
+.portada .acciones{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:32px}
+.portada .escena{margin-top:56px;background:#d9f2e8;border-radius:20px;padding:40px 20px}
+.marcas{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px;margin:0 auto;text-align:left}
+.marcas a{background:#fff;border-radius:14px;padding:22px;color:#4b5563;text-decoration:none;box-shadow:0 10px 40px #0001;font-size:1rem;line-height:1.45}
+.marcas img{display:block;height:46px;margin-left:-6px;width:auto;margin-bottom:10px}
+.entrada{padding-top:16px}
+.recorte img{transform:none!important;border-radius:12px}
+@media(max-width:700px){.marcas{grid-template-columns:1fr}.portada{padding-top:40px}nav ul{display:none}nav{flex-wrap:nowrap}nav .yo{font-size:.9375rem}nav .btn{margin-left:auto;white-space:nowrap}}
